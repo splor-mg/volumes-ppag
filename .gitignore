@@ -1,0 +1,10 @@
+# R files
+.Rproj.user
+.Rhistory
+.RData
+# Build files
+*.toc
+*.synctex.gz
+*.aux
+*.out
+*-concordance.tex

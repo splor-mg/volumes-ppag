@@ -1,0 +1,54 @@
+test:
+  run_tests: yes
+  base: ppag
+  tests:
+    financeiro: yes
+    fisico: yes
+
+#--------------------------------------------------------------------
+# make copy
+#--------------------------------------------------------------------
+copy:
+  ldo:
+    dir: 
+    files:
+      copy_ldo_rec: ldo_rec.xlsx
+      copy_ldo_desp: ldo_desp.xlsx
+  loa:
+    dir: 
+    files:
+      copy_loa_rec: loa_rec.xlsx
+      copy_loa_desp: loa_desp.xlsx
+  ploa:
+    dir: 
+    files:
+      copy_ploa_rec: ploa_rec.xlsx
+      copy_ploa_desp: ploa_desp.xlsx
+  reest:
+    dir: 
+    files:      
+      copy_reest_rec: reest_rec.xlsm
+      copy_reest_desp: reest_desp.xlsm
+  exec:
+    dir: 
+    files:
+      copy_exec_rec: exec_rec.xls
+      copy_exec_desp: exec_desp.xls
+      copy_exec_rp: exec_rp.xls
+      copy_exec_rp_folha: exec_rp_folha.xls
+      copy_exec_suplementacao: exec_suplementacao.xls
+      copy_exec_pago_orc: exec_pago_orc.xls
+#--------------------------------------------------------------------
+# bloco responsavel por definir quais pacotes e associadas versoes
+# sao necessarias para correto funcionamento do projeto
+#--------------------------------------------------------------------
+pkgs: 
+  data.table:
+      version: 1.12.2
+      remote: cran
+  readxl:
+      version: 1.3.1
+      remote: cran
+  reest:
+      version: 0.2.4
+      remote: bitbucket

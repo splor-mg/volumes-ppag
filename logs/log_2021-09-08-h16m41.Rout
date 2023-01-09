@@ -1,0 +1,9 @@
+Warning message:
+The following named parsers don't match the column names: Previsão Orçamentária 2021, Previsão Física 2021 
+Warning message:
+The following named parsers don't match the column names: Previsão Orçamentária 2021, Previsão Física 2021 
+Error in ler_indicadores_planejamento("bancos/indicadores_planejamento") : 
+  Em ler_indicadores_planejamento: Variável(is) em.apuracao...2021.não encontrada no banco
+Além disso: Warning message:
+The following named parsers don't match the column names: Previsão para 2021, Em apuração? (2021) 
+Execução interrompida

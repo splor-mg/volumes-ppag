@@ -1,0 +1,7 @@
+Warning message:
+In test_qdd_programa_planejamento(qdd, "bancos/programas_planejamento") :
+  Os valores nos QDD(s), por programa, são diferentes dos apresentados em programa_planejamento
+Diferenças salvas em logs/testeV3_QDD_programas_planejamentos.csv
+Error in loadNamespace(name) : there is no package called 'reshape2'
+Calls: data.table ... loadNamespace -> withRestarts -> withOneRestart -> doWithOneRestart
+Execução interrompida

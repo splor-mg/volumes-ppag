@@ -1,0 +1,87 @@
+\documentclass{article}
+
+\input{load_bibliotecas}
+\renewcommand{\contentsname}{Sumário}
+
+\begin{document}
+\SweaveOpts{concordance=TRUE}
+
+<<ParametrosRecortes, echo=FALSE, results=hide>>=
+  dir_ppag = gsub("(.+PPAG).*", "\\1", getwd())
+  dir_latex = paste0(dir_ppag, "/Rnw")
+  dir_codigosR = paste0(dir_latex, "/CodigosR")
+
+  # Recortes dos arquivos Rnw para obter os códigos em R
+  source(paste0(dir_ppag, "/config/funcoes.R"), encoding = "UTF-8")
+
+  getCodigoR(paste0(dir_latex, "/PROGRAMAS.Rnw"), dir_codigosR)
+  getCodigoR(paste0(dir_latex, "/INDICADORES.Rnw"), dir_codigosR)
+  getCodigoR(paste0(dir_latex, "/VALOR_PROGRAMAS.Rnw"), dir_codigosR)
+  getCodigoR(paste0(dir_latex, "/ACAO_DESC.Rnw"), dir_codigosR)
+  getCodigoR(paste0(dir_latex, "/ACAO_TERRITORIOS.Rnw"), dir_codigosR)
+  getCodigoR(paste0(dir_latex, "/3_PROGRAMAS_COMPLETO.Rnw"), dir_codigosR)
+  getCodigoR(paste0(dir_latex, "/3.volume3.Rnw"), dir_codigosR)
+  getCodigoR(paste0(dir_latex, "/FICHA_TECNICA.Rnw"), dir_codigosR)
+
+@
+
+% Capa
+\begin{titlepage}
+\newgeometry{top=0cm, right=0cm, left=-6cm, bottom=0cm}
+\includepdf[pages={2},scale=1.1]{capaPPAG.pdf}
+\end{titlepage}
+
+% Pagina título
+\restoregeometry
+\newgeometry{top=1cm}
+\thispagestyle{empty}
+\begin{center}
+\vspace*{20em}
+
+\fontsize{25pt}{30pt}\selectfont {\textbf{PROJETO DE LEI DO PLANO PLURIANUAL DE AÇÃO GOVERNAMENTAL}} \\
+\fontsize{25pt}{30pt}\selectfont {\textbf{2020 - 2023}} \\
+\vspace*{2em}
+\fontsize{25pt}{30pt}\selectfont {\textbf{EXERCÍCIO 2023}} \\
+\vspace*{5em}
+
+\fontsize{18pt}{25pt}\selectfont {\textbf{VOLUME I}} \\
+\fontsize{18pt}{25pt}\selectfont {ANEXO I ‐ PROGRAMAS E AÇÕES POR ÁREA TEMÁTICA} \\
+\end{center}
+% \Pagina título
+
+% Preciso que o sumário comece em uma página ímpar
+\afterpage{\null\thispagestyle{empty}\newpage}
+\newpage
+
+% Sumario
+\restoregeometry
+\small
+\tableofcontents
+\newpage
+% \Sumario
+
+
+% PROGRAMA_COMPLETO
+<<ProgramasCompleto, echo=FALSE, results=tex>>= 
+  
+  cat(contra_capa_titulo("ANEXO I - PROGRAMAS E AÇÕES POR ÁREA TEMÁTICA"))
+  
+  # INICIO TABELA
+  
+  dir_ppag = gsub("(.+PPAG).*", "\\1", getwd())
+  dir_latex = paste0(dir_ppag, "/Rnw")
+  dir_codigosR = paste0(dir_latex, "/CodigosR")
+  
+  source(paste0(dir_codigosR, "/3_PROGRAMAS_COMPLETO.R"), encoding = "UTF-8")
+  
+@
+
+
+% <<FichaTecnica, echo=FALSE, results=tex>>= 
+%   source(paste0(dir_codigosR, "/FICHA_TECNICA.R"), encoding = "UTF-8")
+%   
+%   # FIM TABELA
+% @
+
+
+\end{document}

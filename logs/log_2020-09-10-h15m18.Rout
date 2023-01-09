@@ -1,0 +1,5 @@
+Error in ler_acoes_planejamento("bancos/acoes_planejamento") : 
+  Em ler_acoes_planejamento(): Variável(is) codigo.da.area.tematica area.tematica codigo.do.identificador.de.acao.governamental..iag. identificador.de.acao.governamental..iag. tema.estrategico projeto.estrategiconão encontrada(s) no banco
+Além disso: Warning message:
+The following named parsers don't match the column names: Código da Área Temática, Área Temática, Programa Novo, Justificativa de Inclusão ou Exclusão do Programa, Função, Subfunção, Tipo de Ação, Código do Identificador de Ação Governamental (IAG), Identificador de Ação Governamental (IAG), Código do Tema Estratégico, Tema Estratégico, Código do Projeto Estratégico, Projeto Estratégico, Justificativa de Inclusão ou Exclusão da Ação, Transferida para o SISOR, Unidade Administrativa Responsável pela Ação, Código do Público-alvo, Público-Alvo, Código do Produto, Previsão Orçamentária 2020, Previsão Orçamentária 2021, Previsão Orçamentária 2022, Previsão Orçamentária 2023, Previsão Física 2023, Ação Transposta 
+Execução interrompida

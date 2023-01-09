@@ -1,0 +1,10 @@
+Warning: 92 parsing failures.
+row                                    col   expected                                                                                                                                                                                                                                                                                                                                          actual                            file
+ 78 Código da Unidade de Medida do Produto an integer PERCENTUAL DE DECISÕES SINGULARES PROFERIDAS EM ATÉ 1 (HUM) DIA ÚTIL, COMPREENDENDO TODAS AS ETAPAS DO EXAME FORMAL E SEU RESULTADO: FORMULAÇÃO DE EXIGÊNCIA, DEFERIMENTO OU INDEFERIMENTO DE ATOS EMPRESARIAIS, REFERENTES ÀS CONSTITUIÇÕES DE EMPRESAS (EIRELI E EMPRESÁRIO INDIVIDUAL) E SOCIEDADES EXCETO SOCIEDADE ANÔNIMA  E CONSÓRCIO,2) 'bancos/acoes_planejamento.txt'
+ 78 Previsão Orçamentária 2021             a double   PERCENTUAL DE DECISÕES COLEGIADAS PROFERIDAS EM ATÉ 5 (CINCO) DIAS ÚTEIS, COMPREE [... truncated]
+Error in ler_acoes_planejamento("bancos/acoes_planejamento") : 
+  Em ler_acoes_planejamento(): Variável(is) codigo.da.area.tematica codigo.da.unidade.orcamentaria.responsavel.pela.acao codigo.da.funcao codigo.da.acao codigo.do.identificador.de.acao.governamental..iag. projeto.estrategiconão encontrada(s) no banco
+Além disso: Warning messages:
+1: Missing column names filled in: 'X10' [10], 'X12' [12] 
+2: The following named parsers don't match the column names: Código da Área Temática, Código da Unidade Orçamentária Responsável pela Ação, Código da Função, Função, Código da Subfunção, Subfunção, Código do Tipo de Ação, Tipo de Ação, Código da Ação, Código do Identificador de Ação Governamental (IAG), Código do Projeto Estratégico, Projeto Estratégico 
+Execução interrompida

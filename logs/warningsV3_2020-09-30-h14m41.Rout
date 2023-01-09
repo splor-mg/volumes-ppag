@@ -1,0 +1,6 @@
+Error in source(paste0(dir_codigosR, "/3_PROGRAMAS_COMPLETO.R"), encoding = "UTF-8") : 
+  C:/dev/DCPPN/PlanoPlurianual/ppag-2021/Rnw/CodigosR/3_PROGRAMAS_COMPLETO.R:53:128: ')' inesperado
+52:     cat("\\textbf{\\footnotesize Programas e Ações por Área Temática} \\\\\n") 
+53:           programa_planejamento[PROGRAMA_COD==COD_PROGRAMA & AREA_TEMATICA_COD==COD_AREA_TEMATICA, unique1(AREA_TEMATICA_DESC)])
+                                                                                                                                   ^
+Execução interrompida

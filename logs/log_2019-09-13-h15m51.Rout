@@ -1,0 +1,11 @@
+running
+  'C:\Users\m752633\Documents\R\R-3.5.2\bin\x64\Rterm.exe --slave --no-restore --file=tests/test.R'
+
+Error in file(filename, "r", encoding = encoding) : 
+  não é possível abrir a conexão
+Calls: Map ... <Anonymous> -> withVisible -> eval -> eval -> source -> file
+Além disso: Warning messages:
+1: package 'readxl' was built under R version 3.5.3 
+2: In file(filename, "r", encoding = encoding) :
+  não foi possível abrir o arquivo 'config/ler_bancos/ler_base_sigplan.R': No such file or directory
+Execução interrompida

@@ -1,0 +1,14 @@
+Warning: 921 parsing failures.
+row                                                      col   expected                                       actual                            file
+  1 Código da Unidade Orçamentária Responsável pelo Programa an integer Unidade Administrativa Responsável pela Ação 'bancos/acoes_planejamento.txt'
+  1 Código da Unidade Orçamentária Responsável pela Ação     an integer Código do Público-alvo                       'bancos/acoes_planejamento.txt'
+  1 NA                                                       12 columns 28 columns                                   'bancos/acoes_planejamento.txt'
+  2 NA                                                       12 columns 39 columns                                   'bancos/acoes_planejamento.txt'
+  3 NA                                                       12 columns 39 columns                                   'bancos/acoes_planejamento.txt'
+... ........................................................ .......... ............ [... truncated]
+Error in ler_acoes_planejamento("bancos/acoes_planejamento") : 
+  Em ler_acoes_planejamento(): Variável(is) codigo.da.area.tematica codigo.da.funcao codigo.da.acao titulo.da.acao codigo.do.identificador.de.acao.governamental..iag. identificador.de.acao.governamental..iag. projeto.estrategico exclusao.logica.da.acao finalidade.da.acao produto unidade.de.medida.do.produto publico.alvo setor.de.governonão encontrada(s) no banco
+Além disso: Warning messages:
+1: Duplicated column names deduplicated: 'Código da Unidade Orçamentária Responsável pelo Programa' => 'Código da Unidade Orçamentária Responsável pelo Programa_1' [10] 
+2: The following named parsers don't match the column names: Código da Área Temática, Código da Função, Função, Código da Subfunção, Subfunção, Código do Tipo de Ação, Tipo de Ação, Código da Ação, Título da Ação, Código do Identificador de Ação Governamental (IAG), Identificador de Ação Governamental (IAG), Código do Projeto Estratégico, Projeto Estratégico, Exclusão Lógica da Ação, Nova Ação, Justificativa de Inclusão ou Exclusão da Ação, Transferida para o SISOR, Unidade Administrativa Responsável pela Ação, Base legal, Finalidade da Ação, Descrição da Ação, Código do Público-alvo, Público-Alvo, Código do Produto, Produto, Especificação do Produto, Código da Unidade de Medida do Produto, Unidade de Medida do Produto, Previsão Orçamentária 2021, Previsão Orçamentária 2022, Previsão Orçamentária 2023, Previsão Orçamentária 2024, Previsão Física 2021, Previsão Física 2022, Previsão Física 2023, Previsão Física 2024, Ação Transposta, Setor de Governo 
+Execução interrompida

@@ -1,0 +1,114 @@
+\documentclass{article}
+
+\input{load_bibliotecas}
+\renewcommand{\contentsname}{Sumário}
+
+\begin{document}
+\SweaveOpts{concordance=TRUE}
+
+<<ProgrmasIncluidosExcluidosAcoes, echo=FALSE, results=tex>>= 
+  dir_ppag = gsub("(.+PPAG).*", "\\1", getwd())
+  dir_latex = paste0(dir_ppag, "/Rnw")
+  dir_codigosR = paste0(dir_latex, "/CodigosR")
+  
+  # Recortes dos arquivos Rnw para obter os códigos em R
+  source(paste0(dir_ppag, "/config/funcoes.R"), encoding = "UTF-8")
+  
+  getCodigoR(paste0(dir_latex, "/PROGRAMAS_INCL_EXCL_LAYOUT.Rnw"), dir_codigosR)
+  getCodigoR(paste0(dir_latex, "/ACOES_INCL_EXCL_LAYOUT.Rnw"), dir_codigosR)
+
+  programas_todos = ler_csv(paste0(dir_ppag, "/data/programas_incluidos_excluidos.csv"))
+  acoes = ler_csv(paste0(dir_ppag, "/data/acoes_incluidas_excluidas.csv"))
+  
+  # Parâmetros necessários para o cabeçalho
+  anos = as.numeric(strsplit(readLines(paste0(dir_ppag, "/config/suporte/anos.txt")), " ")[[1]])
+  ano_exercicio = min(anos)
+  ano_periodo = paste(ano_exercicio-1, "-", max(anos)-1)
+  
+  # Ações novas em programas existentes
+  acoes_incluidas = acoes[substr(toupper(IS_EXC_LOG_PROGRAMA),1,1)=="F" & toupper(IS_NOVA_ACAO)=="TRUE", ]
+  acoes_incluidas$TIPO_ACAO = "INCLUÍDAS"
+  
+  # Ações excluídas em programas existentes
+  acoes_excluidas = acoes[substr(toupper(IS_EXC_LOG_PROGRAMA),1,1)=="F" & toupper(IS_EXC_LOG_ACAO)=="TRUE", ]
+  acoes_excluidas$TIPO_ACAO = "EXCLUÍDAS"
+  
+  acoes_inc_exc = rbind(acoes_excluidas, acoes_incluidas)
+  acoes_inc_exc = acoes_inc_exc[order(TIPO_ACAO, PROGRAMA_COD, UO_COD, ACAO_COD)]
+  
+  cat(gera_cabecalho_progrmas_excl_incl("acoes_incl_exc", "AÇÕES INCLUÍDAS OU EXCLUÍDAS DE PROGRAMAS EXISTENTES", 
+                                    ano_periodo, ano_exercicio))
+  
+  has_just_incl_excl = FALSE
+  
+  # INICIO TABELA
+  
+  lista_programas = sort(acoes_inc_exc[, unique(PROGRAMA_COD)])
+  
+  for(COD_PROGRAMA in lista_programas){ # Primeira ordenação: por código do programa 
+    
+    programa = programas_todos[PROGRAMA_COD==COD_PROGRAMA,]
+    
+    cat("\\newgeometry{left=3pt,right=3pt, top=2cm}\n")
+    cat("\\setlength{\\tabcolsep}{2.5pt}\n")
+    cat("\\renewcommand*{\\arraystretch}{1.3}\n")
+    cat("\\fonteOito\n")
+    cat("\\pagestyle{acoes_incl_exc}\n")
+    
+    # Apresenta o layout do programa existente
+    source(paste0(dir_codigosR, "/PROGRAMAS_INCL_EXCL_LAYOUT.R"), encoding = "UTF-8")
+    
+    
+    lista_uos = sort(acoes_inc_exc[PROGRAMA_COD==COD_PROGRAMA, unique(UO_COD)])
+    
+    for(COD_UO in lista_uos){
+      
+      tipo_considerados = c()
+      end_figura = c()
+      
+      cat("\\vspace*{-0.95cm}\n") # Controla o padding do box com o nome da UO
+      
+      cat("\\begin{figure}[H]\n")
+      cat("\\fonteOito\n")
+      
+      cat(gera_box_titulo(acoes_inc_exc[UO_COD==COD_UO, 
+                                        paste0(formatC(unique1(UO_COD),width = 5, flag = "0"), " - ", 
+                                                               unique1(UO_DESC))], cor_de_fundo = "gray!70"))
+    
+      cat("\\vspace*{-0.7cm}\n")
+      
+      acoes1 = acoes_inc_exc[UO_COD==COD_UO & PROGRAMA_COD==COD_PROGRAMA, ]
+      
+      if(nrow(acoes1)>0){
+      for(i in 1:nrow(acoes1)){
+        
+        if(!acoes1[i, TIPO_ACAO] %in% tipo_considerados){
+          if(length(tipo_considerados)==1) cat("\\vspace*{1cm}\n")
+          
+          cat(gera_box_titulo(paste("AÇÕES", acoes1[i, TIPO_ACAO]), cor_de_fundo = "gray!80"))
+          tipo_considerados = c(tipo_considerados, acoes1[i, TIPO_ACAO])
+          if(length(tipo_considerados)==2) cat("\\vspace*{-0.75cm}\n")
+        }
+        
+        acao = acoes1[i, ]
+        source(paste0(dir_codigosR, "/ACOES_INCL_EXCL_LAYOUT.R"), encoding = "UTF-8")
+        
+        if(length(end_figura)==0){
+          cat("\\end{figure}\n")
+          end_figura = c(end_figura, "x")
+          cat("\\vspace*{-0.5cm}\n")
+        }
+        
+      }
+      }
+      cat("\\vspace*{1.4cm}\n")
+      
+    }
+  }
+  
+  # FIM TABELA
+
+@
+
+
+\end{document}
