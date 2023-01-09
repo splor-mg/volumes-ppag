@@ -1,8 +1,8 @@
 # As seguintes variaveis do Armazem sao usadas na aba metadados
 # BASE = "Base XYZ"
-# DATA_ATUALIZACAO =DataÚltimaExecução()
-# ANO_REF = FiltroDeRelatório([Ano de Exercício]) 
-# MES_REF = Máx([Mês - Numérico]) 
+# DATA_ATUALIZACAO =DataÃšltimaExecuÃ§Ã£o()
+# ANO_REF = FiltroDeRelatÃ³rio([Ano de ExercÃ­cio]) 
+# MES_REF = MÃ¡x([MÃªs - NumÃ©rico]) 
 
 config <- yaml::yaml.load_file("config/config.yaml")
 stem <- names(config$munge_base)[as.logical(config$munge_base)]
@@ -14,7 +14,7 @@ if(length(stem) > 0) {
   metadados <- Reduce(rbind, metadados)
   metadados <- metadados[!is.na(metadados$BASE),]
 } else {
-  metadados <- data.frame(BASE = "Não existem bases da execução orçamentária")
+  metadados <- data.frame(BASE = "NÃ£o existem bases da execuÃ§Ã£o orÃ§amentÃ¡ria")
 }
 
 relatorios::exporta_csv(metadados, file = "data/metadados.csv", row.names = FALSE)

@@ -22,7 +22,7 @@ invisible(lapply(update_pkg, function(pkg) {
                 config$pkgs[[pkg]]$remote)
   }      
   if(need_update(pkg, config$pkgs[[pkg]]$version)) {
-    cat(paste0("  Instale a vers„o ",config$pkgs[[pkg]]$version ," do pacote ", 
+    cat(paste0("  Instale a vers√£o ",config$pkgs[[pkg]]$version ," do pacote ", 
                pkg," para prosseguir.\n"))
     stop()
   }
