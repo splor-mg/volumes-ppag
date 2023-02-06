@@ -1,27 +1,9 @@
-
 # É possível criar 'targets' que não correspondem exatamente a um arquivo na pasta,
 # denominados 'phony targets'.
 # A declação a seguir evita conflito caso existam arquivos com estes nomes na pasta.
 .PHONY: help v1 v2 v3 volumes
 
-
-# Para criar uma variável e atribuir valor a ela, utiliza-se a sintaxe VAR := $(valor)
-# Posteriormente, acessa-se o valor desta variável por $(VAR).
-
-#--------------------------------------------------------------------
-# Gera dependências para os volumes
-
-INIT := $(shell Rscript config/makefile/init.R)
-DEPENDENCIAS_V1 := $(shell Rscript config/makefile/gera_dependencias_v1.R 2> logs/log.Rout)
-DEPENDENCIAS_V2_estrat := $(shell Rscript config/makefile/gera_dependencias_v2_estrat.R 2> logs/log.Rout)
-DEPENDENCIAS_V2_geral := $(shell Rscript config/makefile/gera_dependencias_v2_geral.R 2> logs/log.Rout)
-DEPENDENCIAS_V3 := $(shell Rscript config/makefile/gera_dependencias_v3.R 2> logs/log.Rout)
-
-localizadores_Todos_planejamento := $(shell Rscript config/makefile/ultimo_banco_mod.R bancos/localizadores_Todos_planejamento)
-acoes_planejamento := $(shell Rscript config/makefile/ultimo_banco_mod.R bancos/acoes_planejamento)
-programas_planejamento := $(shell Rscript config/makefile/ultimo_banco_mod.R bancos/programas_planejamento)
-indicadores_planejamento := $(shell Rscript config/makefile/ultimo_banco_mod.R bancos/indicadores_planejamento)
-
+include config.mk
 
 # PHONY TARGETS -----------------------------------------------------
 
@@ -42,12 +24,21 @@ clean: ## Limpa pasta Rnw ou a pasta raiz, colocando .pdf dos volumes em pdf/, d
 	@Rscript config/limpaDir.R
 
 format: ## Limpa formatos e salva arquivos .xls em .xlsx e aplica correção de caracteres especiais em .txt
+	@./utils/encode_utf8.sh
 	@Rscript --encoding=utf-8 config/formataBancos.R
 
 rm: ## Exclui arquivos de dir=data ou dir=logs
 	@Rscript config/removeArquivos.R $(dir)
 
 sumarios: data/sumario_v1.csv data/sumario_v2.csv data/sumario_v3.csv
+
+docker:
+	@if [ TRUE ]; then \
+		$(DOCKER_RUN_CMD); \
+	fi
+
+rstudio: ## Inicia sessão do Rstudio em http://localhost:8787/ (usuário: rstudio, senha: splor)
+	@docker exec -d -e PASSWORD=splor volumes-ppag /init
 
 #-------------------------------------------------------------------
 # Operações da linha de comando
