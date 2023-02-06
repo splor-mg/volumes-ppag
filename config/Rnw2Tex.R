@@ -27,8 +27,7 @@ cat("-- Iniciando volume", args[1], ".pdf ...\n", sep = "")
 copia_capa = file.copy("Rnw/capaPPAG.pdf", ".")
 copia_load_bbt = file.copy("Rnw/load_bibliotecas.tex", ".")
 
-gera_pdf = system(paste0("R CMD Sweave --encoding=utf-8 --pdf ./Rnw/", args[1] ,".volume", args[2],".Rnw"), 
-                  show.output.on.console = T)
+gera_pdf = system(paste0("R CMD Sweave --encoding=utf-8 --pdf ./Rnw/", args[1] ,".volume", args[2],".Rnw"))
 
 remove_load_bbt = file.remove("load_bibliotecas.tex")
 remove_capa = file.remove("capaPPAG.pdf")
