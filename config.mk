@@ -4,7 +4,6 @@
 #--------------------------------------------------------------------
 # Gera dependências para os volumes
 
-INIT := $(shell Rscript config/makefile/init.R)
 DEPENDENCIAS_V2_geral := $(shell Rscript config/makefile/gera_dependencias_v2_geral.R 2> logs/log.Rout)
 DEPENDENCIAS_V3 := $(shell Rscript config/makefile/gera_dependencias_v3.R 2> logs/log.Rout)
 
