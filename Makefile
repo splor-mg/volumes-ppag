@@ -12,11 +12,7 @@ help:
 
 volumes: v1 v2 v3 ## Gera volumes 1, 2 e 3
 
-v1: pdf/1.volume1.pdf ## Cria volume 1
-
 v2_geral: pdf/2.volume_geral.pdf ## Gera volume geral
-
-v2_estrat: pdf/2.volume_estrat.pdf ## Gera volume estrategico
 
 v3: pdf/3.volume3.pdf ## Gera volume 3
 
@@ -50,20 +46,10 @@ rstudio: ## Inicia sessão do Rstudio em http://localhost:8787/ (usuário: rstud
 
 #--------------------------------------------------------------------
 # TARGETS
-pdf/1.volume1.pdf: $(DEPENDENCIAS_V1)
-	@echo "- Gera logs/warningsV1.Rout"
-	@Rscript --encoding=utf-8 Rnw/CodigosR/1.volume1.R 2> logs/warningsV1.Rout >&-
-	@Rscript config/Rnw2Tex.R 1 1
-
 pdf/2.volume_geral.pdf: $(DEPENDENCIAS_V2_geral)
 	@echo "- Gera logs/warningsV2.Rout"
 	@Rscript --encoding=utf-8 Rnw/CodigosR/2.volume_geral.R 2> logs/warningsVgeral.Rout >&-
 	@Rscript config/Rnw2Tex.R 2 _geral
-
-pdf/2.volume_estrat.pdf: $(DEPENDENCIAS_V2_estrat)
-	@echo "- Gera logs/warningsV2.Rout"
-	@Rscript --encoding=utf-8 Rnw/CodigosR/2.volume_estrat.R 2> logs/warningsVestrat.Rout >&-
-	@Rscript config/Rnw2Tex.R 2 _estrat
 
 pdf/3.volume3.pdf: $(DEPENDENCIAS_V3)
 	@echo "- Gera logs/warningsV3.Rout"
