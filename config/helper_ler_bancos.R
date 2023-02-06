@@ -8,7 +8,7 @@ load_programas = function(base) {
   x = readr::read_delim(
     file = base,
     delim = '|', 
-    locale = readr::locale('pt', encoding = 'latin1'),
+    locale = readr::locale('pt'),
     quote = '',
     na = '',
     col_types = 
@@ -53,7 +53,7 @@ load_acoes = function(base) {
   x = readr::read_delim(
     file = base,
     delim = '|', 
-    locale = readr::locale('pt', encoding = 'latin1'),
+    locale = readr::locale('pt'),
     quote = '',
     na = '',
     col_types = 
@@ -119,7 +119,7 @@ load_localizadores = function(base) {
   x = readr::read_delim(
     file = base,
     delim = '|', 
-    locale = readr::locale('pt', encoding = 'latin1'),
+    locale = readr::locale('pt'),
     quote = '',
     na = '',
     col_types = 
@@ -171,7 +171,7 @@ load_indicadores = function(base) {
   x = readr::read_delim(
     file = base,
     delim = '|', 
-    locale = readr::locale('pt', encoding = 'latin1'),
+    locale = readr::locale('pt'),
     quote = '',
     na = '',
     col_types = 

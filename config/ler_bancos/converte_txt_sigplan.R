@@ -6,7 +6,7 @@ load_sigplan = function(base) {
   x = readr::read_delim(
     file = txt,
     delim = '|', 
-    locale = readr::locale('pt', encoding = 'Latin1'),
+    locale = readr::locale('pt'),
     quote = '',
     na = ''
   )

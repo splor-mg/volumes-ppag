@@ -3,7 +3,7 @@ library(readr)
 acoes_planejamento = read_delim(
   file = 'bancos/backup/acoes_planejamento_backup.txt', 
   delim = "|", quote = "", 
-  locale = locale(encoding = 'Latin1', decimal_mark = ',')
+  locale = locale(decimal_mark = ',')
   )
 
 pb = problems(acoes_planejamento)
