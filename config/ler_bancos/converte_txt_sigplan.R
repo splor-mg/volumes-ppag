@@ -29,10 +29,10 @@ readr::problems(acoes)
 dplyr::glimpse(acoes)
 save(acoes, file = 'data_raw/sigplan/acoes_planejamento.Rdata')
 
-localizadores = load_sigplan('data_raw/sigplan/localizadores_Todos_planejamento.txt')
+localizadores = load_sigplan('data_raw/sigplan/localizadores_todos_planejamento.txt')
 readr::problems(localizadores)
 dplyr::glimpse(localizadores)
-save(localizadores, file = 'data_raw/sigplan/localizadores_Todos_planejamento.Rdata')
+save(localizadores, file = 'data_raw/sigplan/localizadores_todos_planejamento.Rdata')
 
 indicadores = load_sigplan('data_raw/sigplan/indicadores_planejamento.txt')
 readr::problems(indicadores)

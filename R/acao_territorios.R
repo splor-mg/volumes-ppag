@@ -13,7 +13,7 @@ source("testes/testes.R", encoding = "UTF-8")
 source("config/helper_ler_bancos.R", encoding = "UTF-8")
 options(scipen = 999)
 
-localizadores_planejamento = ler_localizadores("bancos/localizadores_Todos_planejamento")
+localizadores_planejamento = ler_localizadores("bancos/localizadores_todos_planejamento")
 
 # test_acoes_localizadores("bancos/acoes_planejamento", localizadores_planejamento)
 

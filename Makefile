@@ -12,15 +12,18 @@ help:
 
 volumes: v1 v2 v3 ## Gera volumes 1, 2 e 3
 
-v2_geral: pdf/2.volume_geral.pdf ## Gera volume geral
+v1: pdf/3.volume3.pdf ## Gera volume 1
 
-v3: pdf/3.volume3.pdf ## Gera volume 3
+v2: pdf/2.volume_geral.pdf ## Gera volume 2
+
+
 
 clean: ## Limpa pasta Rnw ou a pasta raiz, colocando .pdf dos volumes em pdf/, demais pdfs em pdf/layouts e arquivos auxiliares do latex em pdf/aux-files
 	@Rscript config/limpaDir.R
 
 format: ## Limpa formatos e salva arquivos .xls em .xlsx e aplica correção de caracteres especiais em .txt
-	@./utils/encode_utf8.sh
+	@python3 utils/read_html_sisor.py
+	@python3 utils/read_txt_sigplan.py
 	@Rscript --encoding=utf-8 config/formataBancos.R
 
 rm: ## Exclui arquivos de dir=data ou dir=logs
@@ -60,7 +63,7 @@ pdf/3.volume3.pdf: $(DEPENDENCIAS_V3)
 # 'Automatic variables' no makefile
 # O marcador '$<' é substituído pelo nome da primeira dependencia
 
-data/sumario_v1.csv: R/1_sumario_v1.R $(localizadores_Todos_planejamento) config/ler_bancos/ler_localizadores.R
+data/sumario_v1.csv: R/1_sumario_v1.R $(localizadores_todos_planejamento) config/ler_bancos/ler_localizadores.R
 	@echo "Atualizando sumario_v1.csv..."
 	@Rscript --encoding=utf-8 $< 2>> logs/log.Rout
 
@@ -72,7 +75,7 @@ data/sumario_v3.csv: R/1_sumario_v3.R $(programas_planejamento) config/ler_banco
 	@echo "Atualizando sumario_v3.csv..."
 	@Rscript --encoding=utf-8 $< 2>> logs/log.Rout
 
-data/acao_territorios.csv: R/acao_territorios.R $(localizadores_Todos_planejamento) config/ler_bancos/ler_localizadores.R
+data/acao_territorios.csv: R/acao_territorios.R $(localizadores_todos_planejamento) config/ler_bancos/ler_localizadores.R
 	@echo "Atualizando acao_territorios.csv..."
 	@Rscript --encoding=utf-8 $< 2>> logs/log.Rout
 
@@ -100,7 +103,7 @@ data/valores_programa.csv: R/valor_programa.R bancos/BASE_QDD_*.xlsx config/ler_
 	@echo "Atualizando valores_programa.csv..."
 	@Rscript --encoding=utf-8 $< 2>> logs/log.Rout
 
-data/valor_programa_por_territorio.csv: R/valor_programa_por_territorio.R $(localizadores_Todos_planejamento) config/ler_bancos/ler_localizadores.R
+data/valor_programa_por_territorio.csv: R/valor_programa_por_territorio.R $(localizadores_todos_planejamento) config/ler_bancos/ler_localizadores.R
 	@echo "Atualizando valor_programa_por_territorio.csv..."
 	@Rscript --encoding=utf-8 $< 2>> logs/log.Rout
 
