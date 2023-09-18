@@ -39,6 +39,9 @@ docker:
 rstudio: ## Inicia sessão do Rstudio em http://localhost:8787/ (usuário: rstudio, senha: splor)
 	@docker exec -d -e PASSWORD=splor volumes-ppag /init
 
+check:
+	python3 -m pytest
+
 #-------------------------------------------------------------------
 # Operações da linha de comando
 # '2>' redireciona qualquer mensagem de erro da operação à esquerda
