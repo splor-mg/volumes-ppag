@@ -1,7 +1,7 @@
 # É possível criar 'targets' que não correspondem exatamente a um arquivo na pasta,
 # denominados 'phony targets'.
 # A declação a seguir evita conflito caso existam arquivos com estes nomes na pasta.
-.PHONY: help v1 v2 v3 volumes
+.PHONY: help v1 v2 volumes
 
 include config.mk
 
@@ -10,7 +10,7 @@ include config.mk
 help:
 	@grep -E '^[a-zA-Z_0-9]+:.*?## .*$$' Makefile | awk 'BEGIN {FS = ":.*?## "}; {printf "\033[36m%-10s\033[0m %s\n", $$1, $$2}'
 
-volumes: v1 v2 v3 ## Gera volumes 1, 2 e 3
+volumes: v1 v2 ## Gera volumes 1, 2 e 3
 
 v1: pdf/3.volume3.pdf ## Gera volume 1
 
