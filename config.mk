@@ -7,7 +7,7 @@
 DEPENDENCIAS_V2_geral := $(shell Rscript config/makefile/gera_dependencias_v2_geral.R 2> logs/log.Rout)
 DEPENDENCIAS_V3 := $(shell Rscript config/makefile/gera_dependencias_v3.R 2> logs/log.Rout)
 
-localizadores_Todos_planejamento := $(shell Rscript config/makefile/ultimo_banco_mod.R bancos/localizadores_Todos_planejamento)
+localizadores_Todos_planejamento := $(shell Rscript config/makefile/ultimo_banco_mod.R bancos/localizadores_todos_planejamento)
 acoes_planejamento := $(shell Rscript config/makefile/ultimo_banco_mod.R bancos/acoes_planejamento)
 programas_planejamento := $(shell Rscript config/makefile/ultimo_banco_mod.R bancos/programas_planejamento)
 indicadores_planejamento := $(shell Rscript config/makefile/ultimo_banco_mod.R bancos/indicadores_planejamento)
@@ -29,4 +29,4 @@ else
 	DOCKER_SRC_DIR := "c:$(DOCKER_SRC_DIR)"
 endif
 
-DOCKER_RUN_CMD = $(shell echo $(WINPTY) docker run --rm -ti -p 8787:8787 --mount type=bind,source=$(DOCKER_SRC_DIR),target=/home/rstudio --name volumes-ppag fjuniorr/volumes:ploa2023)
+DOCKER_RUN_CMD = $(shell echo $(WINPTY) docker run --rm -ti -p 8787:8787 --mount type=bind,source=$(DOCKER_SRC_DIR),target=/home/rstudio --name volumes-ppag fjuniorr/volumes:ploa2024 bash)

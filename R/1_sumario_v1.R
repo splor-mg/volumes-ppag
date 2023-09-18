@@ -7,7 +7,7 @@ source("config/ler_bancos_SIGPLAN.R", encoding = "UTF-8")
 source("config/formataTexto.R", encoding = "UTF-8")
 source("config/funcoes.R", encoding = "UTF-8")
 
-localizadores_planejamento = ler_localizadores("bancos/localizadores_Todos_planejamento")
+localizadores_planejamento = ler_localizadores("bancos/localizadores_todos_planejamento")
 
 localizadores_planejamento[!AREA_TEMATICA_COD %in% c(1, 5, 2, 3, 4), AREA_TEMATICA_DESC:= "Z Demais Programas"]
 

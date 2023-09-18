@@ -50,7 +50,7 @@ acoes %>%
 
 
 # LOCALIZADORES
-localizadores = load_localizadores('bancos/localizadores_Todos_planejamento_2020.txt') %>% as_tibble()
+localizadores = load_localizadores('bancos/localizadores_todos_planejamento_2020.txt') %>% as_tibble()
 
 # Projetos e Temas Estrategicos se aplicam apenas ao IAG 1.
 localizadores %>% 

@@ -8,7 +8,7 @@ source("config/funcoes.R", encoding = "UTF-8")
 source("config/formataTexto.R", encoding = "UTF-8")
 options(scipen = 999)
 
-localizadores_planejamento = ler_localizadores("bancos/localizadores_Todos_planejamento")
+localizadores_planejamento = ler_localizadores("bancos/localizadores_todos_planejamento")
 
 
 vars_VL = names(localizadores_planejamento)[grepl("^VL_PREVISAO\\.ORCAMENTARIA.+", names(localizadores_planejamento))]
