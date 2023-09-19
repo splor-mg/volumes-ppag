@@ -9,8 +9,8 @@ app = typer.Typer()
 
 REPORTS = [
 
-        Report('3.projeto3', 'volume1'),
-        Report('2.projeto_geral', 'volume2'),
+        Report('3.volume3'),
+        Report('2.volume_geral'),
 
 
     ]

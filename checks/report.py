@@ -5,11 +5,11 @@ import subprocess
 @dataclass
 class Report:
     name: str
-    volume: str
+
 
     @property
     def tex(self):
-        return f'{self.volume}/pdf/aux_files/{self.name}.tex'
+        return f'pdf/aux_files/{self.name}.tex'
 
     @property
     def tex_snapshot(self):

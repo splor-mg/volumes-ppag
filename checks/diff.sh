@@ -4,9 +4,9 @@ if [ $# -ne 1 ]; then
   echo 1>&2 "$0: please pass one argument naming the document to test"
   exit 2
 elif [ $1 == "3.volume3" ]
-then vol="volume1"
+then vol="asserted"
 elif [ $1 == "2.volume_geral" ]
-then vol="volume2"
+then vol="asserted"
 
 else
    echo "$1 is not a valid document"
