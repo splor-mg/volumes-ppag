@@ -1,4 +1,0 @@
-Error in .prepareFastSubset(isub = isub, x = x, enclos = parent.frame(),  : 
-  RHS of == is length 0 which is not 1 or nrow (965). For robustness, no recycling is allowed (other than of length 1 RHS). Consider %in% instead.
-Calls: source ... eval -> eval -> [ -> [.data.table -> .prepareFastSubset
-Execução interrompida

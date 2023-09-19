@@ -1,7 +1,0 @@
-Warning message:
-programas_incluidos_excluidos.R: Há programas que não possuem ações, assim não tem classificação  entre unissetorial/multissetorial. É o caso de 83
-Esses programas não devem ser considerados Em Volume 2 ANEXO IV. Verificar se estes aparecem!
- 
-Error in ler_indicadores_planejamento("bancos/indicadores_planejamento") : 
-  Em ler_indicadores_planejamento: Variável(is) em.apuracao...2022.não encontrada no banco
-Execução interrompida

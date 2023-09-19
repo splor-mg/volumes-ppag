@@ -1,9 +1,0 @@
-running
-  'C:\Users\m752633\Documents\R\R-3.5.2\bin\x64\Rterm.exe --slave --no-restore --file=tests/test.R'
-
-Error in verifica_intervalos(base, cols) : 
-  Campo(s) FONTE_COD possuem valores invalidos. Verifique sua base de dados.
-Calls: Map ... ler_loa_desp -> check_base -> check_types -> verifica_intervalos
-Além disso: Warning message:
-package 'readxl' was built under R version 3.5.3 
-Execução interrompida
