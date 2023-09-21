@@ -12,6 +12,8 @@ filenames = [
     'bancos/programas_planejamento.txt',
 ]
 for file_path in filenames:
+
+    print(f"Buscando caracters inválidos no arquivo: {file_path}")
     for row in char_to_find:
 
         try:
@@ -25,8 +27,11 @@ for file_path in filenames:
             with open(file_path, 'wb') as file:
                 file.write(modified_data)
 
-            print(f"The character {row[0]} was replaced with {row[1]} in the file.")
+            if data != modified_data:
+                print(f"Caractere unicode {row[0]} substituído pelo unicode {row[1]} no arquivo {file_path}.")
+
         except FileNotFoundError:
             print(f"File not found: {file_path}")
+
         except Exception as e:
             print(f"An error occurred: {str(e)}")
