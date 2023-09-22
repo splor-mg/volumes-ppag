@@ -3,6 +3,7 @@ import numpy as np
 import unicodedata
 import typer
 from typing_extensions import Annotated
+import textwrap
 
 def format_integer_list(integers):
     formatted_ranges = []
@@ -63,8 +64,10 @@ def main(dry_run: Annotated[bool, typer.Option(help="Show which characters would
                         to_char = f"{hex(row[1])}"
                         from_url = f"https://symbl.cc/en/{from_char[2:].zfill(4)}/"
                         to_url = f"https://symbl.cc/en/{to_char[2:].zfill(4)}/"
-                        unicode_pair_info = f"From: {from_char} ({unicodedata.name(chr(row[0]), 'unknown')}) - {from_url}\nTo: {to_char} ({unicodedata.name(chr(row[1]), 'unknown')}) - {to_url}\n"
-                        
+                        unicode_pair_info = textwrap.dedent(f"""
+                                             De: {from_char} ({unicodedata.name(chr(row[0]), 'Unknown')}) - {from_url}
+                                             Para: {to_char} ({unicodedata.name(chr(row[1]), 'Unknown')}) - {to_url}
+                                             """)
                         if unicode_pair_info not in replacement_dict:
                             replacement_dict[unicode_pair_info] = [line_number]
                         else:
@@ -76,7 +79,7 @@ def main(dry_run: Annotated[bool, typer.Option(help="Show which characters would
         # Print character replacements and corresponding line numbers
         for unicode_pair_info, line_numbers in replacement_dict.items():
             formatted_line_numbers = format_integer_list(line_numbers)
-            print(f"{unicode_pair_info}Lines: {formatted_line_numbers}\n")
+            print(f"{unicode_pair_info}Linhas: {formatted_line_numbers}\n")
 
         if not dry_run:
             with open(file_path, 'wb') as file:
