@@ -24,6 +24,7 @@ clean: ## Limpa pasta Rnw ou a pasta raiz, colocando .pdf dos volumes em pdf/, d
 format: ## Limpa formatos e salva arquivos .xls em .xlsx e aplica correção de caracteres especiais em .txt
 	@python3 utils/read_html_sisor.py
 	@python3 utils/read_txt_sigplan.py
+	@python3 utils/unicode_replace.py
 	@Rscript --encoding=utf-8 config/formataBancos.R
 
 rm: ## Exclui arquivos de dir=data ou dir=logs
@@ -54,11 +55,13 @@ check:
 # TARGETS
 pdf/2.volume_geral.pdf: $(DEPENDENCIAS_V2_geral)
 	@echo "- Gera logs/warningsV2.Rout"
+	touch  logs/warningsV_geral.Rout
 	@Rscript --encoding=utf-8 Rnw/CodigosR/2.volume_geral.R 2> logs/warningsVgeral.Rout >&-
 	@Rscript config/Rnw2Tex.R 2 _geral
 
 pdf/3.volume3.pdf: $(DEPENDENCIAS_V3)
 	@echo "- Gera logs/warningsV3.Rout"
+	touch  logs/warningsV3.Rout
 	@Rscript --encoding=utf-8 Rnw/CodigosR/3.volume3.R 2> logs/warningsV3.Rout >&-
 	@Rscript config/Rnw2Tex.R 3 3
 

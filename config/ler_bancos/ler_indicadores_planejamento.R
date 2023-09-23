@@ -50,7 +50,7 @@ ler_indicadores_planejamento = function(caminho){
                         "exclusao.logica.do.indicador", 
                         "unidade.de.medida", 
                         "indice.de.referencia", 
-                        "em.apuracao...2023.", 
+                        "em.apuracao...2024.", 
                         "data.de.apuracao", 
                         varsValores)
   

@@ -157,7 +157,7 @@ gera_box_titulo = function(msg, width="18",  cor_de_fundo){
 gera_cabecalho_progrmas_excl_incl = function(nome_stilo, msg, ano_periodo, ano_exercicio){
   
   cabecalho = paste("\\centering{ \\colorbox{myblack}{\\begin{minipage}[c]{18.5cm} \\centering  \\textcolor{white}{", 
-                    "\\normalsize {\\textbf{REVISÃO DO PLANO PLURIANUAL DE AÇÃO GOVERNAMENTAL ", ano_periodo, 
+                    "\\normalsize {\\textbf{PROJETO DO PLANO PLURIANUAL DE AÇÃO GOVERNAMENTAL ", ano_periodo, 
                     " - Exercício ", ano_exercicio, " \\newline ", msg, 
                     "}}} \\end{minipage}}}\n", sep="")
   

@@ -1,9 +1,0 @@
-Registered S3 methods overwritten by 'tibble':
-  method     from  
-  format.tbl pillar
-  print.tbl  pillar
-Error in ler_localizadores("bancos/localizadores_Todos_planejamento") : 
-  Em ler_localizadores(): Variável(is) codigo.do.programa codigo.da.area.tematica area.tematica exclusao.logica.do.programa codigo.da.acao titulo.da.acao codigo.da.unidade.orcamentaria.responsavel.pela.acao exclusao.logica.da.acao exclusao.logica.do.localizador codigo.da.regiao.geografica.intermediaria regiao.geografica.intermediarianão encontrada(s) no banco
-Além disso: Warning message:
-The following named parsers don't match the column names: Código do Programa, Nome do Programa, Código da Área Temática, Área Temática, Exclusão Lógica do Programa, Código da Ação, Título da Ação, Código do Identificador de Ação Governamental (IAG), Identificador de Ação Governamental (IAG), Código do Projeto Estratégico, Projeto Estratégico, Código da Função, Função, Código da Subfunção, SubFunção, Código da Unidade Orçamentária Responsável pela Ação, Unidade Orçamentária Responsável pela Ação, Exclusão Lógica da Ação, Código do Localizador, Exclusão Lógica do Localizador, Código da Região Geográfica Intermediária, Região Geográfica Intermediária, Código do Município IBGE, Código do Município Sigplan, Município, Previsão Orçamentária 2022, Previsão Física 2022, Previsão Orçamentária 2023, Previsão Física 2023, Previsão Orçamentária 2024, Previsão Física 2024, Previsão Orçamentária 2025, Previsão Física 2025 
-Execução interrompida

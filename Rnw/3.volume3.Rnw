@@ -38,10 +38,10 @@
 \begin{center}
 \vspace*{20em}
 
-\fontsize{25pt}{30pt}\selectfont {\textbf{LEI DO PLANO PLURIANUAL DE AÇÃO GOVERNAMENTAL}} \\
-\fontsize{25pt}{30pt}\selectfont {\textbf{2020 - 2023}} \\
+\fontsize{25pt}{30pt}\selectfont {\textbf{PROJETO DO PLANO PLURIANUAL DE AÇÃO GOVERNAMENTAL}} \\
+\fontsize{25pt}{30pt}\selectfont {\textbf{2024 - 2027}} \\
 \vspace*{2em}
-\fontsize{25pt}{30pt}\selectfont {\textbf{EXERCÍCIO 2023}} \\
+\fontsize{25pt}{30pt}\selectfont {\textbf{EXERCÍCIO 2024}} \\
 \vspace*{5em}
 
 \fontsize{18pt}{25pt}\selectfont {\textbf{VOLUME I}} \\

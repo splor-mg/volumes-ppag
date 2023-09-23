@@ -2,7 +2,7 @@
     cat("\\noindent\\begin{longtable}[c]{m{3cm}m{9cm}m{5cm}}\n") 
     cat("\\rowcolor{myblack}\n") 
    
-    cat("\\multicolumn{3}{C{18cm}}{ \\textcolor{white} {\\normalsize \\textbf{REVISÃO DO PLANO PLURIANUAL DE AÇÃO GOVERNAMENTAL ", 
+    cat("\\multicolumn{3}{C{18cm}}{ \\textcolor{white} {\\normalsize \\textbf{PROJETO DO PLANO PLURIANUAL DE AÇÃO GOVERNAMENTAL ", 
       ano_periodo, " - Exercício ", ano_exercicio, "}}} \\Tstrut \\\\\n") 
    
     cat("\\rowcolor{myblack}\n") 

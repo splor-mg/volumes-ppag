@@ -1,7 +1,0 @@
-Error in file(file, ifelse(append, "a", "w")) : 
-  não é possível abrir a conexão
-Calls: write.csv2 -> eval.parent -> eval -> eval -> write.table -> file
-Além disso: Warning message:
-In file(file, ifelse(append, "a", "w")) :
-  não foi possível abrir o arquivo 'data/indicadores_planejamento.csv': Permission denied
-Execução interrompida
