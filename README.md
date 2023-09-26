@@ -16,39 +16,43 @@ Ver a seção de Requerimentos do projeto da LOA. Arquivo presente em [.../LOA/w
 
 Os passos para inicialização de um novo projeto são:
 
-1. Atualizar as bases de dados no diretório `bancos/`;
-	- acoes_planejamento.txt (ou .xlsx)
-	- BASE_QDD_FISCAL.xls
-	- BASE_QDD_INVESTIMENTO.xls
-	- BASE_QDD_PLURIANUAL.xls
-	- BASE_QDD_PLURIANUAL_INVEST.xls
-	- indicadores_planejamento.txt (ou .xlsx)
-	- localizadores_Todos_planejamento.txt (ou .xlsx)
-	- programas_planejamento.txt (ou .xlsx)
+1. Executar o container Docker com o comando `make docker` no git bash.
 
-*Preferível utilizar as versões `.txt` desses bancos*
+2. Atualizar as bases de dados no diretório `bancos/`;
+    - acoes_planejamento.txt 
+    - BASE_QDD_FISCAL.xls
+    - BASE_QDD_INVESTIMENTO.xls
+    - BASE_QDD_PLURIANUAL.xls
+    - BASE_QDD_PLURIANUAL_INVEST.xls
+    - indicadores_planejamento.txt 
+    - localizadores_Todos_planejamento.txt 
+    - programas_planejamento.txt 
 
-2. Alterar as páginas de título nos arquivos `Rnw/1.volume1.Rnw`, `Rnw/2.volume1.Rnw` e `Rnw/3.volume1.Rnw` de modo a considerar a nova data de vigência do PPAG;
+Para realizar a atualização basta atualizar o arquivo data.yaml com os datapackages necessários e executar o comando `dpm install` na linha de comando do docker.
 
-3. Converter os bancos `.xls` para `.xlsx` e tratar caracteres especiais possivelmente presentes nos arquivos **.txt**. Esse passo será realizado a partir do seguinte comando make
+1. Alterar as páginas de título nos arquivos `Rnw/1.volume1.Rnw`, `Rnw/2.volume1.Rnw` e `Rnw/3.volume1.Rnw` de modo a considerar a nova data de vigência do PPAG;
 
-	```
-	make format
-	```
+2. Converter os bancos `.xls` para `.xlsx` e tratar caracteres especiais possivelmente presentes nos arquivos **.txt**: 
 
-4. Demandar a atualização dos seguintes arquivos: 
-	- *DESCONSIDERADO `pdf/graficos_territorios.pdf`: para o volume 1*;
-	- `bancos/!PERMANENTE_ficha_tecnica.xlsx`: para todos os volumes; 
-	- `config/funcoes.R` função `is_outros_poderes(base)`: para o volume 2
+    ```
+    make format
+    ```
 
-5. Atualizar todos os arquivos `data/*.csv` e gerar os arquivos dos volumes pdf. Esse passo será realizado a partir do seguinte comando make
+3. Demandar a atualização dos seguintes arquivos:
+    - `bancos/!PERMANENTE_ficha_tecnica.xlsx`: para todos os volumes; 
+    - `config/funcoes.R` função `is_outros_poderes(base)`: para o volume 2
 
-	```
-	make volumes
-	```
+4. Atualizar todos os arquivos `data/*.csv` e gerar os arquivos dos volumes pdf. Esse passo será realizado a partir do seguinte comando make
 
-6. Verificar a pasta `logs/` em busca de erros esperados na execução dos scripts.
+    ```
+    make volumes
+    ```
 
+    Também é possível gerar os volumes separadamente, com o comandos `make v1` e `make v2`.
+
+5. Verificar a pasta `logs/` em busca de erros esperados na execução dos scripts.
+
+	Se for necessário informação sobre qual script estava sendo executado para rastrear algum erro durante a geração dos volumes defina a variável de ambiente `VERBOSE="--verbose"` no arquivo `.env` e gere o volume novamente.
 
 ### Testes
 

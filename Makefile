@@ -19,16 +19,16 @@ v2: pdf/2.volume_geral.pdf ## Gera volume 2
 
 
 clean: ## Limpa pasta Rnw ou a pasta raiz, colocando .pdf dos volumes em pdf/, demais pdfs em pdf/layouts e arquivos auxiliares do latex em pdf/aux-files
-	@Rscript config/limpaDir.R
+	@Rscript $(VERBOSE) config/limpaDir.R
 
 format: ## Limpa formatos e salva arquivos .xls em .xlsx e aplica correção de caracteres especiais em .txt
 	@python3 utils/read_html_sisor.py
 	@python3 utils/read_txt_sigplan.py
 	@python3 utils/unicode_replace.py
-	@Rscript --encoding=utf-8 config/formataBancos.R
+	@Rscript $(VERBOSE) --encoding=utf-8 config/formataBancos.R
 
 rm: ## Exclui arquivos de dir=data ou dir=logs
-	@Rscript config/removeArquivos.R $(dir)
+	@Rscript $(VERBOSE) config/removeArquivos.R $(dir)
 
 sumarios: data/sumario_v1.csv data/sumario_v2.csv data/sumario_v3.csv
 
@@ -55,15 +55,15 @@ check:
 # TARGETS
 pdf/2.volume_geral.pdf: $(DEPENDENCIAS_V2_geral)
 	@echo "- Gera logs/warningsV2.Rout"
-	touch  logs/warningsV_geral.Rout
-	@Rscript --encoding=utf-8 Rnw/CodigosR/2.volume_geral.R 2> logs/warningsVgeral.Rout >&-
-	@Rscript config/Rnw2Tex.R 2 _geral
+	@touch  logs/warningsV_geral.Rout
+	@Rscript $(VERBOSE) --encoding=utf-8 Rnw/CodigosR/2.volume_geral.R 2> logs/warningsVgeral.Rout >&-
+	@Rscript $(VERBOSE) config/Rnw2Tex.R 2 _geral
 
 pdf/3.volume3.pdf: $(DEPENDENCIAS_V3)
 	@echo "- Gera logs/warningsV3.Rout"
-	touch  logs/warningsV3.Rout
-	@Rscript --encoding=utf-8 Rnw/CodigosR/3.volume3.R 2> logs/warningsV3.Rout >&-
-	@Rscript config/Rnw2Tex.R 3 3
+	@touch  logs/warningsV3.Rout
+	@Rscript $(VERBOSE) --encoding=utf-8 Rnw/CodigosR/3.volume3.R 2> logs/warningsV3.Rout >&-
+	@Rscript $(VERBOSE) config/Rnw2Tex.R 3 3
 
 #-------------------------------------------------------------------
 # 'Automatic variables' no makefile
@@ -71,49 +71,49 @@ pdf/3.volume3.pdf: $(DEPENDENCIAS_V3)
 
 data/sumario_v1.csv: R/1_sumario_v1.R $(localizadores_todos_planejamento) config/ler_bancos/ler_localizadores.R
 	@echo "Atualizando sumario_v1.csv..."
-	@Rscript --encoding=utf-8 $< 2>> logs/log.Rout
+	@Rscript $(VERBOSE) --encoding=utf-8 $< 2>> logs/log.Rout
 
 data/sumario_v2.csv: R/1_sumario_v2.R $(acoes_planejamento) config/ler_bancos/ler_acoes_planejamento.R
 	@echo "Atualizando sumario_v2.csv..."
-	@Rscript --encoding=utf-8 $< 2>> logs/log.Rout
+	@Rscript $(VERBOSE) --encoding=utf-8 $< 2>> logs/log.Rout
 
 data/sumario_v3.csv: R/1_sumario_v3.R $(programas_planejamento) config/ler_bancos/ler_programa_planejamento.R
 	@echo "Atualizando sumario_v3.csv..."
-	@Rscript --encoding=utf-8 $< 2>> logs/log.Rout
+	@Rscript $(VERBOSE) --encoding=utf-8 $< 2>> logs/log.Rout
 
 data/acao_territorios.csv: R/acao_territorios.R $(localizadores_todos_planejamento) config/ler_bancos/ler_localizadores.R
 	@echo "Atualizando acao_territorios.csv..."
-	@Rscript --encoding=utf-8 $< 2>> logs/log.Rout
+	@Rscript $(VERBOSE) --encoding=utf-8 $< 2>> logs/log.Rout
 
 data/acoes_incluidas_excluidas.csv: R/acoes_incluidas_excluidas.R $(acoes_planejamento) config/ler_bancos/ler_acoes_incluidas_excluidas.R
 	@echo "Atualizando acoes_incluidas_excluidas.csv..."
-	@Rscript --encoding=utf-8 $< 2>> logs/log.Rout
+	@Rscript $(VERBOSE) --encoding=utf-8 $< 2>> logs/log.Rout
 
 data/acoes_planejamento.csv: R/acoes_planejamento.R $(acoes_planejamento) config/ler_bancos/ler_acoes_planejamento.R
 	@echo "Atualizando acoes_planejamento.csv..."
-	@Rscript --encoding=utf-8 $< 2>> logs/log.Rout
+	@Rscript $(VERBOSE) --encoding=utf-8 $< 2>> logs/log.Rout
 
 data/indicadores_planejamento.csv: R/indicadores_planejamento.R $(indicadores_planejamento) config/ler_bancos/ler_indicadores_planejamento.R
 	@echo "Atualizando indicadores_planejamento.csv..."
-	@Rscript --encoding=utf-8 $< 2>> logs/log.Rout
+	@Rscript $(VERBOSE) --encoding=utf-8 $< 2>> logs/log.Rout
 
 data/programas_incluidos_excluidos.csv: R/programas_incluidos_excluidos.R $(programas_planejamento) $(acoes_planejamento) config/ler_bancos/ler_programa_incluido_excluido.R config/ler_bancos/ler_acoes_incluidas_excluidas.R
 	@echo "Atualizando programas_incluidos_excluidos.csv..."
-	@Rscript --encoding=utf-8 $< 2>> logs/log.Rout
+	@Rscript $(VERBOSE) --encoding=utf-8 $< 2>> logs/log.Rout
 
 data/programa_planejamento.csv: R/programas_planejamento.R $(programas_planejamento) $(acoes_planejamento) config/ler_bancos/ler_acoes_planejamento.R config/ler_bancos/ler_programa_planejamento.R
 	@echo "Atualizando programa_planejamento.csv..."
-	@Rscript --encoding=utf-8 $< 2>> logs/log.Rout
+	@Rscript $(VERBOSE) --encoding=utf-8 $< 2>> logs/log.Rout
 
 data/valores_programa.csv: R/valor_programa.R bancos/BASE_QDD_*.xlsx config/ler_bancos_SISOR.R
 	@echo "Atualizando valores_programa.csv..."
-	@Rscript --encoding=utf-8 $< 2>> logs/log.Rout
+	@Rscript $(VERBOSE) --encoding=utf-8 $< 2>> logs/log.Rout
 
 data/valor_programa_por_territorio.csv: R/valor_programa_por_territorio.R $(localizadores_todos_planejamento) config/ler_bancos/ler_localizadores.R
 	@echo "Atualizando valor_programa_por_territorio.csv..."
-	@Rscript --encoding=utf-8 $< 2>> logs/log.Rout
+	@Rscript $(VERBOSE) --encoding=utf-8 $< 2>> logs/log.Rout
 
 
 test: ## Atualiza os testes de consistência
 	@echo "Atualizando testes..."
-	@Rscript --verbose tests/test.R 2> logs/log.Rout
+	@Rscript $(VERBOSE) --verbose tests/test.R 2> logs/log.Rout
