@@ -10,6 +10,7 @@
 *-concordance.tex
 datapackages
 .idea
+.env
 venv
 __pycache__
 *t2d

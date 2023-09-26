@@ -1,8 +1,8 @@
 # Para criar uma variável e atribuir valor a ela, utiliza-se a sintaxe VAR := $(valor)
 # Posteriormente, acessa-se o valor desta variável por $(VAR).
-
 #--------------------------------------------------------------------
-# inclui variaveis de ambiente presentes no .env
+$(shell touch .env )
+
 include .env
 
 # Gera dependências para os volumes
