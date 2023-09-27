@@ -28,7 +28,7 @@
 % Capa
 \begin{titlepage}
 \newgeometry{top=0cm, right=0cm, left=-6cm, bottom=0cm}
-\includepdf[pages={2},scale=1.1]{capaPPAG.pdf}
+\includepdf[pages={2},scale=1.0]{capaPPAG.pdf}
 \end{titlepage}
 
 % Pagina título
