@@ -11,7 +11,7 @@ limpaDir = function(origem = "./Rnw/"){
   Rnw_dir = dir(origem)
   arquivo_volume_pdf = Rnw_dir[grepl("^\\d{1}\\..+\\.pdf", Rnw_dir)]
   arquivos_layout_pdf = Rnw_dir[grepl("^(?!\\d{1}\\.).+\\.pdf", Rnw_dir, perl = T)]
-  arquivos_layout_pdf = arquivos_layout_pdf[!grepl("^(capa|graficos).*", arquivos_layout_pdf)]
+  arquivos_layout_pdf = arquivos_layout_pdf[!grepl("^(capa|graficos|introducao).*", arquivos_layout_pdf)]
   
   recorta_layouts = lapply(arquivos_layout_pdf, function(x) recortarFile(paste0(origem, x), "pdf/layouts/"))
   recorta_volumes = lapply(arquivo_volume_pdf, function(x) recortarFile(paste0(origem, x), "pdf/"))

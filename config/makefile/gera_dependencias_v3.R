@@ -16,7 +16,8 @@ dependencias = c("data/acao_territorios.csv",
                  "Rnw/3_PROGRAMAS_COMPLETO.Rnw", 
                  "Rnw/VALOR_PROGRAMAS.Rnw",
                  "Rnw/3.volume3.Rnw",
-                 "Rnw/capaPPAG.pdf")
+                 "Rnw/capaPPAG.pdf",
+                 "Rnw/introducao.pdf")
 
 arquivos = paste0(dependencias)
 write(arquivos, file = stdout())

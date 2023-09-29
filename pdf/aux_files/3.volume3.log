@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2018) (preloaded format=pdflatex 2020.5.14)  29 SEP 2023 00:05
+This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2018) (preloaded format=pdflatex 2020.5.14)  29 SEP 2023 13:03
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1103,7 +1103,7 @@ Package gensymb Info: Using \textmu for \micro on input line 7.
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 
-<capaPPAG.pdf, id=768, 614.295pt x 794.97pt>
+<capaPPAG.pdf, id=772, 614.295pt x 794.97pt>
 File: capaPPAG.pdf Graphic file (type pdf)
  <use capaPPAG.pdf>
 Package pdftex.def Info: capaPPAG.pdf used on input line 14.
@@ -1113,7 +1113,7 @@ File: capaPPAG.pdf Graphic file (type pdf)
 <use capaPPAG.pdf>
 Package pdftex.def Info: capaPPAG.pdf used on input line 14.
 (pdftex.def)             Requested size: 628.01161pt x 812.77527pt.
- <capaPPAG.pdf, id=771, page=2, 614.295pt x 794.97pt>
+ <capaPPAG.pdf, id=775, page=2, 614.295pt x 794.97pt>
 File: capaPPAG.pdf Graphic file (type pdf)
 
 <use capaPPAG.pdf, page 2>
@@ -1191,14 +1191,14 @@ LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <14.4> not available
 (Font)              Font shape `T1/phv/b/n' tried instead on input line 42.
  (/home/rstudio/3.volume3.toc
 LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <9> not available
-(Font)              Font shape `T1/phv/b/n' tried instead on input line 1.
+(Font)              Font shape `T1/phv/b/n' tried instead on input line 2.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <9> on input line 1.
+(Font)              <9> on input line 2.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 1.
+(Font)              <6> on input line 2.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <5> on input line 1.
-LaTeX Font Info:    Try loading font information for TS1+phv on input line 1.
+(Font)              <5> on input line 2.
+LaTeX Font Info:    Try loading font information for TS1+phv on input line 2.
 
 (/opt/texmf-local/tex/latex/psnfss/ts1phv.fd
 File: ts1phv.fd 2001/06/04 scalable font definitions for TS1/phv.
@@ -1209,12 +1209,350 @@ File: ts1phv.fd 2001/06/04 scalable font definitions for TS1/phv.
 \openout5 = `3.volume3.toc'.
 
  [9]
+<introducao.pdf, id=1076, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf>
+Package pdftex.def Info: introducao.pdf used on input line 47.
+(pdftex.def)             Requested size: 344.005pt x 445.18016pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf>
+Package pdftex.def Info: introducao.pdf used on input line 47.
+(pdftex.def)             Requested size: 344.005pt x 445.18016pt.
+ <introducao.pdf, id=1079, page=1, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 1>
+Package pdftex.def Info: introducao.pdf, page1 used on input line 47.
+(pdftex.def)             Requested size: 614.29349pt x 794.96806pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 1>
+Package pdftex.def Info: introducao.pdf, page1 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 1>
+Package pdftex.def Info: introducao.pdf, page1 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 1>
+Package pdftex.def Info: introducao.pdf, page1 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 1>
+Package pdftex.def Info: introducao.pdf, page1 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [10 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1095, page=2, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 2>
+Package pdftex.def Info: introducao.pdf, page2 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 2>
+Package pdftex.def Info: introducao.pdf, page2 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 2>
+Package pdftex.def Info: introducao.pdf, page2 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [11 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1100, page=3, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 3>
+Package pdftex.def Info: introducao.pdf, page3 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 3>
+Package pdftex.def Info: introducao.pdf, page3 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 3>
+Package pdftex.def Info: introducao.pdf, page3 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [12 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1119, page=4, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 4>
+Package pdftex.def Info: introducao.pdf, page4 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 4>
+Package pdftex.def Info: introducao.pdf, page4 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 4>
+Package pdftex.def Info: introducao.pdf, page4 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [13 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1124, page=5, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 5>
+Package pdftex.def Info: introducao.pdf, page5 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 5>
+Package pdftex.def Info: introducao.pdf, page5 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 5>
+Package pdftex.def Info: introducao.pdf, page5 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [14 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1137, page=6, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 6>
+Package pdftex.def Info: introducao.pdf, page6 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 6>
+Package pdftex.def Info: introducao.pdf, page6 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 6>
+Package pdftex.def Info: introducao.pdf, page6 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [15 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1143, page=7, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 7>
+Package pdftex.def Info: introducao.pdf, page7 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 7>
+Package pdftex.def Info: introducao.pdf, page7 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 7>
+Package pdftex.def Info: introducao.pdf, page7 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [16 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1160, page=8, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 8>
+Package pdftex.def Info: introducao.pdf, page8 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 8>
+Package pdftex.def Info: introducao.pdf, page8 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 8>
+Package pdftex.def Info: introducao.pdf, page8 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [17 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1170, page=9, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 9>
+Package pdftex.def Info: introducao.pdf, page9 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 9>
+Package pdftex.def Info: introducao.pdf, page9 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 9>
+Package pdftex.def Info: introducao.pdf, page9 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [18 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1184, page=10, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 10>
+Package pdftex.def Info: introducao.pdf, page10 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 10>
+Package pdftex.def Info: introducao.pdf, page10 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 10>
+Package pdftex.def Info: introducao.pdf, page10 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [19 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1202, page=11, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 11>
+Package pdftex.def Info: introducao.pdf, page11 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 11>
+Package pdftex.def Info: introducao.pdf, page11 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 11>
+Package pdftex.def Info: introducao.pdf, page11 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [20 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1207, page=12, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 12>
+Package pdftex.def Info: introducao.pdf, page12 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 12>
+Package pdftex.def Info: introducao.pdf, page12 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 12>
+Package pdftex.def Info: introducao.pdf, page12 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [21 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1213, page=13, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 13>
+Package pdftex.def Info: introducao.pdf, page13 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 13>
+Package pdftex.def Info: introducao.pdf, page13 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 13>
+Package pdftex.def Info: introducao.pdf, page13 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [22 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1218, page=14, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 14>
+Package pdftex.def Info: introducao.pdf, page14 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 14>
+Package pdftex.def Info: introducao.pdf, page14 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 14>
+Package pdftex.def Info: introducao.pdf, page14 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [23 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1224, page=15, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 15>
+Package pdftex.def Info: introducao.pdf, page15 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 15>
+Package pdftex.def Info: introducao.pdf, page15 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 15>
+Package pdftex.def Info: introducao.pdf, page15 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [24 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1230, page=16, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 16>
+Package pdftex.def Info: introducao.pdf, page16 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 16>
+Package pdftex.def Info: introducao.pdf, page16 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 16>
+Package pdftex.def Info: introducao.pdf, page16 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [25 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1241, page=17, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 17>
+Package pdftex.def Info: introducao.pdf, page17 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 17>
+Package pdftex.def Info: introducao.pdf, page17 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 17>
+Package pdftex.def Info: introducao.pdf, page17 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [26 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1246, page=18, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 18>
+Package pdftex.def Info: introducao.pdf, page18 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 18>
+Package pdftex.def Info: introducao.pdf, page18 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 18>
+Package pdftex.def Info: introducao.pdf, page18 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [27 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1252, page=19, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 19>
+Package pdftex.def Info: introducao.pdf, page19 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 19>
+Package pdftex.def Info: introducao.pdf, page19 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 19>
+Package pdftex.def Info: introducao.pdf, page19 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [28 </home/rstudio/introducao.pdf>]
+<introducao.pdf, id=1277, page=20, 614.295pt x 794.97pt>
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 20>
+Package pdftex.def Info: introducao.pdf, page20 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+ <use introducao.pdf, page 20>
+Package pdftex.def Info: introducao.pdf, page20 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+File: introducao.pdf Graphic file (type pdf)
+
+<use introducao.pdf, page 20>
+Package pdftex.def Info: introducao.pdf, page20 used on input line 47.
+(pdftex.def)             Requested size: 614.58406pt x 795.3441pt.
+ [29 </home/rstudio/introducao.pdf>]
 LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <20.74> not available
-(Font)              Font shape `T1/phv/b/n' tried instead on input line 53.
+(Font)              Font shape `T1/phv/b/n' tried instead on input line 55.
+ [30
 
-[10
-
-] [11
+] [31
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -1250,245 +1588,49 @@ LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <20.74> not available
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <6.02252> not available
-(Font)              Font shape `T1/phv/b/n' tried instead on input line 67.
+(Font)              Font shape `T1/phv/b/n' tried instead on input line 69.
 LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <8> not available
-(Font)              Font shape `T1/phv/b/n' tried instead on input line 67.
-LaTeX Font Info:    Calculating math sizes for size <6.02252> on input line 73.
+(Font)              Font shape `T1/phv/b/n' tried instead on input line 69.
+LaTeX Font Info:    Calculating math sizes for size <6.02252> on input line 75.
 
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <4.21574> not available
-(Font)              size <5> substituted on input line 73.
+(Font)              size <5> substituted on input line 75.
 
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <3.01126> not available
-(Font)              size <5> substituted on input line 73.
+(Font)              size <5> substituted on input line 75.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <4.21574> not available
-(Font)              size <5> substituted on input line 73.
+(Font)              size <5> substituted on input line 75.
 
 
 LaTeX Font Warning: Font shape `OML/cmm/m/it' in size <3.01126> not available
-(Font)              size <5> substituted on input line 73.
+(Font)              size <5> substituted on input line 75.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <4.21574> not available
-(Font)              size <5> substituted on input line 73.
+(Font)              size <5> substituted on input line 75.
 
 
 LaTeX Font Warning: Font shape `OMS/cmsy/m/n' in size <3.01126> not available
-(Font)              size <5> substituted on input line 73.
+(Font)              size <5> substituted on input line 75.
 
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6.02252> on input line 73.
+(Font)              <6.02252> on input line 75.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <4.21574> on input line 73.
+(Font)              <4.21574> on input line 75.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <3.01126> on input line 73.
+(Font)              <3.01126> on input line 75.
 LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <7> not available
-(Font)              Font shape `T1/phv/b/n' tried instead on input line 97.
-[12
-
-] [13
-
-] [14
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [15
-
-
-] [16
-
-] [17] [18
-
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [19
-
-] [20
-
-] [21
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [22
-
-] [23
-
-] [24] [25] [26]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
-
-[27
-
-
-] [28
-
-] [29] [30] [31]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [32
-
+(Font)              Font shape `T1/phv/b/n' tried instead on input line 99.
+[32
 
 ] [33
 
-] [34] [35
+] [34
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -1523,9 +1665,13 @@ LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <7> not available
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [36
+ [35
+
+
+] [36
 
 ] [37] [38
+
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -1562,51 +1708,9 @@ LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <7> not available
 
  [39
 
-
 ] [40
 
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [41
-
-
-]
-[42
-
-] [43] [44
-
-] [45
+] [41
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -1641,52 +1745,50 @@ LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <7> not available
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [46
+ [42
+
+] [43
+
+] [44] [45] [46]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 
-] [47
+[47
+
 
 ] [48
 
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [49
-
-
-] [50
-
-] [51]
+] [49] [50] [51]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -1724,7 +1826,7 @@ LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <7> not available
 
 ] [53
 
-] [54] [55] [56
+] [54] [55
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -1759,13 +1861,9 @@ LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <7> not available
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
+ [56
 
-[57
-
-
-] [58
-
-] [59
+] [57] [58
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -1800,48 +1898,10 @@ LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <7> not available
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [60
+ [59
 
 
-] [61
-
-] [62]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [63
-
-
-] [64
+] [60
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -1876,15 +1936,55 @@ LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <7> not available
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [65
+ [61
 
 
-] [66
+]
+[62
+
+] [63] [64
+
+] [65
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [66
+
 
 ] [67
 
 ] [68
-
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -1921,10 +2021,248 @@ LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <7> not available
 
  [69
 
+
 ] [70
 
 ] [71]
-[72] [73
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [72
+
+
+] [73
+
+] [74] [75] [76
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+
+[77
+
+
+] [78
+
+] [79
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [80
+
+
+] [81
+
+] [82]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [83
+
+
+] [84
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [85
+
+
+] [86
+
+] [87
+
+] [88
+
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [89
+
+] [90
+
+] [91]
+[92] [93
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -1963,193 +2301,17 @@ LaTeX Font Info:    Font shape `T1/phv/bx/n' in size <7> not available
 Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
 
-[74
+[94
 
-] [75
+] [95
 
-] [76] [77] [78
-
-] [79
-
-] [80
-
-] [81
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [82
-
-
-] [83] [84
-
-] [85] [86
-
-] [87
-
-] [88]
-[89
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [90
-
-
-] [91
-
-] [92
-
-] [93
-
-] [94
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [95
-
-
-] [96
-
-] [97] [98
+] [96] [97] [98
 
 ] [99
 
-] [100]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+] [100
 
- [101
-
-
-] [102
-
-]
-[103] [104
-
-] [105] [106] [107
-
-] [108
+] [101
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -2184,9 +2346,17 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [109
+ [102
 
-] [110
+
+] [103] [104
+
+] [105] [106
+
+]
+[107
+
+] [108] [109
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -2221,51 +2391,18 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [111
+ [110
 
+
+] [111
 
 ] [112
 
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [113
-
+] [113
 
 ] [114
 
 ]
-[115]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -2298,14 +2435,17 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [116
+ [115
 
 
-] [117
+] [116
 
-] [118] [119
+] [117] [118
 
 ]
+[119
+
+] [120]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -2338,128 +2478,18 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [120
+ [121
 
 
-] [121
+] [122
 
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+] [123] [124
 
- [122
-
-
-] [123
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [124
-
-
-] [125
-
-] [126
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
-
-[127
+] [125] [126] [127
 
 ] [128
 
-] [129]
+]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -2492,12 +2522,50 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [130
+ [129
+
+] [130
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 
-] [131
+[131
 
-] [132]
+
+] [132
+
+]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -2535,12 +2603,45 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
 ] [134
 
-] [135] [136] [137
+] [135]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-] [138
+ [136
 
-]
-[139
+
+] [137
+
+] [138] [139
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -2616,9 +2717,10 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
  [142
 
 
-] [143
+]
+[143
 
-] [144]
+]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -2651,18 +2753,13 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [145
+ [144
 
+
+] [145
 
 ] [146
 
-] [147] [148] [149] [150]
-[151
-
-] [152
-
-] [153
-
 ]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
@@ -2696,12 +2793,11 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [154
+ [147
 
+] [148
 
-] [155
-
-]
+] [149]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -2734,14 +2830,55 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [156
+ [150
 
 
-] [157
+] [151
+
+] [152]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [153
+
+
+] [154
+
+]
+[155] [156] [157
 
 ] [158
 
-] [159] [160
+] [159
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -2776,13 +2913,10 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [161
+ [160
 
-] [162
 
-]
-[163
-
+] [161
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -2817,51 +2951,55 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [164
+ [162
 
-] [165
+
+] [163
+
+] [164]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [165
+
 
 ] [166
 
-] [167]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+]
+[167] [168] [169] [170] [171
 
- [168
+] [172
 
-
-] [169
-
-] [170] [171] [172
+] [173
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -2896,15 +3034,10 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [173
+ [174
 
 
-] [174
-
-]
-[175
-
-] [176
+] [175
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -2939,12 +3072,55 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [177
+ [176
 
+
+] [177
 
 ] [178
 
-] [179] [180] [181] [182] [183
+]
+[179] [180
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [181
+
+] [182
+
+] [183
+
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -2983,12 +3159,48 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
 ] [185
 
-] [186]
-[187] [188
+] [186
+
+] [187]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [188
+
 
 ] [189
 
-] [190
+] [190]
+[191] [192
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -3023,14 +3235,16 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [191
+ [193
 
 
-] [192
+] [194
 
-] [193
+] [195
 
-] [194] [195] [196]
+] [196
+
+]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -3068,48 +3282,8 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
 ] [198
 
-]
-[199] [200
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [201
-
-
-] [202
-
-] [203
+] [199] [200] [201] [202]
+[203
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -3148,7 +3322,11 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
 ] [205
 
-] [206] [207] [208] [209
+] [206] [207] [208
+
+] [209
+
+] [210
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -3183,15 +3361,15 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [210
+ [211
 
-
-]
-[211
 
 ] [212
 
-]
+] [213
+
+] [214]
+[215] [216]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -3224,50 +3402,12 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [213
+ [217
 
-] [214
 
-] [215
+] [218
 
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [216
-
-] [217
-
-] [218] [219
+] [219] [220
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -3302,13 +3442,12 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [220
+ [221
 
-] [221
 
-] [222]
-[223
+] [222
 
+] [223
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -3347,7 +3486,10 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
 ] [225
 
-] [226] [227]
+] [226]
+[227] [228] [229
+
+]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -3380,12 +3522,12 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [228
+ [230
 
 
-] [229
+] [231
 
-] [230] [231] [232
+] [232
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -3424,8 +3566,9 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
 ] [234
 
+] [235
+
 ]
-[235] [236]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -3458,12 +3601,14 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [237
+ [236
 
+] [237
 
-] [238
+] [238]
+[239
 
-] [239]
+]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -3498,10 +3643,10 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
  [240
 
-
 ] [241
 
-] [242
+] [242] [243
+
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -3536,9 +3681,50 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [243
+ [244
 
-] [244
+] [245
+
+] [246] [247]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [248
+
+
+] [249
+
+] [250]
+[251] [252
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -3573,130 +3759,11 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [245
+ [253
 
+] [254
 
-] [246
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
-
-[247
-
-
-] [248
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [249
-
-
-] [250
-
-] [251] [252] [253
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [254
-
-] [255
-
-] [256
-
-]
+] [255] [256]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -3731,10 +3798,10 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
  [257
 
+
 ] [258
 
-]
-[259] [260] [261] [262] [263]
+] [259]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -3767,12 +3834,126 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [264
+ [260
 
 
-] [265
+] [261
 
-] [266] [267] [268
+] [262
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+
+[263
+
+] [264
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [265
+
+
+] [266
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [267
+
+
+] [268
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -3812,46 +3993,7 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
 ] [270
 
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
-
-[271
-
-
-] [272
-
-] [273] [274] [275
+] [271] [272] [273
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -3886,12 +4028,90 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [276
+ [274
 
-] [277
+]
+[275
 
-] [278] [279] [280] [281] [282]
-[283] [284] [285] [286] [287] [288
+] [276
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [277
+
+] [278
+
+] [279] [280] [281] [282] [283]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [284
+
+
+] [285
+
+] [286]
+[287] [288
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -3928,10 +4148,48 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
  [289
 
+
 ] [290
 
-] [291] [292] [293] [294]
-[295
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [291
+
+
+] [292
+
+] [293] [294] [295
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -3970,48 +4228,8 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
 ] [297
 
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [298
-
-
-] [299] [300
-
-] [301] [302] [303] [304] [305] [306]
-[307
-
-] [308
+] [298]
+[299] [300] [301] [302] [303] [304] [305] [306] [307] [308
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -4050,47 +4268,8 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
 ] [310
 
-] [311
-
 ]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [312
-
-
-] [313
-
-] [314] [315
+[311] [312] [313] [314] [315
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -4129,9 +4308,6 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
 ] [317
 
-] [318]
-[319] [320] [321] [322
-
 ]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
@@ -4165,11 +4341,13 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [323
+ [318
 
-] [324
 
-] [325] [326] [327
+] [319] [320
+
+] [321] [322]
+[323] [324] [325] [326] [327
 
 ] [328
 
@@ -4210,6 +4388,8 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
 ] [330
 
+] [331
+
 ]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
@@ -4243,50 +4423,13 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
+ [332
 
-[331
-
-
-] [332
 
 ] [333
 
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [334
-
-] [335
+] [334]
+[335
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -4323,12 +4466,9 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
  [336
 
-
 ] [337
 
-] [338
-
-] [339
+] [338] [339] [340] [341] [342
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -4363,19 +4503,14 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [340
-
-
-] [341
-
-] [342
-
-]
-[343
+ [343
 
 ] [344
 
-] [345
+] [345] [346]
+[347
+
+] [348
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -4410,12 +4545,9 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [346
+ [349
 
-
-] [347
-
-] [348] [349
+] [350
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -4450,46 +4582,10 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [350
+ [351
 
 
-] [351
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [352
-
+] [352
 
 ] [353
 
@@ -4528,9 +4624,7 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
  [354
 
-
-]
-[355
+] [355
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -4570,6 +4664,11 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
 ] [357
 
+] [358
+
+]
+[359
+
 ]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
@@ -4603,84 +4702,14 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [358
+ [360
 
 
-] [359
-
-] [360]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [361
-
+] [361
 
 ] [362
 
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [363
-
+] [363
 
 ] [364
 
@@ -4721,52 +4750,10 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
  [366
 
-]
-[367
 
-] [368
+] [367
 
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [369
-
-] [370
-
-] [371
-
-] [372
-
+] [368] [369
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -4801,13 +4788,123 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [373
+ [370
 
-] [374
+
+]
+[371
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [372
+
+
+] [373
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [374
+
 
 ] [375
 
-] [376
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [376
+
 
 ] [377
 
@@ -4846,12 +4943,89 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
  [378
 
+
+] [379
+
+] [380]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [381
+
+
+] [382
+
 ]
-[379
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-] [380
 
-] [381] [382] [383] [384] [385]
+[383
+
+
+] [384
+
+] [385
+
+]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -4886,11 +5060,9 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
  [386
 
-
 ] [387
 
-] [388] [389] [390]
-[391
+] [388
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -4925,14 +5097,14 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [392
+ [389
 
-] [393
+] [390
 
-] [394] [395
+] [391
 
-] [396] [397] [398] [399] [400] [401] [402]
-[403
+] [392
+
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -4967,52 +5139,16 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [404
+ [393
 
+] [394
 
-] [405
+]
+[395
 
-] [406] [407] [408]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+] [396
 
- [409
-
-
-] [410
-
-] [411
-
-] [412
+] [397
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -5047,12 +5183,52 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [413
+ [398
 
-] [414
+] [399
+
+] [400
+
+] [401] [402] [403] [404] [405]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [406
+
 
 ]
-[415] [416] [417
+[407
+
+] [408] [409] [410] [411
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -5087,15 +5263,14 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [418
+ [412
 
-] [419
+] [413
 
-] [420] [421
+] [414] [415
 
-] [422
-
-] [423
+] [416] [417] [418]
+[419] [420] [421] [422] [423
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -5135,7 +5310,7 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
 ] [425
 
-] [426]
+] [426] [427] [428]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -5168,54 +5343,16 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
+ [429
 
-[427
 
-
-] [428
-
-] [429] [430
+] [430
 
 ]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [431
-
+[431
 
 ] [432
 
-] [433] [434] [435
-
 ]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
@@ -5249,10 +5386,11 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [436
+ [433
 
+] [434
 
-] [437
+] [435] [436] [437
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -5289,52 +5427,14 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
  [438
 
+] [439
+
+] [440] [441
+
+] [442
 
 ]
-[439
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [440
-
-
-] [441
-
-] [442] [443] [444] [445
-
-] [446] [447
-
+[443
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -5369,9 +5469,50 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [448
+ [444
 
-] [449
+
+] [445
+
+] [446]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [447
+
+
+] [448
+
+] [449] [450
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -5406,53 +5547,13 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [450
+ [451
 
 
-]
-[451
+] [452
 
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [452
-
-
-] [453
-
-] [454] [455
-
-] [456] [457] [458
+] [453] [454]
+[455
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -5487,50 +5588,10 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [459
-
-] [460
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [461
+ [456
 
 
-] [462
-
-]
-[463] [464] [465
+] [457
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -5565,9 +5626,54 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [466
+ [458
 
-] [467
+
+] [459
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [460
+
+
+] [461
+
+] [462] [463] [464] [465
+
+] [466]
+[467
+
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -5604,13 +5710,47 @@ Overfull \vbox (7.72809pt too high) has occurred while \output is active []
 
  [468
 
-
 ] [469
 
 ]
-LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 53335.
- [470] [471]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [470
+
+
+] [471
+
+]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -5648,44 +5788,9 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 
 ] [473
 
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+] [474] [475
 
- [474
-
-
-]
-[475
+] [476] [477] [478
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -5720,46 +5825,8 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [476
 
-
-] [477] [478
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [479
-
+[479
 
 ] [480
 
@@ -5801,43 +5868,7 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 
 ] [482
 
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [483
-
-
-] [484
+] [483] [484] [485
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -5872,10 +5903,9 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [485
+ [486
 
-
-] [486
+] [487
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -5910,14 +5940,52 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
+ [488
 
-[487
-
-
-] [488
 
 ] [489
 
+]
+LaTeX Font Info:    External font `cmex10' loaded for size
+(Font)              <8> on input line 53337.
+ [490]
+[491]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [492
+
+
+] [493
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -5952,48 +6020,10 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [490
+ [494
 
-] [491
 
-] [492
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [493
-
-] [494
+] [495
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -6028,48 +6058,10 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [495
+ [496
 
 
-] [496
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [497
-
-
-] [498
+] [497] [498
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -6104,13 +6096,48 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-
-[499
+ [499
 
 
 ] [500
 
-] [501
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [501
+
+
+] [502
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -6145,9 +6172,9 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [502
 
-] [503
+[503
+
 
 ] [504
 
@@ -6186,45 +6213,8 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 
  [505
 
+
 ] [506
-
-] [507] [508]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [509
-
-
-] [510
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -6259,13 +6249,89 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
+ [507
 
-[511
 
+] [508
+
+] [509
+
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [510
+
+] [511
 
 ] [512
 
-] [513] [514
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [513
+
+] [514
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -6300,7 +6366,9 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [515
+
+[515
+
 
 ] [516
 
@@ -6380,7 +6448,9 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 
 ] [520
 
-] [521]
+] [521
+
+]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -6415,47 +6485,9 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 
  [522
 
+] [523
 
-]
-[523
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [524
-
-
-] [525
+] [524
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -6490,12 +6522,48 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [526
+ [525
+
+] [526
+
+]
+[527] [528]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [529
 
 
-] [527
-
-] [528] [529
+] [530
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -6530,12 +6598,12 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [530
+ [531
 
 
-] [531
+] [532
 
-] [532] [533
+] [533] [534
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -6570,52 +6638,291 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [534
-
-]
-[535
+ [535
 
 ] [536
 
-] [537] [538
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-] [539] [540
+ [537
 
-] [541] [542
+
+] [538
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+
+[539
+
+
+] [540
+
+] [541]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [542
+
 
 ] [543
 
-] [544
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [544
+
 
 ] [545
 
-] [546
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [546
+
+
+] [547
+
+] [548] [549
 
 ]
-[547
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-] [548
+ [550
 
-] [549
 
-] [550] [551] [552
+]
+[551
 
-] [553
+] [552] [553
 
-] [554
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [554
 
 ] [555
 
-] [556] [557] [558
+] [556
+
+] [557] [558
+
+] [559] [560
+
+] [561] [562
 
 ]
-[559] [560
-
-] [561
-
-] [562
-
-] [563
+[563
 
 ] [564
 
@@ -6629,21 +6936,24 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 
 ] [569
 
-] [570
+] [570] [571] [572
+
+] [573
+
+] [574
 
 ]
-[571
-
-] [572] [573] [574] [575
+[575
 
 ] [576] [577] [578
 
-] [579
+] [579] [580
 
-] [580
+] [581
 
-] [581] [582]
-[583
+] [582
+
+] [583
 
 ] [584
 
@@ -6651,38 +6961,27 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 
 ] [586
 
-] [587
+]
+[587
 
 ] [588
 
-] [589] [590
+] [589
+
+] [590
 
 ] [591
 
-] [592
+] [592] [593] [594] [595
 
-] [593
-
-] [594
+] [596] [597] [598
 
 ]
-[595
-
-] [596
-
-] [597
-
-] [598
-
-] [599
+[599
 
 ] [600
 
-] [601
-
-] [602
-
-] [603
+] [601] [602] [603
 
 ] [604
 
@@ -6690,14 +6989,14 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 
 ] [606
 
+] [607
+
+] [608
+
+] [609] [610
+
 ]
-[607] [608
-
-] [609
-
-] [610
-
-] [611
+[611
 
 ] [612
 
@@ -6713,253 +7012,59 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 
 ] [618
 
-]
-[619
+] [619
 
 ] [620
 
 ] [621
 
-] [622] [623] [624] [625] [626] [627] [628] [629] [630]
-[631] [632] [633] [634] [635] [636] [637] [638] [639] [640] [641] [642]
-[643] [644] [645] [646] [647] [648] [649] [650] [651] [652] [653] [654]
-[655] [656] [657] [658] [659] [660] [661] [662
-
-] [663
-
-] [664
+] [622
 
 ]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+[623
 
- [665
+] [624
 
+] [625
 
-] [666
+] [626
+
+] [627] [628
+
+] [629
+
+] [630
+
+] [631
+
+] [632
+
+] [633
+
+] [634
 
 ]
-[667
+[635
 
+] [636
 
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+] [637
 
- [668
+] [638
 
-] [669
+] [639
 
-] [670
+] [640
+
+] [641
+
+] [642] [643] [644] [645] [646]
+[647] [648] [649] [650] [651] [652] [653] [654] [655] [656] [657] [658]
+[659] [660] [661] [662] [663] [664] [665] [666] [667] [668] [669] [670]
+[671] [672] [673] [674] [675] [676] [677] [678] [679] [680] [681] [682
 
 ]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [671
-
-] [672
-
-] [673] [674] [675
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [676
-
-] [677
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [678
-
-
-]
-[679
-
-] [680] [681] [682]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [683
-
+[683
 
 ] [684
 
@@ -7001,7 +7106,8 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 
 ] [686
 
-] [687] [688] [689
+] [687
+
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -7036,12 +7142,51 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [690
+ [688
+
+] [689
+
+] [690
 
 ]
-[691
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-] [692] [693] [694] [695
+ [691
+
+] [692
+
+] [693] [694]
+[695
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -7080,7 +7225,81 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 
 ] [697
 
-] [698] [699] [700
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [698
+
+
+] [699
+
+] [700] [701] [702]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [703
+
+
+] [704
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -7115,51 +7334,13 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [701
+ [705
 
-] [702
 
-]
-[703] [704] [705
+] [706
 
 ]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [706
-
-] [707
-
-] [708] [709] [710] [711
+[707] [708] [709
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -7194,51 +7375,11 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [712
+ [710
 
-] [713
+] [711
 
-] [714]
-[715] [716] [717] [718
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [719
-
-] [720
-
-] [721
+] [712] [713] [714] [715
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -7273,11 +7414,51 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [722
+ [716
 
-] [723
+] [717
 
-] [724] [725
+] [718]
+[719] [720
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [721
+
+] [722
+
+] [723] [724] [725
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -7314,48 +7495,10 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 
  [726
 
-]
-[727
+] [727
 
-] [728]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [729
-
-
-] [730
-
-] [731
+] [728] [729] [730]
+[731
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -7394,43 +7537,7 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 
 ] [733
 
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [734
-
-
-] [735
+] [734] [735] [736] [737] [738
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -7465,90 +7572,51 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [736
+ [739
 
-
-] [737
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [738
-
-
-]
-[739
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [740
-
+] [740
 
 ] [741
 
-] [742] [743] [744
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
+ [742
+
+]
+[743
+
+] [744] [745
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -7583,13 +7651,11 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [745
-
-] [746
+ [746
 
 ] [747
 
-]
+] [748]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -7622,86 +7688,12 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [748
-
-] [749
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [750
+ [749
 
 
-]
-[751
+] [750
 
-] [752] [753] [754]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [755
-
-
-] [756
+] [751
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -7736,10 +7728,122 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [757
+ [752
+
+] [753
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [754
 
 
-] [758
+]
+[755
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [756
+
+
+] [757
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [758
+
 
 ] [759
 
@@ -7778,48 +7882,11 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 
  [760
 
+
 ] [761
 
-] [762]
-[763] [764] [765] [766] [767] [768] [769] [770] [771]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+] [762] [763] [764
 
- [772
-
-
-] [773
-
-] [774
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -7854,13 +7921,166 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
+ [765
 
-[775
+] [766
+
+]
+[767
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [768
+
+] [769
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [770
+
+
+] [771
+
+] [772] [773] [774]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [775
 
 
 ] [776
 
-] [777
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [777
+
+
+] [778
+
+]
+[779
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -7895,11 +8115,50 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [778
+ [780
 
-] [779
+] [781
 
-] [780] [781] [782] [783
+] [782] [783] [784] [785] [786] [787] [788] [789] [790]
+[791]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [792
+
+
+] [793
+
+] [794
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -7934,134 +8193,12 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [784
+ [795
 
-] [785
-
-] [786]
-[787] [788
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [789
-
-
-] [790
-
-] [791] [792] [793
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [794
-
-] [795
 
 ] [796
 
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [797
-
-
-] [798
-
-]
-[799] [800
-
-] [801
+] [797
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -8096,50 +8233,12 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [802
+ [798
 
-] [803
+] [799
 
-] [804
-
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
- [805
-
-] [806
-
-] [807
+] [800] [801] [802]
+[803
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -8174,51 +8273,51 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [808
+ [804
 
-] [809
+] [805
+
+] [806] [807] [808
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [809
+
 
 ] [810
 
-]
-*geometry* verbose mode - [ newgeometry ] result:
-* driver: pdftex
-* paper: <default>
-* layout: <same size as paper>
-* layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
-* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
-* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
-* \paperwidth=614.295pt
-* \paperheight=794.96999pt
-* \textwidth=608.295pt
-* \textheight=671.11987pt
-* \oddsidemargin=-69.26999pt
-* \evensidemargin=-69.26999pt
-* \topmargin=-80.81725pt
-* \headheight=12.0pt
-* \headsep=25.0pt
-* \topskip=10.0pt
-* \footskip=30.0pt
-* \marginparwidth=65.0pt
-* \marginparsep=11.0pt
-* \columnsep=10.0pt
-* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
-* \hoffset=0.0pt
-* \voffset=0.0pt
-* \mag=1000
-* \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
-* \@reversemarginfalse
-* (1in=72.27pt=25.4mm, 1cm=28.453pt)
-
-
-[811
-
-] [812
-
-] [813
+] [811] [812] [813
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -8255,9 +8354,12 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 
  [814
 
-] [815
+]
+[815
 
-] [816] [817]
+] [816
+
+]
 *geometry* verbose mode - [ newgeometry ] result:
 * driver: pdftex
 * paper: <default>
@@ -8290,34 +8392,270 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
- [818
+ [817
 
 
-] [819
+] [818
 
-] [820] [821]
-Package atveryend Info: Empty hook `BeforeClearDocument' on input line 94425.
-Package atveryend Info: Empty hook `AfterLastShipout' on input line 94425.
+] [819] [820
 
-(/home/rstudio/3.volume3.aux)
-Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 94425.
+] [821
 
-Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 94425
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [822
+
+] [823
+
+] [824
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [825
+
+] [826
+
+]
+[827
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [828
+
+] [829
+
+] [830
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [831
+
+] [832
+
+] [833
+
+]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [834
+
+] [835
+
+] [836] [837]
+*geometry* verbose mode - [ newgeometry ] result:
+* driver: pdftex
+* paper: <default>
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(3.0pt, 608.295pt, 3.0pt)
+* v-part:(T,H,B)=(28.45274pt, 671.11987pt, 95.39737pt)
+* \paperwidth=614.295pt
+* \paperheight=794.96999pt
+* \textwidth=608.295pt
+* \textheight=671.11987pt
+* \oddsidemargin=-69.26999pt
+* \evensidemargin=-69.26999pt
+* \topmargin=-80.81725pt
+* \headheight=12.0pt
+* \headsep=25.0pt
+* \topskip=10.0pt
+* \footskip=30.0pt
+* \marginparwidth=65.0pt
+* \marginparsep=11.0pt
+* \columnsep=10.0pt
+* \skip\footins=9.0pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+ [838
+
+
+]
+[839
+
+] [840] [841]
+Package atveryend Info: Empty hook `BeforeClearDocument' on input line 94427.
+Package atveryend Info: Empty hook `AfterLastShipout' on input line 94427.
+ (/home/rstudio/3.volume3.aux)
+Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 94427.
+
+Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 94427
 .
 Package rerunfilecheck Info: File `3.volume3.out' has not changed.
-(rerunfilecheck)             Checksum: 7332596A462D9DB1A6C4DD3DD667B04E;19478.
+(rerunfilecheck)             Checksum: 23A48F14F4346EF4A1B1FF48C781D6F1;19531.
 
 
 LaTeX Font Warning: Size substitutions with differences
 (Font)              up to 1.98874pt have occurred.
 
-Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 94425.
+Package atveryend Info: Empty hook `AtVeryVeryEnd' on input line 94427.
  ) 
 Here is how much of TeX's memory you used:
- 15260 strings out of 494562
- 193899 string characters out of 6177813
- 592089 words of memory out of 5000000
- 15571 multiletter control sequences out of 15000+600000
+ 15349 strings out of 494562
+ 195619 string characters out of 6177813
+ 592126 words of memory out of 5000000
+ 15637 multiletter control sequences out of 15000+600000
  49673 words of font info for 59 fonts, out of 8000000 for 9000
  14 hyphenation exceptions out of 8191
  43i,19n,47p,2508b,548s stack positions out of 5000i,500n,10000p,200000b,80000s
@@ -8325,10 +8663,10 @@ Here is how much of TeX's memory you used:
 /fonts/type1/public/amsfonts/cm/cmmi5.pfb></opt/TinyTeX/texmf-dist/fonts/type1/
 public/amsfonts/cm/cmmi6.pfb></opt/TinyTeX/texmf-dist/fonts/type1/urw/helvetic/
 uhvb8a.pfb></opt/TinyTeX/texmf-dist/fonts/type1/urw/helvetic/uhvr8a.pfb>
-Output written on 3.volume3.pdf (822 pages, 3669569 bytes).
+Output written on 3.volume3.pdf (842 pages, 4355737 bytes).
 PDF statistics:
- 7319 PDF objects out of 7423 (max. 8388607)
- 6398 compressed objects within 64 object streams
- 3142 named destinations out of 3580 (max. 500000)
- 1545 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 7537 PDF objects out of 8907 (max. 8388607)
+ 6518 compressed objects within 66 object streams
+ 3163 named destinations out of 3580 (max. 500000)
+ 1668 words of extra memory for PDF output out of 10000 (max. 10000000)
 

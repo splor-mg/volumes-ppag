@@ -60,6 +60,8 @@
 \newpage
 % \Sumario
 
+\addtocontents{toc}{\protect\renewcommand{\protect\numberline}[1]{}}
+\includepdf[pages=-, addtotoc={1,section,1,INTRODUÇÃO,p1},pagecommand={\thispagestyle{plain}}]{introducao.pdf}
 
 % PROGRAMA_COMPLETO
 <<ProgramasCompleto, echo=FALSE, results=tex>>= 
