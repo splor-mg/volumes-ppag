@@ -8,7 +8,8 @@
 *.aux
 *.out
 *-concordance.tex
-datapackages
+datapackages/**/*.*
+!datapackages/**/datapackage.json
 .idea
 .env
 venv
