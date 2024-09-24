@@ -5,7 +5,7 @@ Este projeto tem por finalidade gerar uma versão em pdf dos volumes 1, 2 refere
 - Volume I:		Anexo I - Programas e Ações por Área Temática
 - Volume II:	Anexo II - Programas e Ãções por Setor de Governo e Anexo III - Programas e Ações Incluídos e Excluídos
 
-Nota: Os arquivos utilizados para geração do volume I e II são referidos no código do projeto em vários momentos como `2.volume_geral` e `3.volume3` respectivamente. Em futuras iterações é necessária uma refatoração de todo o código do projeto para ajustar essas diferenças.
+Nota: Os arquivos utilizados para geração do volume I e II são referidos no código do projeto em vários momentos como `3.volume3` e  `2.volume_geral` respectivamente. Em futuras iterações é necessária uma refatoração de todo o código do projeto para ajustar essas diferenças.
 
 ### Requerimentos
 
@@ -81,12 +81,12 @@ make docker
 dpm install
 ```
 
-1. Converter os bancos .xls para .xlsx e tratar caracteres especiais possivelmente presentes nos arquivos .txt e mover as bases de dados baixadas pelo `dpm install` para a pasta bancos:
+1. Converter os bancos .xls para .xlsx, tratar caracteres especiais possivelmente presentes nos arquivos .txt e mover as bases de dados baixadas pelo `dpm install` para a pasta bancos:
 ```
 make format
 ```
 
-1. Remover todos os bancos .txt da pasta `data/` ou dos arquivos de log da pasta `log/` remanescentes da geração dos volumes do ano anterior. Isso evitará a manutenção de arquivos para UO's que não existem mais e excluíra mensagens de log não atuais. Os comandos para remover todos os arquivos de cada pasta são:
+1. Remover todos os bancos .txt da pasta `data/` ou dos arquivos de log da pasta `log/` remanescentes da geração dos volumes do ano anterior. Isso evitará a manutenção de arquivos para UO's que não existem mais e excluirá mensagens de log não atuais. Os comandos para remover todos os arquivos de cada pasta são:
 ```
 make rm=data
 make rm=log
