@@ -10,6 +10,6 @@
  
  
  
- 
- 
- 
+  source(paste0(dir_codigosR, "/FICHA_TECNICA.R"), encoding = "UTF-8") 
+    
+  # FIM TABELA 

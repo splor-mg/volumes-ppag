@@ -24,6 +24,7 @@ clean: ## Limpa pasta Rnw ou a pasta raiz, colocando .pdf dos volumes em pdf/, d
 format: ## Limpa formatos e salva arquivos .xls em .xlsx e aplica correção de caracteres especiais em .txt
 	@python3 utils/read_html_sisor.py
 	@python3 utils/read_txt_sigplan.py
+	@python3 utils/copy_xslx_apoio.py
 	@python3 utils/unicode_replace.py
 	@Rscript $(VERBOSE) --encoding=utf-8 config/formataBancos.R
 

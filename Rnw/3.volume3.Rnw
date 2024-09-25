@@ -79,11 +79,11 @@
 @
 
 
-% <<FichaTecnica, echo=FALSE, results=tex>>= 
-%   source(paste0(dir_codigosR, "/FICHA_TECNICA.R"), encoding = "UTF-8")
-%   
-%   # FIM TABELA
-% @
+<<FichaTecnica, echo=FALSE, results=tex>>= 
+  source(paste0(dir_codigosR, "/FICHA_TECNICA.R"), encoding = "UTF-8")
+   
+  # FIM TABELA
+@
 
 
 \end{document}

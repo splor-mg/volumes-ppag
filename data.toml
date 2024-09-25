@@ -8,3 +8,8 @@
 [packages.sigplan]
 
 "path" = "https://raw.githubusercontent.com/splor-mg/dados-sigplan-planejamento-2025/main/datapackage.yaml"
+
+[packages.apoio]
+
+"path" = "https://raw.githubusercontent.com/splor-mg/dados-volumes-loa/main/datapackage.yaml"
+"resources" = ["ficha_tecnica"]
