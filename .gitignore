@@ -6,6 +6,7 @@
 *.toc
 *.synctex.gz
 *.aux
+*.log
 *.out
 *-concordance.tex
 datapackages/**/*.*
