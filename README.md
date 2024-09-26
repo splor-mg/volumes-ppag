@@ -86,10 +86,10 @@ dpm install
 make format
 ```
 
-1. Remover todos os bancos .txt da pasta `data/` ou dos arquivos de log da pasta `log/` remanescentes da geração dos volumes do ano anterior. Isso evitará a manutenção de arquivos para UO's que não existem mais e excluirá mensagens de log não atuais. Os comandos para remover todos os arquivos de cada pasta são:
+1. Remover todos os bancos .txt da pasta `data/` ou dos arquivos de log da pasta `logs/` remanescentes da geração dos volumes do ano anterior. Isso evitará a manutenção de arquivos para UO's que não existem mais e excluirá mensagens de log não atuais. Os comandos para remover todos os arquivos de cada pasta são:
 ```
-make rm=data
-make rm=log
+make rm dir=data
+make rm dir=logs
 ```
 
 1. Atualizar todos os bancos .txt e gerar os arquivos dos volumes .pdf. Esse passo pode ser realizado pelos comandos make. Sugere-se montar volume por volume, do mais fácil para o mais dificil segundo a orgem abaixo:
