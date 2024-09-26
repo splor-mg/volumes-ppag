@@ -112,19 +112,6 @@ ler_csv = function(caminho){
 }
 
 
-is_outros_poderes = function(base){
-  
-  # Cria vetor TRUE ou FALSE para identificar as UO's de Outros Poderes
-
-  base$OUTROS_PODERES = 2
-  base[UO_COD %in% c(1011, 2361, 4121, 1031, 
-                     4031, 1051, 1091, 4441, 
-                     4451, 1021, 1441), OUTROS_PODERES:=1]
-  
-  return(base$OUTROS_PODERES)
-}
-
-
 contra_capa_titulo = function(msg, tipo="section"){
 
 # pagina_impar = "\\ifthispageodd{ }{\\afterpage{\\null\\thispagestyle{empty}\\newpage}}"
