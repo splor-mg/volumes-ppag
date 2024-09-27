@@ -10,4 +10,6 @@ items = [
  ]
 
 for item in items:
+    print("Lendo arquivo", item[0])
     shutil.copy(item[0], item[1])
+    print(f"Arquivo salvo em ", item[1])
