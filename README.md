@@ -35,10 +35,9 @@ Nota: É necessário possuir permissão, usuário e senha, para obter a imagem d
 ```R
 load_programas = function(base) {
 	[...]
-	`Previsão Orçamentária 2024`                              = readr::col_double(),
-	`Previsão Orçamentária 2025`                              = readr::col_double(),
-	`Previsão Orçamentária 2026`                              = readr::col_double(),
-	`Previsão Orçamentária 2027`                              = readr::col_double(),
+	# As colunas de previsão orçamentária são geradas dinamicamente
+	# baseadas no arquivo config/suporte/anos.txt
+	!!!gerar_colunas_previsao_orcamentaria(ler_anos()),
 	[...]
 ```
 
@@ -54,7 +53,7 @@ ler_indicadores_planejamento = function(caminho){
                         "exclusao.logica.do.indicador", 
                         "unidade.de.medida", 
                         "indice.de.referencia", 
-                        "em.apuracao...2024.", 
+                        paste0("em.apuracao...", min(ler_anos()), "."), 
                         "data.de.apuracao", 
                         varsValores)
     [...]

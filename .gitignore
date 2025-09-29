@@ -13,6 +13,7 @@ datapackages/**/*.*
 !datapackages/**/datapackage.json
 .idea
 .env
+.venv/
 venv
 __pycache__
 *t2d

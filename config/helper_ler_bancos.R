@@ -1,48 +1,93 @@
 suppressWarnings(suppressMessages(require(data.table)))
 suppressWarnings(suppressMessages(require(readxl)))
 
+# Função para ler anos do arquivo anos.txt
+ler_anos = function() {
+  anos_texto = readLines("config/suporte/anos.txt", warn = FALSE)
+  anos_texto = anos_texto[anos_texto != ""]  # Remove linhas vazias
+  anos = as.numeric(unlist(strsplit(anos_texto, " ")))
+  return(anos[!is.na(anos)])  # Remove valores NA
+}
+
+# Função para gerar definições de colunas de previsão orçamentária
+gerar_colunas_previsao_orcamentaria = function(anos) {
+  colunas = list()
+  for(ano in anos) {
+    colunas[[paste0("`Previsão Orçamentária ", ano, "`")]] = readr::col_double()
+  }
+  return(colunas)
+}
+
+# Função para gerar definições de colunas de previsão física
+gerar_colunas_previsao_fisica = function(anos) {
+  colunas = list()
+  for(ano in anos) {
+    colunas[[paste0("`Previsão Física ", ano, "`")]] = readr::col_double()
+  }
+  return(colunas)
+}
+
+# Função para gerar definições de colunas de previsão para indicadores
+gerar_colunas_previsao_indicadores = function(anos) {
+  colunas = list()
+  for(ano in anos) {
+    colunas[[paste0("`Previsão para ", ano, "`")]] = readr::col_double()
+    colunas[[paste0("`Em apuração? (", ano, ")`")]] = readr::col_character()
+  }
+  return(colunas)
+}
+
 # Carrega bases do Sigplan
 # PROGRAMAS ---------------------------------------------------------------
 
 load_programas = function(base) {
+  # Lê os anos do arquivo anos.txt
+  anos = ler_anos()
+  
+  # Gera as colunas de previsão orçamentária dinamicamente
+  colunas_previsao = gerar_colunas_previsao_orcamentaria(anos)
+  
+  # Cria a especificação de colunas combinando as fixas com as dinâmicas
+  col_spec = c(
+    list(
+      `Código do Programa`                                       = readr::col_integer(),
+      `Nome do Programa`                                        = readr::col_character(),
+      `Exclusão Lógica do Programa`                             = readr::col_character(),
+      `Programa Novo`                                           = readr::col_character(),
+      `Código da Área Temática`                                 = readr::col_character(),
+      `Área Temática`                                           = readr::col_character(),
+      `Código do Objetivo Estratégico`                          = readr::col_integer(),
+      `Objetivo Estratégico`                                    = readr::col_character(),
+      `Código da Diretriz Estratégica`                          = readr::col_character(),
+      `Diretriz Estratégica`                                    = readr::col_character(),
+      `Justificativa de Inclusão ou Exclusão do Programa`       = readr::col_character(),
+      `Código do Órgão Responsável pelo Programa`               = readr::col_integer(),
+      `Órgão Responsável pelo Programa`                         = readr::col_character(),
+      `Código da Unidade Orçamentária Responsável pelo Programa`= readr::col_integer(),
+      `Unidade Orçamentária Responsável pelo Programa`          = readr::col_character(),
+      Objetivo                                                  = readr::col_character(),
+      Justificativa                                             = readr::col_character(),
+      `Tipo de Programa`                                        = readr::col_character(),
+      `Horizonte Temporal`                                      = readr::col_character(),
+      `Estratégia de Implementação`                             = readr::col_character(),
+      `Unidade Administrativa Responsável pelo Programa`        = readr::col_character()
+    ),
+    colunas_previsao,  # Inclui as colunas de previsão orçamentária dinamicamente
+    list(
+      `Programa Transposto`                                     = readr::col_character(),
+      Causas                                                    = readr::col_character(),
+      `Título do Objetivo de Desenvolvimento Sustentável`       = readr::col_character(),
+      `Subtítulo do Objetivo de Desenvolvimento Sustentável`    = readr::col_character()
+    )
+  )
+  
   x = readr::read_delim(
     file = base,
     delim = '|', 
     locale = readr::locale('pt'),
     quote = '',
     na = '',
-    col_types = 
-      readr::cols(
-        `Código do Programa`                                       = readr::col_integer(),
-        `Nome do Programa`                                        = readr::col_character(),
-        `Exclusão Lógica do Programa`                             = readr::col_character(),
-        `Programa Novo`                                           = readr::col_character(),
-        `Código da Área Temática`                                 = readr::col_character(),
-        `Área Temática`                                           = readr::col_character(),
-        `Código do Objetivo Estratégico`                          = readr::col_integer(),
-        `Objetivo Estratégico`                                    = readr::col_character(),
-        `Código da Diretriz Estratégica`                          = readr::col_character(),
-        `Diretriz Estratégica`                                    = readr::col_character(),
-        `Justificativa de Inclusão ou Exclusão do Programa`       = readr::col_character(),
-        `Código do Órgão Responsável pelo Programa`               = readr::col_integer(),
-        `Órgão Responsável pelo Programa`                         = readr::col_character(),
-        `Código da Unidade Orçamentária Responsável pelo Programa`= readr::col_integer(),
-        `Unidade Orçamentária Responsável pelo Programa`          = readr::col_character(),
-        Objetivo                                                  = readr::col_character(),
-        Justificativa                                             = readr::col_character(),
-        `Tipo de Programa`                                        = readr::col_character(),
-        `Horizonte Temporal`                                      = readr::col_character(),
-        `Estratégia de Implementação`                             = readr::col_character(),
-        `Unidade Administrativa Responsável pelo Programa`        = readr::col_character(),
-        `Previsão Orçamentária 2025`                              = readr::col_double(),
-        `Previsão Orçamentária 2026`                              = readr::col_double(),
-        `Previsão Orçamentária 2027`                              = readr::col_double(),
-        `Previsão Orçamentária 2028`                              = readr::col_double(),
-        `Programa Transposto`                                     = readr::col_character(),
-        Causas                                                    = readr::col_character(),
-        `Título do Objetivo de Desenvolvimento Sustentável`       = readr::col_character(),
-        `Subtítulo do Objetivo de Desenvolvimento Sustentável`    = readr::col_character() 
-      )
+    col_types = do.call(readr::cols, col_spec)
   )
   return(as.data.table(x))
 }
@@ -50,65 +95,72 @@ load_programas = function(base) {
 # ACOES ------------------------------------------------------------------------
 
 load_acoes = function(base) {
+  # Lê os anos do arquivo anos.txt
+  anos = ler_anos()
+  
+  # Gera as colunas de previsão orçamentária e física dinamicamente
+  colunas_previsao_orc = gerar_colunas_previsao_orcamentaria(anos)
+  colunas_previsao_fis = gerar_colunas_previsao_fisica(anos)
+  
+  # Cria a especificação de colunas combinando as fixas com as dinâmicas
+  col_spec = c(
+    list(
+      `Código do Programa`                                      = readr::col_integer(),
+      `Nome do Programa`                                        = readr::col_character(),
+      `Código da Área Temática`                                 = readr::col_character(),
+      `Área Temática`                                           = readr::col_character(),
+      `Exclusão Lógica do Programa`                             = readr::col_character(),
+      `Programa Novo`                                           = readr::col_character(),
+      `Justificativa de Inclusão ou Exclusão do Programa`       = readr::col_character(),
+      `Código da Unidade Orçamentária Responsável pelo Programa`= readr::col_integer(),
+      `Unidade Orçamentária Responsável pelo Programa`          = readr::col_character(),
+      `Código da Unidade Orçamentária Responsável pela Ação`    = readr::col_integer(),
+      `Unidade Orçamentária Responsável pela Ação`              = readr::col_character(),
+      `Código da Função`                                        = readr::col_integer(),
+      Função                                                    = readr::col_character(),
+      `Código da Subfunção`                                     = readr::col_integer(),
+      Subfunção                                                 = readr::col_character(),
+      `Código do Tipo de Ação`                                  = readr::col_integer(),
+      `Tipo de Ação`                                            = readr::col_character(),
+      `Código da Ação`                                          = readr::col_integer(),
+      `Título da Ação`                                          = readr::col_character(),
+      `Código do Identificador de Ação Governamental (IAG)`     = readr::col_integer(),
+      `Identificador de Ação Governamental (IAG)`               = readr::col_character(),
+      #`Código do Tema Estratégico`                              = readr::col_integer(),
+      #`Tema Estratégico`                                        = readr::col_character(),
+      `Código do Projeto Estratégico`                           = readr::col_integer(),
+      `Projeto Estratégico`                                     = readr::col_character(),
+      `Exclusão Lógica da Ação`                                 = readr::col_character(),
+      `Nova Ação`                                               = readr::col_character(),
+      `Justificativa de Inclusão ou Exclusão da Ação`           = readr::col_character(),
+      `Transferida para o SISOR`                                = readr::col_character(),
+      `Unidade Administrativa Responsável pela Ação`            = readr::col_character(),
+      `Base legal`                                              = readr::col_character(),
+      `Finalidade da Ação`                                      = readr::col_character(),
+      `Descrição da Ação`                                       = readr::col_character(),
+      `Código do Público-alvo`                                  = readr::col_integer(),
+      `Público-Alvo`                                            = readr::col_character(),
+      `Código do Produto`                                       = readr::col_integer(),
+      Produto                                                   = readr::col_character(),
+      `Especificação do Produto`                                = readr::col_character(),
+      `Código da Unidade de Medida do Produto`                  = readr::col_integer(),
+      `Unidade de Medida do Produto`                            = readr::col_character()
+    ),
+    colunas_previsao_orc,  # Inclui as colunas de previsão orçamentária dinamicamente
+    colunas_previsao_fis,  # Inclui as colunas de previsão física dinamicamente
+    list(
+      `Ação Transposta`                                         = readr::col_character(),
+      `Setor de Governo`                                        = readr::col_character()
+    )
+  )
+  
   x = readr::read_delim(
     file = base,
     delim = '|', 
     locale = readr::locale('pt'),
     quote = '',
     na = '',
-    col_types = 
-      readr::cols(
-        `Código do Programa`                                      = readr::col_integer(),
-        `Nome do Programa`                                        = readr::col_character(),
-        `Código da Área Temática`                                 = readr::col_character(),
-        `Área Temática`                                           = readr::col_character(),
-        `Exclusão Lógica do Programa`                             = readr::col_character(),
-        `Programa Novo`                                           = readr::col_character(),
-        `Justificativa de Inclusão ou Exclusão do Programa`       = readr::col_character(),
-        `Código da Unidade Orçamentária Responsável pelo Programa`= readr::col_integer(),
-        `Unidade Orçamentária Responsável pelo Programa`          = readr::col_character(),
-        `Código da Unidade Orçamentária Responsável pela Ação`    = readr::col_integer(),
-        `Unidade Orçamentária Responsável pela Ação`              = readr::col_character(),
-        `Código da Função`                                        = readr::col_integer(),
-        Função                                                    = readr::col_character(),
-        `Código da Subfunção`                                     = readr::col_integer(),
-        Subfunção                                                 = readr::col_character(),
-        `Código do Tipo de Ação`                                  = readr::col_integer(),
-        `Tipo de Ação`                                            = readr::col_character(),
-        `Código da Ação`                                          = readr::col_integer(),
-        `Título da Ação`                                          = readr::col_character(),
-        `Código do Identificador de Ação Governamental (IAG)`     = readr::col_integer(),
-        `Identificador de Ação Governamental (IAG)`               = readr::col_character(),
-        #`Código do Tema Estratégico`                              = readr::col_integer(),
-        #`Tema Estratégico`                                        = readr::col_character(),
-        `Código do Projeto Estratégico`                           = readr::col_integer(),
-        `Projeto Estratégico`                                     = readr::col_character(),
-        `Exclusão Lógica da Ação`                                 = readr::col_character(),
-        `Nova Ação`                                               = readr::col_character(),
-        `Justificativa de Inclusão ou Exclusão da Ação`           = readr::col_character(),
-        `Transferida para o SISOR`                                = readr::col_character(),
-        `Unidade Administrativa Responsável pela Ação`            = readr::col_character(),
-        `Base legal`                                              = readr::col_character(),
-        `Finalidade da Ação`                                      = readr::col_character(),
-        `Descrição da Ação`                                       = readr::col_character(),
-        `Código do Público-alvo`                                  = readr::col_integer(),
-        `Público-Alvo`                                            = readr::col_character(),
-        `Código do Produto`                                       = readr::col_integer(),
-        Produto                                                   = readr::col_character(),
-        `Especificação do Produto`                                = readr::col_character(),
-        `Código da Unidade de Medida do Produto`                  = readr::col_integer(),
-        `Unidade de Medida do Produto`                            = readr::col_character(),
-        `Previsão Orçamentária 2025`                              = readr::col_double(),
-        `Previsão Orçamentária 2026`                              = readr::col_double(),
-        `Previsão Orçamentária 2027`                              = readr::col_double(),
-        `Previsão Orçamentária 2028`                              = readr::col_double(),
-        `Previsão Física 2025`                                    = readr::col_double(),
-        `Previsão Física 2026`                                    = readr::col_double(),
-        `Previsão Física 2027`                                    = readr::col_double(),
-        `Previsão Física 2028`                                    = readr::col_double(),
-        `Ação Transposta`                                         = readr::col_character(),
-        `Setor de Governo`                                        = readr::col_character()
-      )
+    col_types = do.call(readr::cols, col_spec)
   )
   return(as.data.table(x))
 }
@@ -116,50 +168,55 @@ load_acoes = function(base) {
 
 # LOCALIZADORES -----------------------------------------------------------
 load_localizadores = function(base) {
+  # Lê os anos do arquivo anos.txt
+  anos = ler_anos()
+  
+  # Gera as colunas de previsão orçamentária e física dinamicamente
+  colunas_previsao_orc = gerar_colunas_previsao_orcamentaria(anos)
+  colunas_previsao_fis = gerar_colunas_previsao_fisica(anos)
+  
+  # Cria a especificação de colunas combinando as fixas com as dinâmicas
+  col_spec = c(
+    list(
+      `Código do Programa`                                  =	readr::col_integer(),
+      `Nome do Programa`                                    =	readr::col_character(),
+      `Código da Área Temática`                             =	readr::col_character(),
+      `Área Temática`                                       =	readr::col_character(),
+      `Exclusão Lógica do Programa`                         =	readr::col_logical(),
+      `Código da Ação`                                      =	readr::col_integer(),
+      `Título da Ação`                                      =	readr::col_character(),
+      `Código do Identificador de Ação Governamental (IAG)` =	readr::col_integer(),
+      `Identificador de Ação Governamental (IAG)`           =	readr::col_character(),
+      #`Código do Tema Estratégico`                          =	readr::col_integer(),
+      #`Tema Estratégico`                                    =	readr::col_character(),
+      `Código do Projeto Estratégico`                       =	readr::col_integer(),
+      `Projeto Estratégico`                                 =	readr::col_character(),
+      `Código da Função`                                    =	readr::col_integer(),
+      Função                                                =	readr::col_character(),
+      `Código da Subfunção`                                 =	readr::col_integer(),
+      SubFunção                                             =	readr::col_character(),
+      `Código da Unidade Orçamentária Responsável pela Ação`=	readr::col_integer(),
+      `Unidade Orçamentária Responsável pela Ação`          =	readr::col_character(),
+      `Exclusão Lógica da Ação`                             =	readr::col_logical(),
+      `Código do Localizador`                               =	readr::col_character(),
+      `Exclusão Lógica do Localizador`                      =	readr::col_character(),
+      `Código da Região Geográfica Intermediária`           =	readr::col_integer(),
+      `Região Geográfica Intermediária`                     =	readr::col_character(),
+      `Código do Município IBGE`                            =	readr::col_integer(),
+      `Código do Município Sigplan`                         =	readr::col_integer(),
+      Município                                             =	readr::col_character()
+    ),
+    colunas_previsao_orc,  # Inclui as colunas de previsão orçamentária dinamicamente
+    colunas_previsao_fis   # Inclui as colunas de previsão física dinamicamente
+  )
+  
   x = readr::read_delim(
     file = base,
     delim = '|', 
     locale = readr::locale('pt'),
     quote = '',
     na = '',
-    col_types = 
-      readr::cols(
-        `Código do Programa`                                  =	readr::col_integer(),
-        `Nome do Programa`                                    =	readr::col_character(),
-        `Código da Área Temática`                             =	readr::col_character(),
-        `Área Temática`                                       =	readr::col_character(),
-        `Exclusão Lógica do Programa`                         =	readr::col_logical(),
-        `Código da Ação`                                      =	readr::col_integer(),
-        `Título da Ação`                                      =	readr::col_character(),
-        `Código do Identificador de Ação Governamental (IAG)` =	readr::col_integer(),
-        `Identificador de Ação Governamental (IAG)`           =	readr::col_character(),
-        #`Código do Tema Estratégico`                          =	readr::col_integer(),
-        #`Tema Estratégico`                                    =	readr::col_character(),
-        `Código do Projeto Estratégico`                       =	readr::col_integer(),
-        `Projeto Estratégico`                                 =	readr::col_character(),
-        `Código da Função`                                    =	readr::col_integer(),
-        Função                                                =	readr::col_character(),
-        `Código da Subfunção`                                 =	readr::col_integer(),
-        SubFunção                                             =	readr::col_character(),
-        `Código da Unidade Orçamentária Responsável pela Ação`=	readr::col_integer(),
-        `Unidade Orçamentária Responsável pela Ação`          =	readr::col_character(),
-        `Exclusão Lógica da Ação`                             =	readr::col_logical(),
-        `Código do Localizador`                               =	readr::col_character(),
-        `Exclusão Lógica do Localizador`                      =	readr::col_character(),
-        `Código da Região Geográfica Intermediária`           =	readr::col_integer(),
-        `Região Geográfica Intermediária`                     =	readr::col_character(),
-        `Código do Município IBGE`                            =	readr::col_integer(),
-        `Código do Município Sigplan`                         =	readr::col_integer(),
-        Município                                             =	readr::col_character(),
-        `Previsão Orçamentária 2025`                          =	readr::col_double(),
-        `Previsão Física 2025`                                =	readr::col_double(),
-        `Previsão Orçamentária 2026`                          =	readr::col_double(),
-        `Previsão Física 2026`                                =	readr::col_double(),
-        `Previsão Orçamentária 2027`                          =	readr::col_double(),
-        `Previsão Física 2027`                                =	readr::col_double(),
-        `Previsão Orçamentária 2028`                          =	readr::col_double(),
-        `Previsão Física 2028`                                =	readr::col_double()
-      )
+    col_types = do.call(readr::cols, col_spec)
   )
   return(as.data.table(x))
 }
@@ -168,40 +225,46 @@ load_localizadores = function(base) {
 
 # INDICADORES -----------------------------------------------------------
 load_indicadores = function(base) {
+  # Lê os anos do arquivo anos.txt
+  anos = ler_anos()
+  
+  # Gera as colunas de previsão para indicadores dinamicamente
+  colunas_previsao_indicadores = gerar_colunas_previsao_indicadores(anos)
+  
+  # Cria a especificação de colunas combinando as fixas com as dinâmicas
+  col_spec = c(
+    list(
+      `Código do Programa`                                                     = readr::col_integer(),
+      `Nome do Programa`                                                       = readr::col_character(),
+      `Exclusão Lógica do Programa`                                            = readr::col_logical(),
+      Indicador                                                                = readr::col_character(),
+      `Exclusão Lógica do Indicador`                                           = readr::col_logical(),
+      `Unidade de Medida`                                                      = readr::col_character(),
+      `Índice de Referência`                                                   = readr::col_double(),
+      `Em apuração? (Índice de Referência)`                                    = readr::col_character(),
+      `Data de Apuração`                                                       = readr::col_character()
+    ),
+    colunas_previsao_indicadores,  # Inclui as colunas de previsão para indicadores dinamicamente
+    list(
+      Fonte                                                                    = readr::col_character(),
+      Periodicidade                                                            = readr::col_character(),
+      `Base Geográfica`                                                        = readr::col_character(),
+      `Fórmula de Cálculo`                                                     = readr::col_character(),
+      `Justificativa do Status em apuração da(s) Previsão(es) do(s) Índice(s)` = readr::col_character(),
+      `Justificativa do Status em apuração do Índice de Referência`            = readr::col_character(),
+      `Data Alteração`                                                         = readr::col_character(),
+      `Indicador Novo?`                                                        = readr::col_logical(),
+      Polaridade                                                               = readr::col_character()
+    )
+  )
+  
   x = readr::read_delim(
     file = base,
     delim = '|', 
     locale = readr::locale('pt'),
     quote = '',
     na = '',
-    col_types = 
-      readr::cols(
-        `Código do Programa`                                                     = readr::col_integer(),
-        `Nome do Programa`                                                       = readr::col_character(),
-        `Exclusão Lógica do Programa`                                            = readr::col_logical(),
-        Indicador                                                                = readr::col_character(),
-        `Exclusão Lógica do Indicador`                                           = readr::col_logical(),
-        `Unidade de Medida`                                                      = readr::col_character(),
-        `Índice de Referência`                                                   = readr::col_double(),
-        `Em apuração? (Índice de Referência)`                                    = readr::col_character(),
-        `Data de Apuração`                                                       = readr::col_character(),
-        `Previsão para 2025`                                                     = readr::col_double(),
-        `Em apuração? (2025)`                                                    = readr::col_character(),
-        `Previsão para 2026`                                                     = readr::col_double(),
-        `Em apuração? (2027)`                                                    = readr::col_character(),
-        `Previsão para 2027`                                                     = readr::col_double(),
-        `Em apuração? (2027)`                                                    = readr::col_character(),
-        `Previsão para 2028`                                                     = readr::col_double(),
-        `Em apuração? (2028)`                                                    = readr::col_character(),
-        Fonte                                                                    = readr::col_character(),
-        Periodicidade                                                            = readr::col_character(),
-        `Base Geográfica`                                                        = readr::col_character(),
-        `Fórmula de Cálculo`                                                     = readr::col_character(),
-        `Justificativa do Status em apuração da(s) Previsão(es) do(s) Índice(s)` = readr::col_character(),
-        `Justificativa do Status em apuração do Índice de Referência`            = readr::col_character(),
-        `Data Alteração`                                                         = readr::col_character(),
-        `Indicador Novo?`                                                        = readr::col_logical(),
-        Polaridade                                                               = readr::col_character())
+    col_types = do.call(readr::cols, col_spec)
   )
   return(as.data.table(x))
 }

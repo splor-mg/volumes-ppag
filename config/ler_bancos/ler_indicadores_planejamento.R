@@ -43,6 +43,10 @@ ler_indicadores_planejamento = function(caminho){
                   paste0("VL_PREVISTO_", gsub(".+(\\d{4})", "\\1", varsValores, ignore.case = T))
     )
   
+    # Lê o primeiro ano do arquivo anos.txt
+    anos = ler_anos()
+    primeiro_ano = min(anos)
+    
     nomes_esperados = c("codigo.do.programa", 
                         "nome.do.programa", 
                         "exclusao.logica.do.programa", 
@@ -50,7 +54,7 @@ ler_indicadores_planejamento = function(caminho){
                         "exclusao.logica.do.indicador", 
                         "unidade.de.medida", 
                         "indice.de.referencia", 
-                        "em.apuracao...2025.", 
+                        paste0("em.apuracao...", primeiro_ano, "."), 
                         "data.de.apuracao", 
                         varsValores)
   
