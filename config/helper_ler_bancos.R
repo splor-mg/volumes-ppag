@@ -13,7 +13,7 @@ ler_anos = function() {
 gerar_colunas_previsao_orcamentaria = function(anos) {
   colunas = list()
   for(ano in anos) {
-    colunas[[paste0("`Previsão Orçamentária ", ano, "`")]] = readr::col_double()
+    colunas[[paste0("Previsão Orçamentária ", ano, "")]] = readr::col_double()
   }
   return(colunas)
 }
@@ -22,7 +22,7 @@ gerar_colunas_previsao_orcamentaria = function(anos) {
 gerar_colunas_previsao_fisica = function(anos) {
   colunas = list()
   for(ano in anos) {
-    colunas[[paste0("`Previsão Física ", ano, "`")]] = readr::col_double()
+    colunas[[paste0("Previsão Física ", ano, "")]] = readr::col_double()
   }
   return(colunas)
 }
@@ -31,8 +31,8 @@ gerar_colunas_previsao_fisica = function(anos) {
 gerar_colunas_previsao_indicadores = function(anos) {
   colunas = list()
   for(ano in anos) {
-    colunas[[paste0("`Previsão para ", ano, "`")]] = readr::col_double()
-    colunas[[paste0("`Em apuração? (", ano, ")`")]] = readr::col_character()
+    colunas[[paste0("Previsão para ", ano, "")]] = readr::col_double()
+    colunas[[paste0("Em apuração? (", ano, ")")]] = readr::col_character()
   }
   return(colunas)
 }
