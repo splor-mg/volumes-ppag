@@ -41,7 +41,7 @@
 \fontsize{25pt}{30pt}\selectfont {\textbf{PLANO PLURIANUAL DE AÇÃO GOVERNAMENTAL}} \\
 \fontsize{25pt}{30pt}\selectfont {\textbf{2024 - 2027}} \\
 \vspace*{2em}
-\fontsize{25pt}{30pt}\selectfont {\textbf{EXERCÍCIO 2025}} \\
+\fontsize{25pt}{30pt}\selectfont {\textbf{EXERCÍCIO 2027}} \\
 \vspace*{5em}
 
 \fontsize{18pt}{25pt}\selectfont {\textbf{VOLUME I}} \\
@@ -64,24 +64,24 @@
 %\includepdf[pages=-, addtotoc={1,section,1,INTRODUÇÃO,p1},pagecommand={\thispagestyle{plain}}]{introducao.pdf}
 
 % PROGRAMA_COMPLETO
-<<ProgramasCompleto, echo=FALSE, results=tex>>= 
-  
+<<ProgramasCompleto, echo=FALSE, results=tex>>=
+
   cat(contra_capa_titulo("ANEXO I - PROGRAMAS E AÇÕES POR ÁREA TEMÁTICA"))
-  
+
   # INICIO TABELA
-  
+
   dir_ppag = gsub("(.+PPAG).*", "\\1", getwd())
   dir_latex = paste0(dir_ppag, "/Rnw")
   dir_codigosR = paste0(dir_latex, "/CodigosR")
-  
+
   source(paste0(dir_codigosR, "/3_PROGRAMAS_COMPLETO.R"), encoding = "UTF-8")
-  
+
 @
 
 
-<<FichaTecnica, echo=FALSE, results=tex>>= 
+<<FichaTecnica, echo=FALSE, results=tex>>=
   source(paste0(dir_codigosR, "/FICHA_TECNICA.R"), encoding = "UTF-8")
-   
+
   # FIM TABELA
 @
 

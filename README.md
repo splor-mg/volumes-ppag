@@ -27,7 +27,7 @@ Nota: É necessário possuir permissão, usuário e senha, para obter a imagem d
 
 
 2. Demandar a atualização dos seguintes arquivos:
-    - `bancos/!PERMANENTE_ficha_tecnica.xlsx`: para todos os volumes; 
+    - `bancos/ficha_tecnica.xlsx`: para todos os volumes;
     - `config/funcoes.R` função `is_outros_poderes(base)`: para o volume 2
 
 
@@ -47,15 +47,15 @@ load_programas = function(base) {
 ```R
 ler_indicadores_planejamento = function(caminho){
     [...]
-    nomes_esperados = c("codigo.do.programa", 
-                        "nome.do.programa", 
-                        "exclusao.logica.do.programa", 
-                        "indicador", 
-                        "exclusao.logica.do.indicador", 
-                        "unidade.de.medida", 
-                        "indice.de.referencia", 
-                        "em.apuracao...2024.", 
-                        "data.de.apuracao", 
+    nomes_esperados = c("codigo.do.programa",
+                        "nome.do.programa",
+                        "exclusao.logica.do.programa",
+                        "indicador",
+                        "exclusao.logica.do.indicador",
+                        "unidade.de.medida",
+                        "indice.de.referencia",
+                        "em.apuracao...2024.",
+                        "data.de.apuracao",
                         varsValores)
     [...]
 ```
@@ -134,10 +134,9 @@ Nota: importante rodar o comando acima com python3, versões 2.x do Python não 
 1. `test_qdd_programa_planejamento(...)`:
 	- **Objetivo:** Compara os valores totais por programa para os anos 2017, 2018, 2019 e 2020 entre os bancos qdd_total (junção entre BASE_QDD, BASE_QDD_PLURIANUAL, BASE_QDD_PLURIANUAL_INVEST, BASE_QDD_INVESTIMENTO) e programa_planejamento.txt
 	- **Resultado:** Ao encontrar diferenças gera o arquivo `logs/teste_V3_QDD_programas_planejamentos.csv`
-	- **Observação:** Teste demandado pela DCGF. Reportar em caso de divergencias 
+	- **Observação:** Teste demandado pela DCGF. Reportar em caso de divergencias
 
 2. `test_acoes_localizadores(...)`:
 	- **Objetivo:** Compara os valores totais por AÇÃO e UO para os anos 2017, 2018, 2019 e 2020 entre os bancos `acoes_planejamento.txt` e `localizadores_planejamento.txt`
 	- **Resultado:** Ao encontrar diferenças gera o arquivo `logs/testeV3_ACAO_LOCALIZADORES.csv`
 	- **Observação:** Teste não demandado pela DCGF. Valores presentes no banco `acoes_planejamento.txt` não são utilizados na confecção dos volumes.
-

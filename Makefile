@@ -1,7 +1,7 @@
 # É possível criar 'targets' que não correspondem exatamente a um arquivo na pasta,
 # denominados 'phony targets'.
 # A declação a seguir evita conflito caso existam arquivos com estes nomes na pasta.
-.PHONY: help v1 v2 volumes
+.PHONY: extract help v1 v2 volumes
 
 include config.mk
 
@@ -9,6 +9,27 @@ include config.mk
 
 help:
 	@grep -E '^[a-zA-Z_0-9]+:.*?## .*$$' Makefile | awk 'BEGIN {FS = ":.*?## "}; {printf "\033[36m%-10s\033[0m %s\n", $$1, $$2}'
+
+
+extract:
+	@dpm install && python utils/copy_xslx_apoio.py
+
+
+docker:
+	@if [ TRUE ]; then \
+		$(DOCKER_RUN_CMD); \
+	fi
+
+rstudio: ## Inicia sessão do Rstudio em http://localhost:8787/ (usuário: rstudio, senha: splor)
+	@docker exec -d -e PASSWORD=splor volumes-ppag /init
+
+
+clean: ## Limpa pasta Rnw ou a pasta raiz, colocando .pdf dos volumes em pdf/, demais pdfs em pdf/layouts e arquivos auxiliares do latex em pdf/aux-files
+	@Rscript $(VERBOSE) config/limpaDir.R
+
+rm: ## Exclui arquivos de dir=data ou dir=logs
+	@Rscript $(VERBOSE) config/removeArquivos.R $(dir)
+
 
 volumes: v1 v2 ## Gera volumes 1, 2 e 3
 
@@ -18,28 +39,9 @@ v2: pdf/2.volume_geral.pdf ## Gera volume 2
 
 
 
-clean: ## Limpa pasta Rnw ou a pasta raiz, colocando .pdf dos volumes em pdf/, demais pdfs em pdf/layouts e arquivos auxiliares do latex em pdf/aux-files
-	@Rscript $(VERBOSE) config/limpaDir.R
-
-format: ## Limpa formatos e salva arquivos .xls em .xlsx e aplica correção de caracteres especiais em .txt
-	@python3 utils/read_html_sisor.py
-	@python3 utils/read_txt_sigplan.py
-	@python3 utils/copy_xslx_apoio.py
-	@python3 utils/unicode_replace.py
-	@Rscript $(VERBOSE) --encoding=utf-8 config/formataBancos.R
-
-rm: ## Exclui arquivos de dir=data ou dir=logs
-	@Rscript $(VERBOSE) config/removeArquivos.R $(dir)
 
 sumarios: data/sumario_v1.csv data/sumario_v2.csv data/sumario_v3.csv
 
-docker:
-	@if [ TRUE ]; then \
-		$(DOCKER_RUN_CMD); \
-	fi
-
-rstudio: ## Inicia sessão do Rstudio em http://localhost:8787/ (usuário: rstudio, senha: splor)
-	@docker exec -d -e PASSWORD=splor volumes-ppag /init
 
 check:
 	python3 -m pytest

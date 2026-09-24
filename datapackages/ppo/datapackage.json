@@ -1,0 +1,898 @@
+{
+  "name": "dados_ppo_2027",
+  "title": "Portal de Planejamento e Orçamento - PPO-MG",
+  "profile": "tabular-data-package",
+  "resources": [
+    {
+      "name": "base_qdd_fiscal",
+      "type": "table",
+      "title": "base_qdd_fiscal",
+      "profile": "tabular-data-resource",
+      "path": "data/BASE_QDD_FISCAL.xlsx",
+      "scheme": "file",
+      "format": "xlsx",
+      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "encoding": "utf-8",
+      "hash": "sha256:83393922a0b1da839c1c3fee0142a9f0c80c35352a91f819b13a58d2e8ba4b16",
+      "bytes": 478038,
+      "fields": 27,
+      "rows": 4531,
+      "schema": {
+        "fields": [
+          {
+            "name": "ANO",
+            "type": "integer"
+          },
+          {
+            "name": "COD_ORGAO",
+            "type": "integer"
+          },
+          {
+            "name": "ORGAO",
+            "type": "string"
+          },
+          {
+            "name": "PODER",
+            "type": "integer"
+          },
+          {
+            "name": "SITUACAO",
+            "type": "yearmonth"
+          },
+          {
+            "name": "COD_UO",
+            "type": "integer"
+          },
+          {
+            "name": "UO",
+            "type": "string"
+          },
+          {
+            "name": "CATEGORIA",
+            "type": "integer"
+          },
+          {
+            "name": "GRUPO_DESPESA",
+            "type": "integer"
+          },
+          {
+            "name": "MODALIDADE",
+            "type": "integer"
+          },
+          {
+            "name": "ELEMENTO_DESPESA",
+            "type": "integer"
+          },
+          {
+            "name": "FONTE",
+            "type": "integer"
+          },
+          {
+            "name": "IPU",
+            "type": "integer"
+          },
+          {
+            "name": "SEQ_PROGTRAB",
+            "type": "yearmonth"
+          },
+          {
+            "name": "FUNCAO",
+            "type": "integer"
+          },
+          {
+            "name": "SUB_FUNCAO",
+            "type": "integer"
+          },
+          {
+            "name": "PROGRAMA",
+            "type": "integer"
+          },
+          {
+            "name": "IDENT_PROJATIV",
+            "type": "integer"
+          },
+          {
+            "name": "PROJ_ATIV",
+            "type": "integer"
+          },
+          {
+            "name": "AÇÃO",
+            "type": "integer"
+          },
+          {
+            "name": "SUB_PROJETO",
+            "type": "integer"
+          },
+          {
+            "name": "VALOR UO (R$)",
+            "type": "yearmonth"
+          },
+          {
+            "name": "VALOR SCPPO (R$)",
+            "type": "yearmonth"
+          },
+          {
+            "name": "VALOR FINAL (R$)",
+            "type": "integer"
+          },
+          {
+            "name": "IAG",
+            "type": "integer"
+          },
+          {
+            "name": "NOME_ACAO",
+            "type": "string"
+          },
+          {
+            "name": "NOME_PROGRAMA",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "base_qdd_investimento",
+      "type": "table",
+      "title": "base_qdd_investimento",
+      "profile": "tabular-data-resource",
+      "path": "data/BASE_QDD_INVESTIMENTO.xlsx",
+      "scheme": "file",
+      "format": "xlsx",
+      "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "encoding": "utf-8",
+      "hash": "sha256:06d15c9f20903efeb329e9ebb17a375e79dc43dc6452d0a5c584f99f68f6c5d3",
+      "bytes": 9925,
+      "fields": 23,
+      "rows": 34,
+      "schema": {
+        "fields": [
+          {
+            "name": "ANO",
+            "type": "integer"
+          },
+          {
+            "name": "COD_ORGAO",
+            "type": "integer"
+          },
+          {
+            "name": "ORGAO",
+            "type": "string"
+          },
+          {
+            "name": "PODER",
+            "type": "integer"
+          },
+          {
+            "name": "COD_UO",
+            "type": "integer"
+          },
+          {
+            "name": "UO",
+            "type": "string"
+          },
+          {
+            "name": "SEQ_PROGTRAB",
+            "type": "yearmonth"
+          },
+          {
+            "name": "FUNCAO",
+            "type": "integer"
+          },
+          {
+            "name": "SUB_FUNCAO",
+            "type": "integer"
+          },
+          {
+            "name": "PROGRAMA",
+            "type": "integer"
+          },
+          {
+            "name": "IDENT_PROJATIV",
+            "type": "integer"
+          },
+          {
+            "name": "PROJ_ATIV",
+            "type": "integer"
+          },
+          {
+            "name": "AÇÃO",
+            "type": "integer"
+          },
+          {
+            "name": "VALOR (R$)",
+            "type": "integer"
+          },
+          {
+            "name": "IAG",
+            "type": "integer"
+          },
+          {
+            "name": "DESC_PROJETO_ATIV",
+            "type": "string"
+          },
+          {
+            "name": "CATEGORIA",
+            "type": "string"
+          },
+          {
+            "name": "COD_NATUREZA",
+            "type": "integer"
+          },
+          {
+            "name": "NATUREZA",
+            "type": "string"
+          },
+          {
+            "name": "COD_FONTE",
+            "type": "integer"
+          },
+          {
+            "name": "FONTE",
+            "type": "string"
+          },
+          {
+            "name": "NOME_ACAO",
+            "type": "string"
+          },
+          {
+            "name": "NOME_PROGRAMA",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "acoes_planejamento",
+      "type": "table",
+      "title": "acoes_planejamento",
+      "profile": "tabular-data-resource",
+      "path": "data/acoes_planejamento.txt",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:9035e12f8aed37bf1259b35f32d316d9e8071edc3012d990db9a0c6fc06efe0f",
+      "bytes": 2117858,
+      "fields": 49,
+      "rows": 1022,
+      "dialect": {
+        "csv": {
+          "delimiter": "|"
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "Código do Programa",
+            "type": "string"
+          },
+          {
+            "name": "Nome do Programa",
+            "type": "string"
+          },
+          {
+            "name": "Código da Área Temática",
+            "type": "string"
+          },
+          {
+            "name": "Área Temática",
+            "type": "string"
+          },
+          {
+            "name": "Exclusão Lógica do Programa",
+            "type": "string"
+          },
+          {
+            "name": "Programa Novo",
+            "type": "string"
+          },
+          {
+            "name": "Justificativa de Inclusão ou Exclusão do Programa",
+            "type": "string"
+          },
+          {
+            "name": "Código da Unidade Orçamentária Responsável pelo Programa",
+            "type": "string"
+          },
+          {
+            "name": "Unidade Orçamentária Responsável pelo Programa",
+            "type": "string"
+          },
+          {
+            "name": "Código da Unidade Orçamentária Responsável pela Ação",
+            "type": "string"
+          },
+          {
+            "name": "Unidade Orçamentária Responsável pela Ação",
+            "type": "string"
+          },
+          {
+            "name": "Código da Função",
+            "type": "string"
+          },
+          {
+            "name": "Função",
+            "type": "string"
+          },
+          {
+            "name": "Código da Subfunção",
+            "type": "string"
+          },
+          {
+            "name": "Subfunção",
+            "type": "string"
+          },
+          {
+            "name": "Código do Tipo de Ação",
+            "type": "string"
+          },
+          {
+            "name": "Tipo de Ação",
+            "type": "string"
+          },
+          {
+            "name": "Código da Ação",
+            "type": "string"
+          },
+          {
+            "name": "Título da Ação",
+            "type": "string"
+          },
+          {
+            "name": "Código do Identificador de Ação Governamental (IAG)",
+            "type": "string"
+          },
+          {
+            "name": "Identificador de Ação Governamental (IAG)",
+            "type": "string"
+          },
+          {
+            "name": "Código do Projeto Estratégico",
+            "type": "string"
+          },
+          {
+            "name": "Projeto Estratégico",
+            "type": "string"
+          },
+          {
+            "name": "Exclusão Lógica da Ação",
+            "type": "string"
+          },
+          {
+            "name": "Nova Ação",
+            "type": "string"
+          },
+          {
+            "name": "Justificativa de Inclusão ou Exclusão da Ação",
+            "type": "string"
+          },
+          {
+            "name": "Transferida para o SISOR",
+            "type": "string"
+          },
+          {
+            "name": "Unidade Administrativa Responsável pela Ação",
+            "type": "string"
+          },
+          {
+            "name": "Base legal",
+            "type": "string"
+          },
+          {
+            "name": "Finalidade da Ação",
+            "type": "string"
+          },
+          {
+            "name": "Descrição da Ação",
+            "type": "string"
+          },
+          {
+            "name": "Código do Público-alvo",
+            "type": "string"
+          },
+          {
+            "name": "Público-Alvo",
+            "type": "string"
+          },
+          {
+            "name": "Código do Produto",
+            "type": "string"
+          },
+          {
+            "name": "Produto",
+            "type": "string"
+          },
+          {
+            "name": "Especificação do Produto",
+            "type": "string"
+          },
+          {
+            "name": "Código da Unidade de Medida do Produto",
+            "type": "string"
+          },
+          {
+            "name": "Unidade de Medida do Produto",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Orçamentária 2027",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Orçamentária 2028",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Orçamentária 2029",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Orçamentária 2030",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Física 2027",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Física 2028",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Física 2029",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Física 2030",
+            "type": "string"
+          },
+          {
+            "name": "Ação Transposta",
+            "type": "string"
+          },
+          {
+            "name": "Setor de Governo",
+            "type": "string"
+          },
+          {
+            "name": "Política para mulheres",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "indicadores_planejamento",
+      "type": "table",
+      "title": "indicadores_planejamento",
+      "profile": "tabular-data-resource",
+      "path": "data/indicadores_planejamento.txt",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:f6a02f55419ef9da22168c298ddfb5f3cacf6312e4702a4cfa5697bf0f919953",
+      "bytes": 115791,
+      "fields": 26,
+      "rows": 230,
+      "dialect": {
+        "csv": {
+          "delimiter": "|"
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "Código do Programa",
+            "type": "string"
+          },
+          {
+            "name": "Nome do Programa",
+            "type": "string"
+          },
+          {
+            "name": "Exclusão Lógica do Programa",
+            "type": "string"
+          },
+          {
+            "name": "Indicador",
+            "type": "string"
+          },
+          {
+            "name": "Exclusão Lógica do Indicador",
+            "type": "string"
+          },
+          {
+            "name": "Unidade de Medida",
+            "type": "string"
+          },
+          {
+            "name": "Índice de Referência",
+            "type": "string"
+          },
+          {
+            "name": "Em apuração? (Índice de Referência)",
+            "type": "string"
+          },
+          {
+            "name": "Data de Apuração",
+            "type": "string"
+          },
+          {
+            "name": "Previsão para 2027",
+            "type": "string"
+          },
+          {
+            "name": "Em apuração? (2027)",
+            "type": "string"
+          },
+          {
+            "name": "Previsão para 2028",
+            "type": "string"
+          },
+          {
+            "name": "Em apuração? (2028)",
+            "type": "string"
+          },
+          {
+            "name": "Previsão para 2029",
+            "type": "string"
+          },
+          {
+            "name": "Em apuração? (2029)",
+            "type": "string"
+          },
+          {
+            "name": "Previsão para 2030",
+            "type": "string"
+          },
+          {
+            "name": "Em apuração? (2030)",
+            "type": "string"
+          },
+          {
+            "name": "Fonte",
+            "type": "string"
+          },
+          {
+            "name": "Periodicidade",
+            "type": "string"
+          },
+          {
+            "name": "Base Geográfica",
+            "type": "string"
+          },
+          {
+            "name": "Fórmula de Cálculo",
+            "type": "string"
+          },
+          {
+            "name": "Justificativa do Status em apuração da(s) Previsão(es) do(s) Índice(s)",
+            "type": "string"
+          },
+          {
+            "name": "Justificativa do Status em apuração do Índice de Referência",
+            "type": "string"
+          },
+          {
+            "name": "Data Alteração",
+            "type": "string"
+          },
+          {
+            "name": "Indicador Novo?",
+            "type": "string"
+          },
+          {
+            "name": "Polaridade",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "localizadores_todos_planejamento",
+      "type": "table",
+      "title": "localizadores_todos_planejamento",
+      "profile": "tabular-data-resource",
+      "path": "data/localizadores_todos_planejamento.txt",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:f87331f11ca843534801cf3f72a15976029eeeb8f479b1d3dc70f830a399d1ca",
+      "bytes": 22587967,
+      "fields": 33,
+      "rows": 51546,
+      "dialect": {
+        "csv": {
+          "delimiter": "|"
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "Código do Programa",
+            "type": "string"
+          },
+          {
+            "name": "Nome do Programa",
+            "type": "string"
+          },
+          {
+            "name": "Código da Área Temática",
+            "type": "string"
+          },
+          {
+            "name": "Área Temática",
+            "type": "string"
+          },
+          {
+            "name": "Exclusão Lógica do Programa",
+            "type": "string"
+          },
+          {
+            "name": "Código da Ação",
+            "type": "string"
+          },
+          {
+            "name": "Título da Ação",
+            "type": "string"
+          },
+          {
+            "name": "Código do Identificador de Ação Governamental (IAG)",
+            "type": "string"
+          },
+          {
+            "name": "Identificador de Ação Governamental (IAG)",
+            "type": "string"
+          },
+          {
+            "name": "Código do Projeto Estratégico",
+            "type": "string"
+          },
+          {
+            "name": "Projeto Estratégico",
+            "type": "string"
+          },
+          {
+            "name": "Código da Função",
+            "type": "string"
+          },
+          {
+            "name": "Função",
+            "type": "string"
+          },
+          {
+            "name": "Código da Subfunção",
+            "type": "string"
+          },
+          {
+            "name": "SubFunção",
+            "type": "string"
+          },
+          {
+            "name": "Código da Unidade Orçamentária Responsável pela Ação",
+            "type": "string"
+          },
+          {
+            "name": "Unidade Orçamentária Responsável pela Ação",
+            "type": "string"
+          },
+          {
+            "name": "Exclusão Lógica da Ação",
+            "type": "string"
+          },
+          {
+            "name": "Código do Localizador",
+            "type": "string"
+          },
+          {
+            "name": "Exclusão Lógica do Localizador",
+            "type": "string"
+          },
+          {
+            "name": "Código da Região Geográfica Intermediária",
+            "type": "string"
+          },
+          {
+            "name": "Região Geográfica Intermediária",
+            "type": "string"
+          },
+          {
+            "name": "Código do Município IBGE",
+            "type": "string"
+          },
+          {
+            "name": "Código do Município Sigplan",
+            "type": "string"
+          },
+          {
+            "name": "Município",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Orçamentária 2027",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Física 2027",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Orçamentária 2028",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Física 2028",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Orçamentária 2029",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Física 2029",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Orçamentária 2030",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Física 2030",
+            "type": "string"
+          }
+        ]
+      }
+    },
+    {
+      "name": "programas_planejamento",
+      "type": "table",
+      "title": "programas_planejamento",
+      "profile": "tabular-data-resource",
+      "path": "data/programas_planejamento.txt",
+      "scheme": "file",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "hash": "sha256:414c419cac5951bb659f314bdf1eeadb985870844ec41da17282da4b4b1f44e1",
+      "bytes": 26947017,
+      "fields": 29,
+      "rows": 8272,
+      "dialect": {
+        "csv": {
+          "delimiter": "|"
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "Código do Programa",
+            "type": "string"
+          },
+          {
+            "name": "Nome do Programa",
+            "type": "string"
+          },
+          {
+            "name": "Exclusão Lógica do Programa",
+            "type": "string"
+          },
+          {
+            "name": "Programa Novo",
+            "type": "string"
+          },
+          {
+            "name": "Código da Área Temática",
+            "type": "string"
+          },
+          {
+            "name": "Área Temática",
+            "type": "string"
+          },
+          {
+            "name": "Código do Objetivo Estratégico",
+            "type": "string"
+          },
+          {
+            "name": "Objetivo Estratégico",
+            "type": "string"
+          },
+          {
+            "name": "Código da Diretriz Estratégica",
+            "type": "string"
+          },
+          {
+            "name": "Diretriz Estratégica",
+            "type": "string"
+          },
+          {
+            "name": "Justificativa de Inclusão ou Exclusão do Programa",
+            "type": "string"
+          },
+          {
+            "name": "Código do Órgão Responsável pelo Programa",
+            "type": "string"
+          },
+          {
+            "name": "Órgão Responsável pelo Programa",
+            "type": "string"
+          },
+          {
+            "name": "Código da Unidade Orçamentária Responsável pelo Programa",
+            "type": "string"
+          },
+          {
+            "name": "Unidade Orçamentária Responsável pelo Programa",
+            "type": "string"
+          },
+          {
+            "name": "Objetivo",
+            "type": "string"
+          },
+          {
+            "name": "Justificativa",
+            "type": "string"
+          },
+          {
+            "name": "Tipo de Programa",
+            "type": "string"
+          },
+          {
+            "name": "Horizonte Temporal",
+            "type": "string"
+          },
+          {
+            "name": "Estratégia de Implementação",
+            "type": "string"
+          },
+          {
+            "name": "Unidade Administrativa Responsável pelo Programa",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Orçamentária 2027",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Orçamentária 2028",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Orçamentária 2029",
+            "type": "string"
+          },
+          {
+            "name": "Previsão Orçamentária 2030",
+            "type": "string"
+          },
+          {
+            "name": "Programa Transposto",
+            "type": "string"
+          },
+          {
+            "name": "Causas",
+            "type": "string"
+          },
+          {
+            "name": "Título do Objetivo de Desenvolvimento Sustentável",
+            "type": "string"
+          },
+          {
+            "name": "Subtítulo do Objetivo de Desenvolvimento Sustentável",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ],
+  "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
+  "updated_at": "2026-09-24T10:39:19",
+  "remote": {
+    "host": "raw.githubusercontent.com",
+    "user": "splor-mg",
+    "repo": "dados-ppo-2027",
+    "ref": "main",
+    "sha": "3ca6c85072c7dc0129305145eba063f631e2b23b"
+  }
+}

@@ -16,3 +16,5 @@ datapackages/**/*.*
 venv
 __pycache__
 *t2d
+
+.venv/
