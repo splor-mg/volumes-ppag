@@ -13,7 +13,7 @@
       "format": "xlsx",
       "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
       "encoding": "utf-8",
-      "hash": "sha256:3d52d81bc8212e83f633c290b163f5c58d457ca3d133c40df7ee3e612807951b",
+      "hash": "sha256:6911e5c9c4d38d415e71301e77f1b6013b628e9d379273f79b777b97337f11d5",
       "bytes": 477784,
       "fields": 27,
       "rows": 4529,
@@ -140,7 +140,7 @@
       "format": "xlsx",
       "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
       "encoding": "utf-8",
-      "hash": "sha256:5cebbbe7a414781d914af77d4067053c6955b97efa83b6721d78a0b8fca165c1",
+      "hash": "sha256:e75ef847980fc06207f8cb92fcd9f889d553957dc3ade19dc45738dc2916d59c",
       "bytes": 9925,
       "fields": 23,
       "rows": 34,
@@ -471,8 +471,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:f6a02f55419ef9da22168c298ddfb5f3cacf6312e4702a4cfa5697bf0f919953",
-      "bytes": 115791,
+      "hash": "sha256:d7b121d7448bb344a63d22a3b35f4dc5f5a536e92d40cc599c1ad783979dfae6",
+      "bytes": 115796,
       "fields": 26,
       "rows": 230,
       "dialect": {
@@ -755,8 +755,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:626400b56e490948d26977613cfa7b2ce5d50fde8c0b35feaf20fc7c0446a50a",
-      "bytes": 26947017,
+      "hash": "sha256:ce3c5770cb48ae05b446bee08bac1c5cdb7b7599807083df44cddd7941db9967",
+      "bytes": 26947015,
       "fields": 29,
       "rows": 8272,
       "dialect": {
@@ -887,12 +887,12 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-09-24T14:31:46",
+  "updated_at": "2026-09-24T19:09:59",
   "remote": {
     "host": "raw.githubusercontent.com",
     "user": "splor-mg",
     "repo": "dados-ppo-2027",
     "ref": "main",
-    "sha": "8b9cd88218acaee8dec46819dc20a664f9a4bcdc"
+    "sha": "0b982c2311f7a0deeebe3ef12b8232628b7f0774"
   }
 }
