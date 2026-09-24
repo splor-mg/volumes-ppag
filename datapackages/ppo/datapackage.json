@@ -13,10 +13,10 @@
       "format": "xlsx",
       "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
       "encoding": "utf-8",
-      "hash": "sha256:83393922a0b1da839c1c3fee0142a9f0c80c35352a91f819b13a58d2e8ba4b16",
-      "bytes": 478038,
+      "hash": "sha256:3d52d81bc8212e83f633c290b163f5c58d457ca3d133c40df7ee3e612807951b",
+      "bytes": 477784,
       "fields": 27,
-      "rows": 4531,
+      "rows": 4529,
       "schema": {
         "fields": [
           {
@@ -140,7 +140,7 @@
       "format": "xlsx",
       "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
       "encoding": "utf-8",
-      "hash": "sha256:06d15c9f20903efeb329e9ebb17a375e79dc43dc6452d0a5c584f99f68f6c5d3",
+      "hash": "sha256:5cebbbe7a414781d914af77d4067053c6955b97efa83b6721d78a0b8fca165c1",
       "bytes": 9925,
       "fields": 23,
       "rows": 34,
@@ -251,8 +251,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:9035e12f8aed37bf1259b35f32d316d9e8071edc3012d990db9a0c6fc06efe0f",
-      "bytes": 2117858,
+      "hash": "sha256:4daf006852c13ec910d6c6cc9c5cb8fc872d60655e846aa0731049f1bdc54efd",
+      "bytes": 2117734,
       "fields": 49,
       "rows": 1022,
       "dialect": {
@@ -599,7 +599,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:f87331f11ca843534801cf3f72a15976029eeeb8f479b1d3dc70f830a399d1ca",
+      "hash": "sha256:74fa4578bc903dbac7383857673fb10e9a5c31a36198f7c42df98e1557eddfad",
       "bytes": 22587967,
       "fields": 33,
       "rows": 51546,
@@ -755,7 +755,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:414c419cac5951bb659f314bdf1eeadb985870844ec41da17282da4b4b1f44e1",
+      "hash": "sha256:626400b56e490948d26977613cfa7b2ce5d50fde8c0b35feaf20fc7c0446a50a",
       "bytes": 26947017,
       "fields": 29,
       "rows": 8272,
@@ -887,12 +887,12 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-09-24T10:39:19",
+  "updated_at": "2026-09-24T14:31:46",
   "remote": {
     "host": "raw.githubusercontent.com",
     "user": "splor-mg",
     "repo": "dados-ppo-2027",
     "ref": "main",
-    "sha": "3ca6c85072c7dc0129305145eba063f631e2b23b"
+    "sha": "8b9cd88218acaee8dec46819dc20a664f9a4bcdc"
   }
 }
