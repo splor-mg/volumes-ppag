@@ -13,7 +13,7 @@
       "format": "xlsx",
       "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
       "encoding": "utf-8",
-      "hash": "sha256:6911e5c9c4d38d415e71301e77f1b6013b628e9d379273f79b777b97337f11d5",
+      "hash": "sha256:1dbe2e14600781b972d00599eb314aee3c4e6ceabbfe25b9502b22b72a1125ea",
       "bytes": 477784,
       "fields": 27,
       "rows": 4529,
@@ -140,7 +140,7 @@
       "format": "xlsx",
       "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
       "encoding": "utf-8",
-      "hash": "sha256:e75ef847980fc06207f8cb92fcd9f889d553957dc3ade19dc45738dc2916d59c",
+      "hash": "sha256:380a727d7cb2ba2a03a83e81ef307b60500e3b1c6028789bac5a443235fd38e3",
       "bytes": 9925,
       "fields": 23,
       "rows": 34,
@@ -599,10 +599,10 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:74fa4578bc903dbac7383857673fb10e9a5c31a36198f7c42df98e1557eddfad",
-      "bytes": 22587967,
+      "hash": "sha256:614ca12a17ccb6c1e5a0b5e5f437369488c2286def50b6e173cd0b95d972776d",
+      "bytes": 15172317,
       "fields": 33,
-      "rows": 51546,
+      "rows": 41506,
       "dialect": {
         "csv": {
           "delimiter": "|"
@@ -887,12 +887,12 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-09-24T19:09:59",
+  "updated_at": "2026-09-25T11:50:51",
   "remote": {
     "host": "raw.githubusercontent.com",
     "user": "splor-mg",
     "repo": "dados-ppo-2027",
     "ref": "main",
-    "sha": "0b982c2311f7a0deeebe3ef12b8232628b7f0774"
+    "sha": "bb85503f33ddde31e018c0718523c2df487c6a02"
   }
 }
