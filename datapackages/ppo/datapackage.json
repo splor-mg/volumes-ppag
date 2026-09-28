@@ -13,8 +13,8 @@
       "format": "xlsx",
       "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
       "encoding": "utf-8",
-      "hash": "sha256:09bfe1aabe557d8446dfddd764c870058b4a25a6417e6f97d3d39767b76a241f",
-      "bytes": 477785,
+      "hash": "sha256:1ee6c58d491af59e0e4f8c6b6355eaa122ff76fbd819229f57dccb1b7b248b94",
+      "bytes": 477784,
       "fields": 27,
       "rows": 4529,
       "schema": {
@@ -140,7 +140,7 @@
       "format": "xlsx",
       "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
       "encoding": "utf-8",
-      "hash": "sha256:711134b2b0cbf531bdbd4d9e685a8671b9ce7481441fc8c7b420298409892107",
+      "hash": "sha256:e1972e4efbc4b078ad709f7093cb4b5c1cedc30c6ac403d38e5ae0ffe60643f8",
       "bytes": 9925,
       "fields": 23,
       "rows": 34,
@@ -887,12 +887,12 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-09-25T19:58:56",
+  "updated_at": "2026-09-28T06:57:27",
   "remote": {
     "host": "raw.githubusercontent.com",
     "user": "splor-mg",
     "repo": "dados-ppo-2027",
     "ref": "main",
-    "sha": "fb0c6255d7630256000f369d2b05b35dd33dacfa"
+    "sha": "7594bb4bf956127ad6fee8433c31b997ce43861b"
   }
 }
