@@ -1,7 +1,11 @@
 # ========================================================================================
 # Dependências: BASE_QDD_FISCAL.xlsx, BASE_QDD_INVESTIMENTO.xlsx
+# Dependência dos anos seguintes ao exercício: programas_planejamento.txt
 # 1. Testa os valores por programa desses qdd's em relação ao programa_planejamento.txt
 # 2. Gera o banco volume3/data/valores_programa.csv para quadro do Volume 3
+#    - exercício (QDD): todas as linhas de despesa
+#    - anos seguintes: apenas a linha 5. TOTAL, com VL_PROG_TOTAL de programas_planejamento
+#      (não há QDD plurianual); as demais linhas ficam sem valor ("-")
 # ========================================================================================
 
 source("config/ler_bancos_SIGPLAN.R", encoding = "UTF-8")
@@ -69,6 +73,24 @@ qdd[, DESPESA:=as.character(DESPESA)]
 qdd[DESPESA=="(all)", DESPESA:="5. TOTAL"]
 qdd = qdd[order(PROGRAMA_COD, DESPESA)]
 
+# ============================================================
+# Anos seguintes ao exercício: sem QDD plurianual, só o total do
+# programa (programas_planejamento) está disponível. As colunas
+# mantêm o prefixo VL_QDD_ para que os .Rnw leiam os 4 anos.
+# As linhas de despesa sem valor ficam NA (o Orçamento Fiscal,
+# soma de NA, também fica NA).
+programa_planejamento = ler_programa_planejamento("bancos/programas_planejamento")
+
+anos_qdd = gsub("VL_QDD_", "", names(qdd)[grepl("^VL_QDD_", names(qdd))])
+vars_prog_total = grep("^VL_PROG_TOTAL_", names(programa_planejamento), value = TRUE)
+vars_prog_total = vars_prog_total[!gsub("VL_PROG_TOTAL_", "", vars_prog_total) %in% anos_qdd]
+
+prog_total = programa_planejamento[, lapply(.SD, mean), by = "PROGRAMA_COD", .SDcols = vars_prog_total]
+setnames(prog_total, vars_prog_total, gsub("VL_PROG_TOTAL_", "VL_QDD_", vars_prog_total))
+prog_total[, DESPESA := "5. TOTAL"]
+
+qdd = merge(qdd, prog_total, by = c("PROGRAMA_COD", "DESPESA"), all.x = TRUE)
+
 indice_vars_vl = which(grepl("^VL.+", names(qdd)))
 
 # Banco que apresenta o total do Orçamento Fiscal por Programa
@@ -81,5 +103,6 @@ qdd = rbind(qdd, qdd_orcamento_fiscal)[order(PROGRAMA_COD, DESPESA)]
 
 qdd[, DESPESA := correcaoCaracteresEspeciais(DESPESA, caracteres)]
 qdd = qdd[, (names(qdd)[indice_vars_vl]):= lapply(.SD, formatarNum), .SDcols = indice_vars_vl]
+qdd[is.na(qdd)] = "-"
 
 write.csv2(qdd, "data/valores_programa.csv", row.names=F)
