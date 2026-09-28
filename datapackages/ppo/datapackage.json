@@ -13,8 +13,8 @@
       "format": "xlsx",
       "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
       "encoding": "utf-8",
-      "hash": "sha256:1ee6c58d491af59e0e4f8c6b6355eaa122ff76fbd819229f57dccb1b7b248b94",
-      "bytes": 477784,
+      "hash": "sha256:6b3f4f138721ae0efb66cc912b7b0133c4b9772605d667af9a52c9760dcd6fda",
+      "bytes": 477786,
       "fields": 27,
       "rows": 4529,
       "schema": {
@@ -140,8 +140,8 @@
       "format": "xlsx",
       "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
       "encoding": "utf-8",
-      "hash": "sha256:e1972e4efbc4b078ad709f7093cb4b5c1cedc30c6ac403d38e5ae0ffe60643f8",
-      "bytes": 9925,
+      "hash": "sha256:ef4b6584e44aacaaf453d050caf6f62772accc9138687bb3bc7a1633a6590a61",
+      "bytes": 9924,
       "fields": 23,
       "rows": 34,
       "schema": {
@@ -599,8 +599,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:614ca12a17ccb6c1e5a0b5e5f437369488c2286def50b6e173cd0b95d972776d",
-      "bytes": 15172317,
+      "hash": "sha256:fa7bbdd08daa5bd6c8e993ac0f7766771b699659194ea87f5dfe0c7aa9c1256c",
+      "bytes": 15172311,
       "fields": 33,
       "rows": 41506,
       "dialect": {
@@ -755,8 +755,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "hash": "sha256:ce3c5770cb48ae05b446bee08bac1c5cdb7b7599807083df44cddd7941db9967",
-      "bytes": 26947015,
+      "hash": "sha256:36e043eb017139a60a9f8da7b85683cf76bff66167e7688d511ba9dd33b3cd01",
+      "bytes": 26945579,
       "fields": 29,
       "rows": 8272,
       "dialect": {
@@ -887,12 +887,12 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-09-28T06:57:27",
+  "updated_at": "2026-09-28T13:18:08",
   "remote": {
     "host": "raw.githubusercontent.com",
     "user": "splor-mg",
     "repo": "dados-ppo-2027",
     "ref": "main",
-    "sha": "7594bb4bf956127ad6fee8433c31b997ce43861b"
+    "sha": "46eb7a13f81e1d1e33a50760e71d0c627119ee25"
   }
 }
