@@ -9,7 +9,7 @@ include .env
 DEPENDENCIAS_V2_geral := $(shell Rscript $(VERBOSE) config/makefile/gera_dependencias_v2_geral.R 2> logs/log.Rout)
 DEPENDENCIAS_V3 := $(shell Rscript $(VERBOSE) config/makefile/gera_dependencias_v3.R 2> logs/log.Rout)
 
-localizadores_Todos_planejamento := $(shell Rscript $(VERBOSE) config/makefile/ultimo_banco_mod.R bancos/localizadores_todos_planejamento)
+localizadores_todos_planejamento := $(shell Rscript $(VERBOSE) config/makefile/ultimo_banco_mod.R bancos/localizadores_todos_planejamento)
 acoes_planejamento := $(shell Rscript $(VERBOSE) config/makefile/ultimo_banco_mod.R bancos/acoes_planejamento)
 programas_planejamento := $(shell Rscript $(VERBOSE) config/makefile/ultimo_banco_mod.R bancos/programas_planejamento)
 indicadores_planejamento := $(shell Rscript $(VERBOSE) config/makefile/ultimo_banco_mod.R bancos/indicadores_planejamento)

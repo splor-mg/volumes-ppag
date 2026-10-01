@@ -108,7 +108,7 @@ data/programa_planejamento.csv: R/programas_planejamento.R $(programas_planejame
 	@echo "Atualizando programa_planejamento.csv..."
 	@Rscript $(VERBOSE) --encoding=utf-8 $< 2>> logs/log.Rout
 
-data/valores_programa.csv: R/valor_programa.R bancos/BASE_QDD_*.xlsx config/ler_bancos_SISOR.R
+data/valores_programa.csv: R/valor_programa.R bancos/BASE_QDD_*.xlsx $(programas_planejamento) config/ler_bancos_SISOR.R config/ler_bancos/ler_programa_planejamento.R
 	@echo "Atualizando valores_programa.csv..."
 	@Rscript $(VERBOSE) --encoding=utf-8 $< 2>> logs/log.Rout
 
