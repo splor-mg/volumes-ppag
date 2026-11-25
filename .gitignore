@@ -1,20 +1,11 @@
-# R files
-.Rproj.user
-.Rhistory
-.RData
 # Build files
 *.toc
 *.synctex.gz
 *.aux
 *.log
+!logs/*.log
 *.out
-*-concordance.tex
-datapackages/**/*.*
-!datapackages/**/datapackage.json
 .idea
-.env
 venv
 __pycache__
-*t2d
-
 .venv/
