@@ -1,0 +1,901 @@
+programa_cod	despesa	vlr_loa_desp	vlr_meta_orcamentaria_ano1	vlr_meta_orcamentaria_ano2	vlr_meta_orcamentaria_ano3
+1	ORÇAMENTO FISCAL	2.030.804	-	-	-
+1	\hspace{10pt} Despesas correntes	507.007	-	-	-
+1	\hspace{10pt} Despesas de capital	1.523.797	-	-	-
+1	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+1	\textbf{TOTAL}	\textbf{ 2.030.804 }	\textbf{ 2.078.584 }	\textbf{ 2.100.584 }	\textbf{ 2.122.584 }
+10	ORÇAMENTO FISCAL	2.419.340	-	-	-
+10	\hspace{10pt} Despesas correntes	2.419.340	-	-	-
+10	\hspace{10pt} Despesas de capital	0	-	-	-
+10	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+10	\textbf{TOTAL}	\textbf{ 2.419.340 }	\textbf{ 2.516.115 }	\textbf{ 2.616.483 }	\textbf{ 2.720.564 }
+100	ORÇAMENTO FISCAL	659.400	-	-	-
+100	\hspace{10pt} Despesas correntes	659.400	-	-	-
+100	\hspace{10pt} Despesas de capital	0	-	-	-
+100	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+100	\textbf{TOTAL}	\textbf{ 659.400 }	\textbf{ 725.340 }	\textbf{ 797.874 }	\textbf{ 877.660 }
+101	ORÇAMENTO FISCAL	29.405.993	-	-	-
+101	\hspace{10pt} Despesas correntes	16.034.483	-	-	-
+101	\hspace{10pt} Despesas de capital	13.371.510	-	-	-
+101	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+101	\textbf{TOTAL}	\textbf{ 29.405.993 }	\textbf{ 30.633.504 }	\textbf{ 31.861.771 }	\textbf{ 33.217.427 }
+102	ORÇAMENTO FISCAL	206.527.437	-	-	-
+102	\hspace{10pt} Despesas correntes	164.881.716	-	-	-
+102	\hspace{10pt} Despesas de capital	41.645.721	-	-	-
+102	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+102	\textbf{TOTAL}	\textbf{ 206.527.437 }	\textbf{ 222.829.691 }	\textbf{ 240.778.709 }	\textbf{ 260.518.861 }
+103	ORÇAMENTO FISCAL	54.989.010	-	-	-
+103	\hspace{10pt} Despesas correntes	54.989.010	-	-	-
+103	\hspace{10pt} Despesas de capital	0	-	-	-
+103	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+103	\textbf{TOTAL}	\textbf{ 54.989.010 }	\textbf{ 55.626.161 }	\textbf{ 57.458.296 }	\textbf{ 59.556.959 }
+104	ORÇAMENTO FISCAL	9.610.670	-	-	-
+104	\hspace{10pt} Despesas correntes	8.526.670	-	-	-
+104	\hspace{10pt} Despesas de capital	1.084.000	-	-	-
+104	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+104	\textbf{TOTAL}	\textbf{ 9.610.670 }	\textbf{ 9.610.672 }	\textbf{ 9.610.672 }	\textbf{ 9.609.172 }
+105	ORÇAMENTO FISCAL	6.581.590	-	-	-
+105	\hspace{10pt} Despesas correntes	6.581.590	-	-	-
+105	\hspace{10pt} Despesas de capital	0	-	-	-
+105	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+105	\textbf{TOTAL}	\textbf{ 6.581.590 }	\textbf{ 6.893.299 }	\textbf{ 7.179.135 }	\textbf{ 7.476.083 }
+106	ORÇAMENTO FISCAL	18.057.750	-	-	-
+106	\hspace{10pt} Despesas correntes	15.209.380	-	-	-
+106	\hspace{10pt} Despesas de capital	2.848.370	-	-	-
+106	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+106	\textbf{TOTAL}	\textbf{ 18.057.750 }	\textbf{ 19.036.757 }	\textbf{ 20.048.158 }	\textbf{ 21.112.816 }
+107	ORÇAMENTO FISCAL	0	-	-	-
+107	\hspace{10pt} Despesas correntes	0	-	-	-
+107	\hspace{10pt} Despesas de capital	0	-	-	-
+107	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	825.000.000	-	-	-
+107	\textbf{TOTAL}	\textbf{ 825.000.000 }	\textbf{ 825.000.000 }	\textbf{ 1.000 }	\textbf{ 1.000 }
+108	ORÇAMENTO FISCAL	4.331.551	-	-	-
+108	\hspace{10pt} Despesas correntes	4.331.551	-	-	-
+108	\hspace{10pt} Despesas de capital	0	-	-	-
+108	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+108	\textbf{TOTAL}	\textbf{ 4.331.551 }	\textbf{ 4.518.600 }	\textbf{ 4.702.746 }	\textbf{ 4.888.887 }
+109	ORÇAMENTO FISCAL	16.748.716	-	-	-
+109	\hspace{10pt} Despesas correntes	16.748.716	-	-	-
+109	\hspace{10pt} Despesas de capital	0	-	-	-
+109	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+109	\textbf{TOTAL}	\textbf{ 16.748.716 }	\textbf{ 17.492.358 }	\textbf{ 18.269.019 }	\textbf{ 19.080.164 }
+110	ORÇAMENTO FISCAL	9.100.706	-	-	-
+110	\hspace{10pt} Despesas correntes	9.100.706	-	-	-
+110	\hspace{10pt} Despesas de capital	0	-	-	-
+110	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+110	\textbf{TOTAL}	\textbf{ 9.100.706 }	\textbf{ 9.486.848 }	\textbf{ 9.846.779 }	\textbf{ 10.190.891 }
+111	ORÇAMENTO FISCAL	35.424.140	-	-	-
+111	\hspace{10pt} Despesas correntes	35.424.140	-	-	-
+111	\hspace{10pt} Despesas de capital	0	-	-	-
+111	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+111	\textbf{TOTAL}	\textbf{ 35.424.140 }	\textbf{ 36.929.622 }	\textbf{ 38.332.911 }	\textbf{ 39.674.527 }
+112	ORÇAMENTO FISCAL	1.003.163	-	-	-
+112	\hspace{10pt} Despesas correntes	1.003.163	-	-	-
+112	\hspace{10pt} Despesas de capital	0	-	-	-
+112	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+112	\textbf{TOTAL}	\textbf{ 1.003.163 }	\textbf{ 1.053.021 }	\textbf{ 1.105.172 }	\textbf{ 1.159.782 }
+113	ORÇAMENTO FISCAL	6.410.571	-	-	-
+113	\hspace{10pt} Despesas correntes	6.410.571	-	-	-
+113	\hspace{10pt} Despesas de capital	0	-	-	-
+113	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+113	\textbf{TOTAL}	\textbf{ 6.410.571 }	\textbf{ 6.683.020 }	\textbf{ 6.936.975 }	\textbf{ 7.179.769 }
+114	ORÇAMENTO FISCAL	16.712.256	-	-	-
+114	\hspace{10pt} Despesas correntes	16.712.256	-	-	-
+114	\hspace{10pt} Despesas de capital	0	-	-	-
+114	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+114	\textbf{TOTAL}	\textbf{ 16.712.256 }	\textbf{ 17.422.527 }	\textbf{ 18.084.583 }	\textbf{ 18.717.544 }
+115	ORÇAMENTO FISCAL	582.555	-	-	-
+115	\hspace{10pt} Despesas correntes	582.555	-	-	-
+115	\hspace{10pt} Despesas de capital	0	-	-	-
+115	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+115	\textbf{TOTAL}	\textbf{ 582.555 }	\textbf{ 608.420 }	\textbf{ 635.434 }	\textbf{ 663.647 }
+116	ORÇAMENTO FISCAL	469.000	-	-	-
+116	\hspace{10pt} Despesas correntes	469.000	-	-	-
+116	\hspace{10pt} Despesas de capital	0	-	-	-
+116	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+116	\textbf{TOTAL}	\textbf{ 469.000 }	\textbf{ 488.933 }	\textbf{ 507.512 }	\textbf{ 525.275 }
+117	ORÇAMENTO FISCAL	47.918.984	-	-	-
+117	\hspace{10pt} Despesas correntes	5.037.000	-	-	-
+117	\hspace{10pt} Despesas de capital	42.881.984	-	-	-
+117	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+117	\textbf{TOTAL}	\textbf{ 47.918.984 }	\textbf{ 8.269.941 }	\textbf{ 8.633.730 }	\textbf{ 9.013.526 }
+118	ORÇAMENTO FISCAL	817.247	-	-	-
+118	\hspace{10pt} Despesas correntes	754.747	-	-	-
+118	\hspace{10pt} Despesas de capital	62.500	-	-	-
+118	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+118	\textbf{TOTAL}	\textbf{ 817.247 }	\textbf{ 858.102 }	\textbf{ 901.005 }	\textbf{ 946.050 }
+119	ORÇAMENTO FISCAL	35.297.234	-	-	-
+119	\hspace{10pt} Despesas correntes	35.297.234	-	-	-
+119	\hspace{10pt} Despesas de capital	0	-	-	-
+119	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	665.500	-	-	-
+119	\textbf{TOTAL}	\textbf{ 35.962.734 }	\textbf{ 5.533.343 }	\textbf{ 5.778.889 }	\textbf{ 6.035.340 }
+12	ORÇAMENTO FISCAL	11.575.248	-	-	-
+12	\hspace{10pt} Despesas correntes	10.925.248	-	-	-
+12	\hspace{10pt} Despesas de capital	650.000	-	-	-
+12	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+12	\textbf{TOTAL}	\textbf{ 11.575.248 }	\textbf{ 11.691.898 }	\textbf{ 11.803.663 }	\textbf{ 11.926.604 }
+120	ORÇAMENTO FISCAL	1.513.618	-	-	-
+120	\hspace{10pt} Despesas correntes	1.513.618	-	-	-
+120	\hspace{10pt} Despesas de capital	0	-	-	-
+120	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+120	\textbf{TOTAL}	\textbf{ 1.513.618 }	\textbf{ 1.580.822 }	\textbf{ 1.651.011 }	\textbf{ 1.724.316 }
+121	ORÇAMENTO FISCAL	31.588.059	-	-	-
+121	\hspace{10pt} Despesas correntes	31.378.353	-	-	-
+121	\hspace{10pt} Despesas de capital	209.706	-	-	-
+121	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+121	\textbf{TOTAL}	\textbf{ 31.588.059 }	\textbf{ 33.150.487 }	\textbf{ 34.789.986 }	\textbf{ 36.511.461 }
+122	ORÇAMENTO FISCAL	1.783.077.596	-	-	-
+122	\hspace{10pt} Despesas correntes	1.773.055.853	-	-	-
+122	\hspace{10pt} Despesas de capital	10.021.743	-	-	-
+122	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+122	\textbf{TOTAL}	\textbf{ 1.783.077.596 }	\textbf{ 1.783.694.553 }	\textbf{ 1.784.338.904 }	\textbf{ 1.881.541.864 }
+123	ORÇAMENTO FISCAL	34.302.890	-	-	-
+123	\hspace{10pt} Despesas correntes	9.838.670	-	-	-
+123	\hspace{10pt} Despesas de capital	24.464.220	-	-	-
+123	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+123	\textbf{TOTAL}	\textbf{ 34.302.890 }	\textbf{ 44.103.310 }	\textbf{ 46.308.475 }	\textbf{ 48.623.900 }
+124	ORÇAMENTO FISCAL	49.734.276	-	-	-
+124	\hspace{10pt} Despesas correntes	48.406.276	-	-	-
+124	\hspace{10pt} Despesas de capital	1.328.000	-	-	-
+124	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+124	\textbf{TOTAL}	\textbf{ 49.734.276 }	\textbf{ 50.264.332 }	\textbf{ 51.924.806 }	\textbf{ 53.341.879 }
+125	ORÇAMENTO FISCAL	13.069.826	-	-	-
+125	\hspace{10pt} Despesas correntes	13.069.826	-	-	-
+125	\hspace{10pt} Despesas de capital	0	-	-	-
+125	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+125	\textbf{TOTAL}	\textbf{ 13.069.826 }	\textbf{ 13.559.515 }	\textbf{ 14.121.274 }	\textbf{ 14.707.616 }
+126	ORÇAMENTO FISCAL	210.500	-	-	-
+126	\hspace{10pt} Despesas correntes	210.500	-	-	-
+126	\hspace{10pt} Despesas de capital	0	-	-	-
+126	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+126	\textbf{TOTAL}	\textbf{ 210.500 }	\textbf{ 216.815 }	\textbf{ 223.219 }	\textbf{ 230.019 }
+127	ORÇAMENTO FISCAL	3.000	-	-	-
+127	\hspace{10pt} Despesas correntes	3.000	-	-	-
+127	\hspace{10pt} Despesas de capital	0	-	-	-
+127	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+127	\textbf{TOTAL}	\textbf{ 3.000 }	\textbf{ 1.042.042 }	\textbf{ 1.042.082 }	\textbf{ 1.042.119 }
+128	ORÇAMENTO FISCAL	31.903.205	-	-	-
+128	\hspace{10pt} Despesas correntes	11.775.689	-	-	-
+128	\hspace{10pt} Despesas de capital	20.127.516	-	-	-
+128	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+128	\textbf{TOTAL}	\textbf{ 31.903.205 }	\textbf{ 33.498.365 }	\textbf{ 35.173.284 }	\textbf{ 36.931.948 }
+129	ORÇAMENTO FISCAL	55.728.958	-	-	-
+129	\hspace{10pt} Despesas correntes	55.728.958	-	-	-
+129	\hspace{10pt} Despesas de capital	0	-	-	-
+129	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+129	\textbf{TOTAL}	\textbf{ 55.728.958 }	\textbf{ 55.834.604 }	\textbf{ 58.067.948 }	\textbf{ 60.390.626 }
+13	ORÇAMENTO FISCAL	0	-	-	-
+13	\hspace{10pt} Despesas correntes	0	-	-	-
+13	\hspace{10pt} Despesas de capital	0	-	-	-
+13	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	557.000	-	-	-
+13	\textbf{TOTAL}	\textbf{ 557.000 }	\textbf{ 122.000 }	\textbf{ 62.000 }	\textbf{ 52.000 }
+130	ORÇAMENTO FISCAL	1.310.754.903	-	-	-
+130	\hspace{10pt} Despesas correntes	1.253.294.728	-	-	-
+130	\hspace{10pt} Despesas de capital	57.460.175	-	-	-
+130	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+130	\textbf{TOTAL}	\textbf{ 1.310.754.903 }	\textbf{ 1.368.692.299 }	\textbf{ 1.424.138.076 }	\textbf{ 1.481.833.102 }
+131	ORÇAMENTO FISCAL	3.144.087	-	-	-
+131	\hspace{10pt} Despesas correntes	3.072.415	-	-	-
+131	\hspace{10pt} Despesas de capital	71.672	-	-	-
+131	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+131	\textbf{TOTAL}	\textbf{ 3.144.087 }	\textbf{ 3.301.290 }	\textbf{ 3.466.353 }	\textbf{ 3.639.669 }
+132	ORÇAMENTO FISCAL	115.786.219	-	-	-
+132	\hspace{10pt} Despesas correntes	33.864.837	-	-	-
+132	\hspace{10pt} Despesas de capital	81.921.382	-	-	-
+132	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+132	\textbf{TOTAL}	\textbf{ 115.786.219 }	\textbf{ 117.685.082 }	\textbf{ 120.443.331 }	\textbf{ 122.837.819 }
+133	ORÇAMENTO FISCAL	9.561.847	-	-	-
+133	\hspace{10pt} Despesas correntes	2.894.935	-	-	-
+133	\hspace{10pt} Despesas de capital	6.666.912	-	-	-
+133	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	486.196.722	-	-	-
+133	\textbf{TOTAL}	\textbf{ 495.758.569 }	\textbf{ 441.224.508 }	\textbf{ 286.570.585 }	\textbf{ 317.143.593 }
+134	ORÇAMENTO FISCAL	114.677.511	-	-	-
+134	\hspace{10pt} Despesas correntes	113.665.349	-	-	-
+134	\hspace{10pt} Despesas de capital	1.012.162	-	-	-
+134	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+134	\textbf{TOTAL}	\textbf{ 114.677.511 }	\textbf{ 120.150.877 }	\textbf{ 125.483.363 }	\textbf{ 131.055.466 }
+135	ORÇAMENTO FISCAL	558.345.964	-	-	-
+135	\hspace{10pt} Despesas correntes	542.703.560	-	-	-
+135	\hspace{10pt} Despesas de capital	15.642.404	-	-	-
+135	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+135	\textbf{TOTAL}	\textbf{ 558.345.964 }	\textbf{ 581.908.163 }	\textbf{ 604.020.673 }	\textbf{ 625.161.396 }
+136	ORÇAMENTO FISCAL	257.267.346	-	-	-
+136	\hspace{10pt} Despesas correntes	257.267.346	-	-	-
+136	\hspace{10pt} Despesas de capital	0	-	-	-
+136	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+136	\textbf{TOTAL}	\textbf{ 257.267.346 }	\textbf{ 268.124.027 }	\textbf{ 278.312.740 }	\textbf{ 288.053.686 }
+137	ORÇAMENTO FISCAL	7.715.675.828	-	-	-
+137	\hspace{10pt} Despesas correntes	7.569.195.400	-	-	-
+137	\hspace{10pt} Despesas de capital	146.480.428	-	-	-
+137	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+137	\textbf{TOTAL}	\textbf{ 7.715.675.828 }	\textbf{ 7.746.626.449 }	\textbf{ 8.040.998.213 }	\textbf{ 8.322.433.111 }
+138	ORÇAMENTO FISCAL	132.218.885	-	-	-
+138	\hspace{10pt} Despesas correntes	132.218.885	-	-	-
+138	\hspace{10pt} Despesas de capital	0	-	-	-
+138	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+138	\textbf{TOTAL}	\textbf{ 132.218.885 }	\textbf{ 145.377.582 }	\textbf{ 159.848.988 }	\textbf{ 175.764.218 }
+139	ORÇAMENTO FISCAL	207.973.316	-	-	-
+139	\hspace{10pt} Despesas correntes	2.891.233	-	-	-
+139	\hspace{10pt} Despesas de capital	205.082.083	-	-	-
+139	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+139	\textbf{TOTAL}	\textbf{ 207.973.316 }	\textbf{ 218.177.973 }	\textbf{ 228.832.344 }	\textbf{ 240.124.214 }
+14	ORÇAMENTO FISCAL	0	-	-	-
+14	\hspace{10pt} Despesas correntes	0	-	-	-
+14	\hspace{10pt} Despesas de capital	0	-	-	-
+14	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	260.000.000	-	-	-
+14	\textbf{TOTAL}	\textbf{ 260.000.000 }	\textbf{ 260.000.000 }	\textbf{ 1.000 }	\textbf{ 1.000 }
+141	ORÇAMENTO FISCAL	22.455.709	-	-	-
+141	\hspace{10pt} Despesas correntes	22.455.709	-	-	-
+141	\hspace{10pt} Despesas de capital	0	-	-	-
+141	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+141	\textbf{TOTAL}	\textbf{ 22.455.709 }	\textbf{ 23.269.153 }	\textbf{ 24.233.357 }	\textbf{ 25.237.802 }
+142	ORÇAMENTO FISCAL	0	-	-	-
+142	\hspace{10pt} Despesas correntes	0	-	-	-
+142	\hspace{10pt} Despesas de capital	0	-	-	-
+142	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	323.000	-	-	-
+142	\textbf{TOTAL}	\textbf{ 323.000 }	\textbf{ 500.000 }	\textbf{ 500.000 }	\textbf{ 500.000 }
+143	ORÇAMENTO FISCAL	81.351.584	-	-	-
+143	\hspace{10pt} Despesas correntes	59.158.757	-	-	-
+143	\hspace{10pt} Despesas de capital	22.192.827	-	-	-
+143	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+143	\textbf{TOTAL}	\textbf{ 81.351.584 }	\textbf{ 82.241.480 }	\textbf{ 83.144.098 }	\textbf{ 84.059.753 }
+146	ORÇAMENTO FISCAL	325.607.387	-	-	-
+146	\hspace{10pt} Despesas correntes	295.837.542	-	-	-
+146	\hspace{10pt} Despesas de capital	29.769.845	-	-	-
+146	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+146	\textbf{TOTAL}	\textbf{ 325.607.387 }	\textbf{ 347.470.559 }	\textbf{ 361.726.449 }	\textbf{ 375.585.676 }
+147	ORÇAMENTO FISCAL	63.034.862	-	-	-
+147	\hspace{10pt} Despesas correntes	59.636.222	-	-	-
+147	\hspace{10pt} Despesas de capital	3.398.640	-	-	-
+147	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+147	\textbf{TOTAL}	\textbf{ 63.034.862 }	\textbf{ 65.548.976 }	\textbf{ 68.170.935 }	\textbf{ 70.078.871 }
+148	ORÇAMENTO FISCAL	5.964.155	-	-	-
+148	\hspace{10pt} Despesas correntes	5.964.155	-	-	-
+148	\hspace{10pt} Despesas de capital	0	-	-	-
+148	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+148	\textbf{TOTAL}	\textbf{ 5.964.155 }	\textbf{ 6.218.227 }	\textbf{ 6.483.123 }	\textbf{ 6.759.303 }
+149	ORÇAMENTO FISCAL	72.149.951	-	-	-
+149	\hspace{10pt} Despesas correntes	65.657.552	-	-	-
+149	\hspace{10pt} Despesas de capital	6.492.399	-	-	-
+149	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+149	\textbf{TOTAL}	\textbf{ 72.149.951 }	\textbf{ 75.035.949 }	\textbf{ 78.037.387 }	\textbf{ 81.158.883 }
+15	ORÇAMENTO FISCAL	55.106.884	-	-	-
+15	\hspace{10pt} Despesas correntes	28.206.275	-	-	-
+15	\hspace{10pt} Despesas de capital	26.900.609	-	-	-
+15	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+15	\textbf{TOTAL}	\textbf{ 55.106.884 }	\textbf{ 57.200.945 }	\textbf{ 59.202.978 }	\textbf{ 61.393.489 }
+150	ORÇAMENTO FISCAL	15.946.458	-	-	-
+150	\hspace{10pt} Despesas correntes	5.750.098	-	-	-
+150	\hspace{10pt} Despesas de capital	10.196.360	-	-	-
+150	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+150	\textbf{TOTAL}	\textbf{ 15.946.458 }	\textbf{ 16.698.266 }	\textbf{ 17.485.519 }	\textbf{ 18.309.888 }
+151	ORÇAMENTO FISCAL	5.113.877	-	-	-
+151	\hspace{10pt} Despesas correntes	4.707.587	-	-	-
+151	\hspace{10pt} Despesas de capital	406.290	-	-	-
+151	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+151	\textbf{TOTAL}	\textbf{ 5.113.877 }	\textbf{ 5.318.433 }	\textbf{ 5.531.170 }	\textbf{ 5.752.417 }
+152	ORÇAMENTO FISCAL	58.562.190	-	-	-
+152	\hspace{10pt} Despesas correntes	42.909.790	-	-	-
+152	\hspace{10pt} Despesas de capital	15.652.400	-	-	-
+152	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+152	\textbf{TOTAL}	\textbf{ 58.562.190 }	\textbf{ 61.323.151 }	\textbf{ 64.214.280 }	\textbf{ 67.241.713 }
+153	ORÇAMENTO FISCAL	44.749.111	-	-	-
+153	\hspace{10pt} Despesas correntes	33.467.601	-	-	-
+153	\hspace{10pt} Despesas de capital	11.281.510	-	-	-
+153	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+153	\textbf{TOTAL}	\textbf{ 44.749.111 }	\textbf{ 46.858.843 }	\textbf{ 49.068.041 }	\textbf{ 51.381.393 }
+154	ORÇAMENTO FISCAL	336.550.178	-	-	-
+154	\hspace{10pt} Despesas correntes	321.355.995	-	-	-
+154	\hspace{10pt} Despesas de capital	15.194.183	-	-	-
+154	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+154	\textbf{TOTAL}	\textbf{ 336.550.178 }	\textbf{ 352.417.104 }	\textbf{ 369.032.091 }	\textbf{ 386.430.404 }
+155	ORÇAMENTO FISCAL	8.308.861	-	-	-
+155	\hspace{10pt} Despesas correntes	8.308.861	-	-	-
+155	\hspace{10pt} Despesas de capital	0	-	-	-
+155	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+155	\textbf{TOTAL}	\textbf{ 8.308.861 }	\textbf{ 8.643.255 }	\textbf{ 8.988.945 }	\textbf{ 9.348.463 }
+156	ORÇAMENTO FISCAL	213.828.258	-	-	-
+156	\hspace{10pt} Despesas correntes	206.047.555	-	-	-
+156	\hspace{10pt} Despesas de capital	7.780.703	-	-	-
+156	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+156	\textbf{TOTAL}	\textbf{ 213.828.258 }	\textbf{ 222.381.389 }	\textbf{ 231.276.645 }	\textbf{ 240.527.710 }
+157	ORÇAMENTO FISCAL	4.142.034	-	-	-
+157	\hspace{10pt} Despesas correntes	1.372.434	-	-	-
+157	\hspace{10pt} Despesas de capital	2.769.600	-	-	-
+157	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+157	\textbf{TOTAL}	\textbf{ 4.142.034 }	\textbf{ 4.307.715 }	\textbf{ 4.480.024 }	\textbf{ 4.659.225 }
+159	ORÇAMENTO FISCAL	10.367.891	-	-	-
+159	\hspace{10pt} Despesas correntes	3.219.963	-	-	-
+159	\hspace{10pt} Despesas de capital	7.147.928	-	-	-
+159	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+159	\textbf{TOTAL}	\textbf{ 10.367.891 }	\textbf{ 10.782.607 }	\textbf{ 11.213.911 }	\textbf{ 11.662.467 }
+16	ORÇAMENTO FISCAL	36.313.902	-	-	-
+16	\hspace{10pt} Despesas correntes	30.501.278	-	-	-
+16	\hspace{10pt} Despesas de capital	5.812.624	-	-	-
+16	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+16	\textbf{TOTAL}	\textbf{ 36.313.902 }	\textbf{ 37.693.830 }	\textbf{ 39.013.114 }	\textbf{ 40.456.599 }
+160	ORÇAMENTO FISCAL	68.903.218	-	-	-
+160	\hspace{10pt} Despesas correntes	65.803.218	-	-	-
+160	\hspace{10pt} Despesas de capital	3.100.000	-	-	-
+160	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+160	\textbf{TOTAL}	\textbf{ 68.903.218 }	\textbf{ 69.867.253 }	\textbf{ 72.614.929 }	\textbf{ 75.472.513 }
+161	ORÇAMENTO FISCAL	406.411.088	-	-	-
+161	\hspace{10pt} Despesas correntes	398.253.888	-	-	-
+161	\hspace{10pt} Despesas de capital	8.157.200	-	-	-
+161	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+161	\textbf{TOTAL}	\textbf{ 406.411.088 }	\textbf{ 422.635.292 }	\textbf{ 439.540.705 }	\textbf{ 457.122.334 }
+162	ORÇAMENTO FISCAL	16.975.000.105	-	-	-
+162	\hspace{10pt} Despesas correntes	16.967.000.105	-	-	-
+162	\hspace{10pt} Despesas de capital	8.000.000	-	-	-
+162	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+162	\textbf{TOTAL}	\textbf{ 16.975.000.105 }	\textbf{ 17.402.724.509 }	\textbf{ 17.832.926.478 }	\textbf{ 18.273.354.085 }
+163	ORÇAMENTO FISCAL	737.068.715	-	-	-
+163	\hspace{10pt} Despesas correntes	737.068.715	-	-	-
+163	\hspace{10pt} Despesas de capital	0	-	-	-
+163	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+163	\textbf{TOTAL}	\textbf{ 737.068.715 }	\textbf{ 845.630.267 }	\textbf{ 879.322.606 }	\textbf{ 914.523.077 }
+165	ORÇAMENTO FISCAL	43.575.293	-	-	-
+165	\hspace{10pt} Despesas correntes	43.575.293	-	-	-
+165	\hspace{10pt} Despesas de capital	0	-	-	-
+165	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+165	\textbf{TOTAL}	\textbf{ 43.575.293 }	\textbf{ 69.468.018 }	\textbf{ 72.941.429 }	\textbf{ 76.588.481 }
+166	ORÇAMENTO FISCAL	4.124.460.217	-	-	-
+166	\hspace{10pt} Despesas correntes	4.124.460.217	-	-	-
+166	\hspace{10pt} Despesas de capital	0	-	-	-
+166	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+166	\textbf{TOTAL}	\textbf{ 4.124.460.217 }	\textbf{ 4.330.681.131 }	\textbf{ 4.547.215.190 }	\textbf{ 4.774.575.954 }
+167	ORÇAMENTO FISCAL	970.373.794	-	-	-
+167	\hspace{10pt} Despesas correntes	968.523.794	-	-	-
+167	\hspace{10pt} Despesas de capital	1.850.000	-	-	-
+167	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+167	\textbf{TOTAL}	\textbf{ 970.373.794 }	\textbf{ 1.037.394.450 }	\textbf{ 1.089.368.884 }	\textbf{ 1.135.480.311 }
+168	ORÇAMENTO FISCAL	1.616.643.380	-	-	-
+168	\hspace{10pt} Despesas correntes	553.612.329	-	-	-
+168	\hspace{10pt} Despesas de capital	1.063.031.051	-	-	-
+168	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+168	\textbf{TOTAL}	\textbf{ 1.616.643.380 }	\textbf{ 1.356.251.000 }	\textbf{ 1.415.094.750 }	\textbf{ 1.476.656.219 }
+169	ORÇAMENTO FISCAL	268.167.161	-	-	-
+169	\hspace{10pt} Despesas correntes	245.081.021	-	-	-
+169	\hspace{10pt} Despesas de capital	23.086.140	-	-	-
+169	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+169	\textbf{TOTAL}	\textbf{ 268.167.161 }	\textbf{ 282.086.565 }	\textbf{ 297.349.861 }	\textbf{ 314.037.399 }
+17	ORÇAMENTO FISCAL	0	-	-	-
+17	\hspace{10pt} Despesas correntes	0	-	-	-
+17	\hspace{10pt} Despesas de capital	0	-	-	-
+17	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	38.941.920	-	-	-
+17	\textbf{TOTAL}	\textbf{ 38.941.920 }	\textbf{ 39.000.000 }	\textbf{ 39.000.000 }	\textbf{ 39.000.000 }
+172	ORÇAMENTO FISCAL	736.210.000	-	-	-
+172	\hspace{10pt} Despesas correntes	636.208.000	-	-	-
+172	\hspace{10pt} Despesas de capital	100.002.000	-	-	-
+172	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+172	\textbf{TOTAL}	\textbf{ 736.210.000 }	\textbf{ 1.121.010.500 }	\textbf{ 1.176.511.025 }	\textbf{ 1.234.536.576 }
+18	ORÇAMENTO FISCAL	171.419.397	-	-	-
+18	\hspace{10pt} Despesas correntes	171.419.397	-	-	-
+18	\hspace{10pt} Despesas de capital	0	-	-	-
+18	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+18	\textbf{TOTAL}	\textbf{ 171.419.397 }	\textbf{ 179.990.365 }	\textbf{ 188.989.882 }	\textbf{ 198.440.375 }
+19	ORÇAMENTO FISCAL	789.606.768	-	-	-
+19	\hspace{10pt} Despesas correntes	785.571.112	-	-	-
+19	\hspace{10pt} Despesas de capital	4.035.656	-	-	-
+19	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+19	\textbf{TOTAL}	\textbf{ 789.606.768 }	\textbf{ 789.606.768 }	\textbf{ 789.606.768 }	\textbf{ 789.606.768 }
+2	ORÇAMENTO FISCAL	189.430	-	-	-
+2	\hspace{10pt} Despesas correntes	189.430	-	-	-
+2	\hspace{10pt} Despesas de capital	0	-	-	-
+2	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+2	\textbf{TOTAL}	\textbf{ 189.430 }	\textbf{ 234.135 }	\textbf{ 258.068 }	\textbf{ 280.310 }
+20	ORÇAMENTO FISCAL	13.238.000	-	-	-
+20	\hspace{10pt} Despesas correntes	13.237.000	-	-	-
+20	\hspace{10pt} Despesas de capital	1.000	-	-	-
+20	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+20	\textbf{TOTAL}	\textbf{ 13.238.000 }	\textbf{ 10.001.000 }	\textbf{ 10.001.000 }	\textbf{ 10.001.000 }
+21	ORÇAMENTO FISCAL	115.369.851	-	-	-
+21	\hspace{10pt} Despesas correntes	6.873.291	-	-	-
+21	\hspace{10pt} Despesas de capital	108.496.560	-	-	-
+21	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+21	\textbf{TOTAL}	\textbf{ 115.369.851 }	\textbf{ 107.268.216 }	\textbf{ 99.318.131 }	\textbf{ 91.532.229 }
+22	ORÇAMENTO FISCAL	503.110.250	-	-	-
+22	\hspace{10pt} Despesas correntes	420.942.583	-	-	-
+22	\hspace{10pt} Despesas de capital	82.167.667	-	-	-
+22	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+22	\textbf{TOTAL}	\textbf{ 503.110.250 }	\textbf{ 481.654.471 }	\textbf{ 486.226.890 }	\textbf{ 491.089.159 }
+23	ORÇAMENTO FISCAL	3.138.442	-	-	-
+23	\hspace{10pt} Despesas correntes	3.138.442	-	-	-
+23	\hspace{10pt} Despesas de capital	0	-	-	-
+23	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+23	\textbf{TOTAL}	\textbf{ 3.138.442 }	\textbf{ 3.271.924 }	\textbf{ 3.411.090 }	\textbf{ 3.556.182 }
+24	ORÇAMENTO FISCAL	3.000	-	-	-
+24	\hspace{10pt} Despesas correntes	0	-	-	-
+24	\hspace{10pt} Despesas de capital	3.000	-	-	-
+24	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+24	\textbf{TOTAL}	\textbf{ 3.000 }	\textbf{ 3.000 }	\textbf{ 3.000 }	\textbf{ 3.000 }
+25	ORÇAMENTO FISCAL	25.616.085	-	-	-
+25	\hspace{10pt} Despesas correntes	23.936.085	-	-	-
+25	\hspace{10pt} Despesas de capital	1.680.000	-	-	-
+25	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+25	\textbf{TOTAL}	\textbf{ 25.616.085 }	\textbf{ 25.044.437 }	\textbf{ 26.296.542 }	\textbf{ 27.611.371 }
+26	ORÇAMENTO FISCAL	167.367.512	-	-	-
+26	\hspace{10pt} Despesas correntes	148.754.187	-	-	-
+26	\hspace{10pt} Despesas de capital	18.613.325	-	-	-
+26	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+26	\textbf{TOTAL}	\textbf{ 167.367.512 }	\textbf{ 173.338.380 }	\textbf{ 182.005.249 }	\textbf{ 191.105.461 }
+27	ORÇAMENTO FISCAL	33.809.295	-	-	-
+27	\hspace{10pt} Despesas correntes	30.439.695	-	-	-
+27	\hspace{10pt} Despesas de capital	3.369.600	-	-	-
+27	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+27	\textbf{TOTAL}	\textbf{ 33.809.295 }	\textbf{ 35.460.611 }	\textbf{ 37.174.184 }	\textbf{ 38.955.749 }
+28	ORÇAMENTO FISCAL	4.622.575	-	-	-
+28	\hspace{10pt} Despesas correntes	2.436.437	-	-	-
+28	\hspace{10pt} Despesas de capital	2.186.138	-	-	-
+28	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+28	\textbf{TOTAL}	\textbf{ 4.622.575 }	\textbf{ 4.853.703 }	\textbf{ 5.096.389 }	\textbf{ 5.351.207 }
+29	ORÇAMENTO FISCAL	15.123.839	-	-	-
+29	\hspace{10pt} Despesas correntes	7.012.652	-	-	-
+29	\hspace{10pt} Despesas de capital	8.111.187	-	-	-
+29	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+29	\textbf{TOTAL}	\textbf{ 15.123.839 }	\textbf{ 15.880.031 }	\textbf{ 16.674.032 }	\textbf{ 17.507.734 }
+3	ORÇAMENTO FISCAL	169.200	-	-	-
+3	\hspace{10pt} Despesas correntes	169.200	-	-	-
+3	\hspace{10pt} Despesas de capital	0	-	-	-
+3	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+3	\textbf{TOTAL}	\textbf{ 169.200 }	\textbf{ 213.763 }	\textbf{ 258.050 }	\textbf{ 302.589 }
+30	ORÇAMENTO FISCAL	0	-	-	-
+30	\hspace{10pt} Despesas correntes	0	-	-	-
+30	\hspace{10pt} Despesas de capital	0	-	-	-
+30	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	74.348.446	-	-	-
+30	\textbf{TOTAL}	\textbf{ 74.348.446 }	\textbf{ 29.555.815 }	\textbf{ 9.460.000 }	\textbf{ 9.460.000 }
+31	ORÇAMENTO FISCAL	124.600.493	-	-	-
+31	\hspace{10pt} Despesas correntes	104.425.493	-	-	-
+31	\hspace{10pt} Despesas de capital	20.175.000	-	-	-
+31	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+31	\textbf{TOTAL}	\textbf{ 124.600.493 }	\textbf{ 132.995.267 }	\textbf{ 142.163.257 }	\textbf{ 152.423.636 }
+32	ORÇAMENTO FISCAL	191.759.368	-	-	-
+32	\hspace{10pt} Despesas correntes	122.734.429	-	-	-
+32	\hspace{10pt} Despesas de capital	69.024.939	-	-	-
+32	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+32	\textbf{TOTAL}	\textbf{ 191.759.368 }	\textbf{ 200.388.541 }	\textbf{ 209.406.024 }	\textbf{ 218.829.296 }
+33	ORÇAMENTO FISCAL	241.480.157	-	-	-
+33	\hspace{10pt} Despesas correntes	209.317.462	-	-	-
+33	\hspace{10pt} Despesas de capital	32.162.695	-	-	-
+33	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+33	\textbf{TOTAL}	\textbf{ 241.480.157 }	\textbf{ 251.082.831 }	\textbf{ 260.053.903 }	\textbf{ 268.630.720 }
+34	ORÇAMENTO FISCAL	4.605.855	-	-	-
+34	\hspace{10pt} Despesas correntes	4.605.855	-	-	-
+34	\hspace{10pt} Despesas de capital	0	-	-	-
+34	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+34	\textbf{TOTAL}	\textbf{ 4.605.855 }	\textbf{ 4.605.855 }	\textbf{ 4.605.855 }	\textbf{ 4.605.855 }
+35	ORÇAMENTO FISCAL	0	-	-	-
+35	\hspace{10pt} Despesas correntes	0	-	-	-
+35	\hspace{10pt} Despesas de capital	0	-	-	-
+35	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	5.283.465	-	-	-
+35	\textbf{TOTAL}	\textbf{ 5.283.465 }	\textbf{ 0 }	\textbf{ 0 }	\textbf{ 0 }
+36	ORÇAMENTO FISCAL	114.874.155	-	-	-
+36	\hspace{10pt} Despesas correntes	114.419.078	-	-	-
+36	\hspace{10pt} Despesas de capital	455.077	-	-	-
+36	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+36	\textbf{TOTAL}	\textbf{ 114.874.155 }	\textbf{ 120.043.493 }	\textbf{ 125.445.449 }	\textbf{ 131.090.492 }
+37	ORÇAMENTO FISCAL	9.450.737	-	-	-
+37	\hspace{10pt} Despesas correntes	7.143.667	-	-	-
+37	\hspace{10pt} Despesas de capital	2.307.070	-	-	-
+37	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+37	\textbf{TOTAL}	\textbf{ 9.450.737 }	\textbf{ 9.876.019 }	\textbf{ 10.320.442 }	\textbf{ 10.784.861 }
+38	ORÇAMENTO FISCAL	100.644.803	-	-	-
+38	\hspace{10pt} Despesas correntes	89.236.803	-	-	-
+38	\hspace{10pt} Despesas de capital	11.408.000	-	-	-
+38	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+38	\textbf{TOTAL}	\textbf{ 100.644.803 }	\textbf{ 104.912.142 }	\textbf{ 108.898.805 }	\textbf{ 112.710.264 }
+39	ORÇAMENTO FISCAL	1.214.237.463	-	-	-
+39	\hspace{10pt} Despesas correntes	1.214.237.463	-	-	-
+39	\hspace{10pt} Despesas de capital	0	-	-	-
+39	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+39	\textbf{TOTAL}	\textbf{ 1.214.237.463 }	\textbf{ 1.270.007.047 }	\textbf{ 1.328.342.584 }	\textbf{ 1.389.362.312 }
+4	ORÇAMENTO FISCAL	599.977	-	-	-
+4	\hspace{10pt} Despesas correntes	599.977	-	-	-
+4	\hspace{10pt} Despesas de capital	0	-	-	-
+4	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+4	\textbf{TOTAL}	\textbf{ 599.977 }	\textbf{ 643.977 }	\textbf{ 687.977 }	\textbf{ 731.977 }
+40	ORÇAMENTO FISCAL	2.069.098	-	-	-
+40	\hspace{10pt} Despesas correntes	2.069.098	-	-	-
+40	\hspace{10pt} Despesas de capital	0	-	-	-
+40	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+40	\textbf{TOTAL}	\textbf{ 2.069.098 }	\textbf{ 548.502 }	\textbf{ 569.307 }	\textbf{ 589.197 }
+41	ORÇAMENTO FISCAL	628.096	-	-	-
+41	\hspace{10pt} Despesas correntes	628.096	-	-	-
+41	\hspace{10pt} Despesas de capital	0	-	-	-
+41	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+41	\textbf{TOTAL}	\textbf{ 628.096 }	\textbf{ 654.827 }	\textbf{ 679.607 }	\textbf{ 703.393 }
+42	ORÇAMENTO FISCAL	31.765.244	-	-	-
+42	\hspace{10pt} Despesas correntes	30.723.081	-	-	-
+42	\hspace{10pt} Despesas de capital	1.042.163	-	-	-
+42	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+42	\textbf{TOTAL}	\textbf{ 31.765.244 }	\textbf{ 33.402.649 }	\textbf{ 35.072.782 }	\textbf{ 36.826.421 }
+43	ORÇAMENTO FISCAL	396.000	-	-	-
+43	\hspace{10pt} Despesas correntes	396.000	-	-	-
+43	\hspace{10pt} Despesas de capital	0	-	-	-
+43	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+43	\textbf{TOTAL}	\textbf{ 396.000 }	\textbf{ 416.988 }	\textbf{ 439.088 }	\textbf{ 462.359 }
+44	ORÇAMENTO FISCAL	22.560.990	-	-	-
+44	\hspace{10pt} Despesas correntes	15.311.558	-	-	-
+44	\hspace{10pt} Despesas de capital	7.249.432	-	-	-
+44	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+44	\textbf{TOTAL}	\textbf{ 22.560.990 }	\textbf{ 23.510.057 }	\textbf{ 24.509.424 }	\textbf{ 25.561.756 }
+45	ORÇAMENTO FISCAL	55.595.877	-	-	-
+45	\hspace{10pt} Despesas correntes	52.691.877	-	-	-
+45	\hspace{10pt} Despesas de capital	2.904.000	-	-	-
+45	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+45	\textbf{TOTAL}	\textbf{ 55.595.877 }	\textbf{ 57.830.053 }	\textbf{ 59.917.283 }	\textbf{ 61.922.783 }
+46	ORÇAMENTO FISCAL	82.482.837	-	-	-
+46	\hspace{10pt} Despesas correntes	81.632.837	-	-	-
+46	\hspace{10pt} Despesas de capital	850.000	-	-	-
+46	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+46	\textbf{TOTAL}	\textbf{ 82.482.837 }	\textbf{ 83.871.876 }	\textbf{ 86.947.047 }	\textbf{ 89.379.409 }
+48	ORÇAMENTO FISCAL	1.695.993	-	-	-
+48	\hspace{10pt} Despesas correntes	1.655.243	-	-	-
+48	\hspace{10pt} Despesas de capital	40.750	-	-	-
+48	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+48	\textbf{TOTAL}	\textbf{ 1.695.993 }	\textbf{ 1.702.571 }	\textbf{ 1.708.653 }	\textbf{ 1.714.467 }
+49	ORÇAMENTO FISCAL	6.137.020	-	-	-
+49	\hspace{10pt} Despesas correntes	6.137.020	-	-	-
+49	\hspace{10pt} Despesas de capital	0	-	-	-
+49	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+49	\textbf{TOTAL}	\textbf{ 6.137.020 }	\textbf{ 6.200.000 }	\textbf{ 6.200.000 }	\textbf{ 6.200.000 }
+5	ORÇAMENTO FISCAL	5.333.900	-	-	-
+5	\hspace{10pt} Despesas correntes	2.813.900	-	-	-
+5	\hspace{10pt} Despesas de capital	2.520.000	-	-	-
+5	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+5	\textbf{TOTAL}	\textbf{ 5.333.900 }	\textbf{ 16.082.961 }	\textbf{ 16.870.933 }	\textbf{ 17.698.503 }
+50	ORÇAMENTO FISCAL	5.072.486	-	-	-
+50	\hspace{10pt} Despesas correntes	5.072.486	-	-	-
+50	\hspace{10pt} Despesas de capital	0	-	-	-
+50	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+50	\textbf{TOTAL}	\textbf{ 5.072.486 }	\textbf{ 5.072.486 }	\textbf{ 5.072.486 }	\textbf{ 5.072.486 }
+51	ORÇAMENTO FISCAL	4.114.043	-	-	-
+51	\hspace{10pt} Despesas correntes	4.094.043	-	-	-
+51	\hspace{10pt} Despesas de capital	20.000	-	-	-
+51	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+51	\textbf{TOTAL}	\textbf{ 4.114.043 }	\textbf{ 4.319.745 }	\textbf{ 4.535.733 }	\textbf{ 4.762.519 }
+52	ORÇAMENTO FISCAL	1.487.605.504	-	-	-
+52	\hspace{10pt} Despesas correntes	1.465.977.492	-	-	-
+52	\hspace{10pt} Despesas de capital	21.628.012	-	-	-
+52	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+52	\textbf{TOTAL}	\textbf{ 1.487.605.504 }	\textbf{ 1.624.060.700 }	\textbf{ 2.538.985.608 }	\textbf{ 2.708.099.476 }
+53	ORÇAMENTO FISCAL	683.000	-	-	-
+53	\hspace{10pt} Despesas correntes	561.758	-	-	-
+53	\hspace{10pt} Despesas de capital	121.242	-	-	-
+53	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+53	\textbf{TOTAL}	\textbf{ 683.000 }	\textbf{ 1.200.000 }	\textbf{ 1.300.000 }	\textbf{ 1.400.000 }
+54	ORÇAMENTO FISCAL	56.448	-	-	-
+54	\hspace{10pt} Despesas correntes	56.448	-	-	-
+54	\hspace{10pt} Despesas de capital	0	-	-	-
+54	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+54	\textbf{TOTAL}	\textbf{ 56.448 }	\textbf{ 58.853 }	\textbf{ 61.360 }	\textbf{ 63.974 }
+55	ORÇAMENTO FISCAL	1.328.026	-	-	-
+55	\hspace{10pt} Despesas correntes	1.328.026	-	-	-
+55	\hspace{10pt} Despesas de capital	0	-	-	-
+55	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+55	\textbf{TOTAL}	\textbf{ 1.328.026 }	\textbf{ 1.384.600 }	\textbf{ 1.443.585 }	\textbf{ 1.505.080 }
+56	ORÇAMENTO FISCAL	14.008.453	-	-	-
+56	\hspace{10pt} Despesas correntes	11.001.932	-	-	-
+56	\hspace{10pt} Despesas de capital	3.006.521	-	-	-
+56	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+56	\textbf{TOTAL}	\textbf{ 14.008.453 }	\textbf{ 15.396.465 }	\textbf{ 16.736.917 }	\textbf{ 17.995.168 }
+57	ORÇAMENTO FISCAL	0	-	-	-
+57	\hspace{10pt} Despesas correntes	0	-	-	-
+57	\hspace{10pt} Despesas de capital	0	-	-	-
+57	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	18.018.430	-	-	-
+57	\textbf{TOTAL}	\textbf{ 18.018.430 }	\textbf{ 9.001.000 }	\textbf{ 8.001.000 }	\textbf{ 8.001.000 }
+58	ORÇAMENTO FISCAL	3.188.811.629	-	-	-
+58	\hspace{10pt} Despesas correntes	3.010.682.641	-	-	-
+58	\hspace{10pt} Despesas de capital	178.128.988	-	-	-
+58	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+58	\textbf{TOTAL}	\textbf{ 3.188.811.629 }	\textbf{ 3.348.252.212 }	\textbf{ 3.515.664.824 }	\textbf{ 3.691.448.068 }
+59	ORÇAMENTO FISCAL	291.712.865	-	-	-
+59	\hspace{10pt} Despesas correntes	281.653.865	-	-	-
+59	\hspace{10pt} Despesas de capital	10.059.000	-	-	-
+59	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+59	\textbf{TOTAL}	\textbf{ 291.712.865 }	\textbf{ 306.298.509 }	\textbf{ 321.613.436 }	\textbf{ 337.694.110 }
+6	ORÇAMENTO FISCAL	931.803.007	-	-	-
+6	\hspace{10pt} Despesas correntes	918.699.915	-	-	-
+6	\hspace{10pt} Despesas de capital	13.103.092	-	-	-
+6	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+6	\textbf{TOTAL}	\textbf{ 931.803.007 }	\textbf{ 970.508.157 }	\textbf{ 1.004.475.943 }	\textbf{ 1.039.632.601 }
+60	ORÇAMENTO FISCAL	702.247.087	-	-	-
+60	\hspace{10pt} Despesas correntes	573.671.632	-	-	-
+60	\hspace{10pt} Despesas de capital	128.575.455	-	-	-
+60	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+60	\textbf{TOTAL}	\textbf{ 702.247.087 }	\textbf{ 737.359.442 }	\textbf{ 774.227.415 }	\textbf{ 812.938.786 }
+61	ORÇAMENTO FISCAL	720.642.453	-	-	-
+61	\hspace{10pt} Despesas correntes	719.789.453	-	-	-
+61	\hspace{10pt} Despesas de capital	853.000	-	-	-
+61	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+61	\textbf{TOTAL}	\textbf{ 720.642.453 }	\textbf{ 756.674.577 }	\textbf{ 794.508.308 }	\textbf{ 834.233.724 }
+62	ORÇAMENTO FISCAL	1.948.586.197	-	-	-
+62	\hspace{10pt} Despesas correntes	1.939.083.197	-	-	-
+62	\hspace{10pt} Despesas de capital	9.503.000	-	-	-
+62	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+62	\textbf{TOTAL}	\textbf{ 1.948.586.197 }	\textbf{ 2.046.015.492 }	\textbf{ 2.148.316.262 }	\textbf{ 2.255.732.078 }
+63	ORÇAMENTO FISCAL	321.596.728	-	-	-
+63	\hspace{10pt} Despesas correntes	317.714.828	-	-	-
+63	\hspace{10pt} Despesas de capital	3.881.900	-	-	-
+63	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+63	\textbf{TOTAL}	\textbf{ 321.596.728 }	\textbf{ 337.676.566 }	\textbf{ 354.560.397 }	\textbf{ 372.288.419 }
+64	ORÇAMENTO FISCAL	583.868.590	-	-	-
+64	\hspace{10pt} Despesas correntes	580.342.719	-	-	-
+64	\hspace{10pt} Despesas de capital	3.525.871	-	-	-
+64	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+64	\textbf{TOTAL}	\textbf{ 583.868.590 }	\textbf{ 613.062.021 }	\textbf{ 643.715.123 }	\textbf{ 675.900.880 }
+65	ORÇAMENTO FISCAL	239.880.885	-	-	-
+65	\hspace{10pt} Despesas correntes	237.380.885	-	-	-
+65	\hspace{10pt} Despesas de capital	2.500.000	-	-	-
+65	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+65	\textbf{TOTAL}	\textbf{ 239.880.885 }	\textbf{ 255.681.177 }	\textbf{ 262.177.342 }	\textbf{ 268.736.800 }
+66	ORÇAMENTO FISCAL	18.219.836	-	-	-
+66	\hspace{10pt} Despesas correntes	17.922.348	-	-	-
+66	\hspace{10pt} Despesas de capital	297.488	-	-	-
+66	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+66	\textbf{TOTAL}	\textbf{ 18.219.836 }	\textbf{ 18.926.911 }	\textbf{ 19.663.913 }	\textbf{ 20.432.176 }
+67	ORÇAMENTO FISCAL	13.391.647	-	-	-
+67	\hspace{10pt} Despesas correntes	12.581.293	-	-	-
+67	\hspace{10pt} Despesas de capital	810.354	-	-	-
+67	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+67	\textbf{TOTAL}	\textbf{ 13.391.647 }	\textbf{ 14.088.240 }	\textbf{ 14.666.933 }	\textbf{ 15.260.803 }
+68	ORÇAMENTO FISCAL	27.201.811	-	-	-
+68	\hspace{10pt} Despesas correntes	26.948.394	-	-	-
+68	\hspace{10pt} Despesas de capital	253.417	-	-	-
+68	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+68	\textbf{TOTAL}	\textbf{ 27.201.811 }	\textbf{ 28.359.904 }	\textbf{ 29.567.306 }	\textbf{ 30.826.117 }
+69	ORÇAMENTO FISCAL	31.362.513	-	-	-
+69	\hspace{10pt} Despesas correntes	31.055.781	-	-	-
+69	\hspace{10pt} Despesas de capital	306.732	-	-	-
+69	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+69	\textbf{TOTAL}	\textbf{ 31.362.513 }	\textbf{ 32.077.315 }	\textbf{ 33.443.805 }	\textbf{ 34.868.506 }
+7	ORÇAMENTO FISCAL	151.136.947	-	-	-
+7	\hspace{10pt} Despesas correntes	136.774.662	-	-	-
+7	\hspace{10pt} Despesas de capital	14.362.285	-	-	-
+7	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+7	\textbf{TOTAL}	\textbf{ 151.136.947 }	\textbf{ 151.550.654 }	\textbf{ 159.064.264 }	\textbf{ 166.699.908 }
+70	ORÇAMENTO FISCAL	36.060.965	-	-	-
+70	\hspace{10pt} Despesas correntes	36.060.965	-	-	-
+70	\hspace{10pt} Despesas de capital	0	-	-	-
+70	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+70	\textbf{TOTAL}	\textbf{ 36.060.965 }	\textbf{ 37.586.855 }	\textbf{ 39.177.320 }	\textbf{ 40.835.098 }
+703	ORÇAMENTO FISCAL	3.979.662.201	-	-	-
+703	\hspace{10pt} Despesas correntes	3.932.459.262	-	-	-
+703	\hspace{10pt} Despesas de capital	47.202.939	-	-	-
+703	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+703	\textbf{TOTAL}	\textbf{ 3.979.662.201 }	\textbf{ 4.099.000.000 }	\textbf{ 4.264.000.000 }	\textbf{ 4.401.000.000 }
+704	ORÇAMENTO FISCAL	14.245.944	-	-	-
+704	\hspace{10pt} Despesas correntes	14.000.000	-	-	-
+704	\hspace{10pt} Despesas de capital	245.944	-	-	-
+704	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+704	\textbf{TOTAL}	\textbf{ 14.245.944 }	\textbf{ 7.606.240 }	\textbf{ 7.933.309 }	\textbf{ 8.234.774 }
+705	ORÇAMENTO FISCAL	72.162.244.308	-	-	-
+705	\hspace{10pt} Despesas correntes	62.779.102.737	-	-	-
+705	\hspace{10pt} Despesas de capital	9.383.141.571	-	-	-
+705	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	36.609.798	-	-	-
+705	\textbf{TOTAL}	\textbf{ 72.198.854.106 }	\textbf{ 75.823.592.162 }	\textbf{ 79.165.184.298 }	\textbf{ 84.189.570.797 }
+706	ORÇAMENTO FISCAL	14.391.589.556	-	-	-
+706	\hspace{10pt} Despesas correntes	13.665.668.715	-	-	-
+706	\hspace{10pt} Despesas de capital	725.920.841	-	-	-
+706	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+706	\textbf{TOTAL}	\textbf{ 14.391.589.556 }	\textbf{ 14.690.397.285 }	\textbf{ 15.238.470.101 }	\textbf{ 15.793.496.817 }
+71	ORÇAMENTO FISCAL	227.196.059	-	-	-
+71	\hspace{10pt} Despesas correntes	203.877.170	-	-	-
+71	\hspace{10pt} Despesas de capital	23.318.889	-	-	-
+71	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+71	\textbf{TOTAL}	\textbf{ 227.196.059 }	\textbf{ 236.647.146 }	\textbf{ 246.490.974 }	\textbf{ 256.744.222 }
+714	ORÇAMENTO FISCAL	31.460.975	-	-	-
+714	\hspace{10pt} Despesas correntes	2.000.000	-	-	-
+714	\hspace{10pt} Despesas de capital	29.460.975	-	-	-
+714	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+714	\textbf{TOTAL}	\textbf{ 31.460.975 }	\textbf{ 36.000.000 }	\textbf{ 41.000.000 }	\textbf{ 46.000.000 }
+72	ORÇAMENTO FISCAL	0	-	-	-
+72	\hspace{10pt} Despesas correntes	0	-	-	-
+72	\hspace{10pt} Despesas de capital	0	-	-	-
+72	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	5.570.404.894	-	-	-
+72	\textbf{TOTAL}	\textbf{ 5.570.404.894 }	\textbf{ 5.633.936.737 }	\textbf{ 5.701.950.315 }	\textbf{ 5.674.822.243 }
+726	ORÇAMENTO FISCAL	1.195.634.633	-	-	-
+726	\hspace{10pt} Despesas correntes	1.164.338.920	-	-	-
+726	\hspace{10pt} Despesas de capital	31.295.713	-	-	-
+726	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+726	\textbf{TOTAL}	\textbf{ 1.195.634.633 }	\textbf{ 1.257.209.818 }	\textbf{ 1.321.956.123 }	\textbf{ 1.390.036.865 }
+729	ORÇAMENTO FISCAL	1.817.927.379	-	-	-
+729	\hspace{10pt} Despesas correntes	1.790.474.379	-	-	-
+729	\hspace{10pt} Despesas de capital	27.453.000	-	-	-
+729	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+729	\textbf{TOTAL}	\textbf{ 1.817.927.379 }	\textbf{ 1.908.823.748 }	\textbf{ 2.004.264.935 }	\textbf{ 2.104.478.182 }
+73	ORÇAMENTO FISCAL	63.533.632	-	-	-
+73	\hspace{10pt} Despesas correntes	23.110.037	-	-	-
+73	\hspace{10pt} Despesas de capital	40.423.595	-	-	-
+73	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+73	\textbf{TOTAL}	\textbf{ 63.533.632 }	\textbf{ 65.395.635 }	\textbf{ 67.336.959 }	\textbf{ 69.360.984 }
+734	ORÇAMENTO FISCAL	150.193.121	-	-	-
+734	\hspace{10pt} Despesas correntes	137.897.958	-	-	-
+734	\hspace{10pt} Despesas de capital	12.295.163	-	-	-
+734	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+734	\textbf{TOTAL}	\textbf{ 150.193.121 }	\textbf{ 155.449.878 }	\textbf{ 283.379.847 }	\textbf{ 293.298.142 }
+737	ORÇAMENTO FISCAL	67.901.000	-	-	-
+737	\hspace{10pt} Despesas correntes	30.665.450	-	-	-
+737	\hspace{10pt} Despesas de capital	37.235.550	-	-	-
+737	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+737	\textbf{TOTAL}	\textbf{ 67.901.000 }	\textbf{ 66.202.000 }	\textbf{ 69.590.000 }	\textbf{ 85.000.000 }
+738	ORÇAMENTO FISCAL	73.053.000	-	-	-
+738	\hspace{10pt} Despesas correntes	37.390.140	-	-	-
+738	\hspace{10pt} Despesas de capital	35.662.860	-	-	-
+738	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+738	\textbf{TOTAL}	\textbf{ 73.053.000 }	\textbf{ 77.150.000 }	\textbf{ 81.010.000 }	\textbf{ 85.060.000 }
+74	ORÇAMENTO FISCAL	1.871.810	-	-	-
+74	\hspace{10pt} Despesas correntes	1.171.809	-	-	-
+74	\hspace{10pt} Despesas de capital	700.001	-	-	-
+74	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+74	\textbf{TOTAL}	\textbf{ 1.871.810 }	\textbf{ 1.951.501 }	\textbf{ 2.027.271 }	\textbf{ 2.121.198 }
+746	ORÇAMENTO FISCAL	938.023.362	-	-	-
+746	\hspace{10pt} Despesas correntes	916.271.127	-	-	-
+746	\hspace{10pt} Despesas de capital	21.752.235	-	-	-
+746	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+746	\textbf{TOTAL}	\textbf{ 938.023.362 }	\textbf{ 983.048.481 }	\textbf{ 1.020.404.325 }	\textbf{ 1.059.179.689 }
+75	ORÇAMENTO FISCAL	4.033.610	-	-	-
+75	\hspace{10pt} Despesas correntes	867.836	-	-	-
+75	\hspace{10pt} Despesas de capital	3.165.774	-	-	-
+75	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+75	\textbf{TOTAL}	\textbf{ 4.033.610 }	\textbf{ 4.106.713 }	\textbf{ 4.302.049 }	\textbf{ 4.507.152 }
+76	ORÇAMENTO FISCAL	10.707.348	-	-	-
+76	\hspace{10pt} Despesas correntes	9.005.352	-	-	-
+76	\hspace{10pt} Despesas de capital	1.701.996	-	-	-
+76	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+76	\textbf{TOTAL}	\textbf{ 10.707.348 }	\textbf{ 11.242.715 }	\textbf{ 11.804.851 }	\textbf{ 12.395.094 }
+760	ORÇAMENTO FISCAL	13.800.000	-	-	-
+760	\hspace{10pt} Despesas correntes	13.800.000	-	-	-
+760	\hspace{10pt} Despesas de capital	0	-	-	-
+760	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+760	\textbf{TOTAL}	\textbf{ 13.800.000 }	\textbf{ 14.462.400 }	\textbf{ 14.462.400 }	\textbf{ 14.462.400 }
+764	ORÇAMENTO FISCAL	1.000	-	-	-
+764	\hspace{10pt} Despesas correntes	1.000	-	-	-
+764	\hspace{10pt} Despesas de capital	0	-	-	-
+764	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+764	\textbf{TOTAL}	\textbf{ 1.000 }	\textbf{ 1.000 }	\textbf{ 1.000 }	\textbf{ 1.000 }
+765	ORÇAMENTO FISCAL	19.998.000	-	-	-
+765	\hspace{10pt} Despesas correntes	0	-	-	-
+765	\hspace{10pt} Despesas de capital	19.998.000	-	-	-
+765	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+765	\textbf{TOTAL}	\textbf{ 19.998.000 }	\textbf{ 20.998.000 }	\textbf{ 21.998.000 }	\textbf{ 22.998.000 }
+766	ORÇAMENTO FISCAL	6.395.180	-	-	-
+766	\hspace{10pt} Despesas correntes	6.395.180	-	-	-
+766	\hspace{10pt} Despesas de capital	0	-	-	-
+766	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+766	\textbf{TOTAL}	\textbf{ 6.395.180 }	\textbf{ 6.395.180 }	\textbf{ 6.395.180 }	\textbf{ 6.395.180 }
+767	ORÇAMENTO FISCAL	16.004.156	-	-	-
+767	\hspace{10pt} Despesas correntes	0	-	-	-
+767	\hspace{10pt} Despesas de capital	16.004.156	-	-	-
+767	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+767	\textbf{TOTAL}	\textbf{ 16.004.156 }	\textbf{ 16.004.156 }	\textbf{ 16.004.156 }	\textbf{ 16.004.156 }
+77	ORÇAMENTO FISCAL	7.242.688	-	-	-
+77	\hspace{10pt} Despesas correntes	7.217.688	-	-	-
+77	\hspace{10pt} Despesas de capital	25.000	-	-	-
+77	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+77	\textbf{TOTAL}	\textbf{ 7.242.688 }	\textbf{ 7.469.279 }	\textbf{ 7.706.907 }	\textbf{ 7.949.242 }
+78	ORÇAMENTO FISCAL	19.292.108	-	-	-
+78	\hspace{10pt} Despesas correntes	10.972.334	-	-	-
+78	\hspace{10pt} Despesas de capital	8.319.774	-	-	-
+78	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+78	\textbf{TOTAL}	\textbf{ 19.292.108 }	\textbf{ 15.425.586 }	\textbf{ 12.792.394 }	\textbf{ 12.710.217 }
+79	ORÇAMENTO FISCAL	12.000.000	-	-	-
+79	\hspace{10pt} Despesas correntes	9.632.500	-	-	-
+79	\hspace{10pt} Despesas de capital	2.367.500	-	-	-
+79	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+79	\textbf{TOTAL}	\textbf{ 12.000.000 }	\textbf{ 12.636.000 }	\textbf{ 13.305.708 }	\textbf{ 14.010.910 }
+8	ORÇAMENTO FISCAL	35.201.370	-	-	-
+8	\hspace{10pt} Despesas correntes	35.201.370	-	-	-
+8	\hspace{10pt} Despesas de capital	0	-	-	-
+8	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+8	\textbf{TOTAL}	\textbf{ 35.201.370 }	\textbf{ 36.400.557 }	\textbf{ 37.632.576 }	\textbf{ 39.107.716 }
+80	ORÇAMENTO FISCAL	4.397.523	-	-	-
+80	\hspace{10pt} Despesas correntes	4.397.523	-	-	-
+80	\hspace{10pt} Despesas de capital	0	-	-	-
+80	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+80	\textbf{TOTAL}	\textbf{ 4.397.523 }	\textbf{ 4.617.401 }	\textbf{ 4.848.266 }	\textbf{ 5.090.687 }
+81	ORÇAMENTO FISCAL	1.912.715.964	-	-	-
+81	\hspace{10pt} Despesas correntes	39.935.849	-	-	-
+81	\hspace{10pt} Despesas de capital	1.872.780.115	-	-	-
+81	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+81	\textbf{TOTAL}	\textbf{ 1.912.715.964 }	\textbf{ 2.182.179.276 }	\textbf{ 2.491.296.948 }	\textbf{ 2.845.981.071 }
+82	ORÇAMENTO FISCAL	158.804.685	-	-	-
+82	\hspace{10pt} Despesas correntes	275.000	-	-	-
+82	\hspace{10pt} Despesas de capital	158.529.685	-	-	-
+82	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+82	\textbf{TOTAL}	\textbf{ 158.804.685 }	\textbf{ 174.685.029 }	\textbf{ 192.153.531 }	\textbf{ 211.368.885 }
+83	ORÇAMENTO FISCAL	1.233.792	-	-	-
+83	\hspace{10pt} Despesas correntes	1.233.792	-	-	-
+83	\hspace{10pt} Despesas de capital	0	-	-	-
+83	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+83	\textbf{TOTAL}	\textbf{ 1.233.792 }	\textbf{ 1.286.307 }	\textbf{ 1.341.069 }	\textbf{ 1.398.158 }
+84	ORÇAMENTO FISCAL	2.534.828	-	-	-
+84	\hspace{10pt} Despesas correntes	2.534.828	-	-	-
+84	\hspace{10pt} Despesas de capital	0	-	-	-
+84	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+84	\textbf{TOTAL}	\textbf{ 2.534.828 }	\textbf{ 2.553.748 }	\textbf{ 2.573.474 }	\textbf{ 2.594.040 }
+85	ORÇAMENTO FISCAL	1.053.157.715	-	-	-
+85	\hspace{10pt} Despesas correntes	430.788.700	-	-	-
+85	\hspace{10pt} Despesas de capital	622.369.015	-	-	-
+85	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+85	\textbf{TOTAL}	\textbf{ 1.053.157.715 }	\textbf{ 1.229.844.586 }	\textbf{ 1.175.641.453 }	\textbf{ 1.380.353.420 }
+86	ORÇAMENTO FISCAL	7.489.230	-	-	-
+86	\hspace{10pt} Despesas correntes	7.489.230	-	-	-
+86	\hspace{10pt} Despesas de capital	0	-	-	-
+86	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+86	\textbf{TOTAL}	\textbf{ 7.489.230 }	\textbf{ 7.808.270 }	\textbf{ 8.140.901 }	\textbf{ 8.487.703 }
+87	ORÇAMENTO FISCAL	221.543.355	-	-	-
+87	\hspace{10pt} Despesas correntes	202.351.447	-	-	-
+87	\hspace{10pt} Despesas de capital	19.191.908	-	-	-
+87	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+87	\textbf{TOTAL}	\textbf{ 221.543.355 }	\textbf{ 234.563.734 }	\textbf{ 246.771.565 }	\textbf{ 259.603.687 }
+88	ORÇAMENTO FISCAL	427.961.527	-	-	-
+88	\hspace{10pt} Despesas correntes	395.066.179	-	-	-
+88	\hspace{10pt} Despesas de capital	32.895.348	-	-	-
+88	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+88	\textbf{TOTAL}	\textbf{ 427.961.527 }	\textbf{ 443.795.098 }	\textbf{ 459.327.927 }	\textbf{ 475.404.404 }
+89	ORÇAMENTO FISCAL	1.280.378	-	-	-
+89	\hspace{10pt} Despesas correntes	1.255.378	-	-	-
+89	\hspace{10pt} Despesas de capital	25.000	-	-	-
+89	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+89	\textbf{TOTAL}	\textbf{ 1.280.378 }	\textbf{ 1.344.397 }	\textbf{ 1.411.616 }	\textbf{ 1.482.198 }
+9	ORÇAMENTO FISCAL	27.423.572	-	-	-
+9	\hspace{10pt} Despesas correntes	383.572	-	-	-
+9	\hspace{10pt} Despesas de capital	27.040.000	-	-	-
+9	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+9	\textbf{TOTAL}	\textbf{ 27.423.572 }	\textbf{ 29.203.362 }	\textbf{ 31.098.660 }	\textbf{ 33.116.963 }
+90	ORÇAMENTO FISCAL	104.085.617	-	-	-
+90	\hspace{10pt} Despesas correntes	94.085.617	-	-	-
+90	\hspace{10pt} Despesas de capital	10.000.000	-	-	-
+90	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+90	\textbf{TOTAL}	\textbf{ 104.085.617 }	\textbf{ 110.201.301 }	\textbf{ 107.757.101 }	\textbf{ 113.567.278 }
+91	ORÇAMENTO FISCAL	15.463.266	-	-	-
+91	\hspace{10pt} Despesas correntes	15.463.266	-	-	-
+91	\hspace{10pt} Despesas de capital	0	-	-	-
+91	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+91	\textbf{TOTAL}	\textbf{ 15.463.266 }	\textbf{ 17.513.861 }	\textbf{ 18.095.796 }	\textbf{ 18.997.792 }
+92	ORÇAMENTO FISCAL	0	-	-	-
+92	\hspace{10pt} Despesas correntes	0	-	-	-
+92	\hspace{10pt} Despesas de capital	0	-	-	-
+92	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	744.023.742	-	-	-
+92	\textbf{TOTAL}	\textbf{ 744.023.742 }	\textbf{ 907.038.399 }	\textbf{ 1.290.424.775 }	\textbf{ 2.176.777.624 }
+93	ORÇAMENTO FISCAL	590.429	-	-	-
+93	\hspace{10pt} Despesas correntes	590.429	-	-	-
+93	\hspace{10pt} Despesas de capital	0	-	-	-
+93	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+93	\textbf{TOTAL}	\textbf{ 590.429 }	\textbf{ 612.865 }	\textbf{ 634.315 }	\textbf{ 656.516 }
+94	ORÇAMENTO FISCAL	0	-	-	-
+94	\hspace{10pt} Despesas correntes	0	-	-	-
+94	\hspace{10pt} Despesas de capital	0	-	-	-
+94	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	1.230.415.378	-	-	-
+94	\textbf{TOTAL}	\textbf{ 1.230.415.378 }	\textbf{ 1.671.167.393 }	\textbf{ 1.501.941.280 }	\textbf{ 1.752.606.046 }
+95	ORÇAMENTO FISCAL	2.779.481	-	-	-
+95	\hspace{10pt} Despesas correntes	2.779.481	-	-	-
+95	\hspace{10pt} Despesas de capital	0	-	-	-
+95	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+95	\textbf{TOTAL}	\textbf{ 2.779.481 }	\textbf{ 2.885.102 }	\textbf{ 2.989.441 }	\textbf{ 3.053.595 }
+96	ORÇAMENTO FISCAL	2.912.336	-	-	-
+96	\hspace{10pt} Despesas correntes	2.912.336	-	-	-
+96	\hspace{10pt} Despesas de capital	0	-	-	-
+96	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+96	\textbf{TOTAL}	\textbf{ 2.912.336 }	\textbf{ 3.023.005 }	\textbf{ 3.156.854 }	\textbf{ 3.267.344 }
+97	ORÇAMENTO FISCAL	34.625.576	-	-	-
+97	\hspace{10pt} Despesas correntes	25.537.783	-	-	-
+97	\hspace{10pt} Despesas de capital	9.087.793	-	-	-
+97	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+97	\textbf{TOTAL}	\textbf{ 34.625.576 }	\textbf{ 34.735.960 }	\textbf{ 36.862.758 }	\textbf{ 39.100.895 }
+98	ORÇAMENTO FISCAL	1.000	-	-	-
+98	\hspace{10pt} Despesas correntes	1.000	-	-	-
+98	\hspace{10pt} Despesas de capital	0	-	-	-
+98	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+98	\textbf{TOTAL}	\textbf{ 1.000 }	\textbf{ 1.000 }	\textbf{ 1.000 }	\textbf{ 1.000 }
+99	ORÇAMENTO FISCAL	36.529.088	-	-	-
+99	\hspace{10pt} Despesas correntes	813.600	-	-	-
+99	\hspace{10pt} Despesas de capital	35.715.488	-	-	-
+99	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+99	\textbf{TOTAL}	\textbf{ 36.529.088 }	\textbf{ 38.136.322 }	\textbf{ 39.814.275 }	\textbf{ 41.566.060 }
+999	ORÇAMENTO FISCAL	1.204.268.408	-	-	-
+999	\hspace{10pt} Despesas correntes	0	-	-	-
+999	\hspace{10pt} Despesas de capital	0	-	-	-
+999	ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO	0	-	-	-
+999	\textbf{TOTAL}	\textbf{ 1.204.268.408 }	\textbf{ 1.282.102.701 }	\textbf{ 1.320.565.782 }	\textbf{ 1.954.937.587 }

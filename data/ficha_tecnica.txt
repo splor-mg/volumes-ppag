@@ -1,0 +1,10 @@
+servidor	cargo
+Mateus Simões de Almeida	Governador do Estado de Minas Gerais
+Silvia Caroline Listgarten Dias	Secretária de Estado de Planejamento e Gestão
+Rodrigo Ferreira Matias	Secretário-Adjunto de Estado de Planejamento e Gestão
+Felipe Magno Parreira de Sousa	Subsecretário de Planejamento e Orçamento
+Gabriel Braico Dornas	Assessoria de Inteligência de Dados
+Túlio De Souza Gonzaga	Superintendente Central de Planejamento e Orçamento
+Carolina Fonseca Moreira	Diretora Central de Planejamento, Programação e Normas
+Maria Rita de Carvalho Rocha	Diretora Central de Análise Fiscal
+Pedro Lucas Fonseca Braga	Diretor Central de Monitoramento da Execução Física e Orçamentária
