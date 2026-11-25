@@ -1,0 +1,81 @@
+% Builds reprodutíveis
+\pdfinfoomitdate=1
+\pdftrailerid{}
+
+
+% Fonte: Helvetica, com acentos (utf8/T1) e símbolos
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{gensymb}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+\newcommand{\valorHeader}[1]{\scriptsize #1}
+\newcommand{\fonteSeis}[1]{\fontsize{6px}{2px}\selectfont #1}
+\newcommand{\novaFonte}[1]{\fontsize{7px}{10px}\selectfont #1}
+\newcommand{\fonteOito}[1]{\fontsize{6px}{9px}\selectfont #1}
+
+% Evita a hifenização das palavras
+\tolerance=1
+\emergencystretch=\maxdimen
+\hyphenpenalty=10000
+\hbadness=10000
+
+
+% Cores
+\usepackage[usenames, dvipsnames]{color}
+\usepackage{longtable}[=v4.13]
+\usepackage[table]{xcolor}
+\definecolor{myblack}{RGB}{0,0,0}
+\definecolor{vermelhoTitulo}{rgb}{0.45, 0.69, 0.67}
+
+
+% Página: margens, cabeçalhos e quebras
+\usepackage{geometry}
+\usepackage{fancyhdr}
+\usepackage{afterpage}
+\usepackage{scrextend} % ifelse para páginas pares e ímpares
+\usepackage{float}
+
+
+% Tabelas
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{colortbl} % Mudar a cor de hline
+\usepackage{ragged2e}
+
+\makeatletter
+\def\ar@align@mcell{\unskip$\vcenter{\box\ar@mcellbox}$\hfil}
+\def\@finalstrut#1{\unskip\ifhmode\nobreak\fi\vrule\@width\z@\@height\z@\@depth\dp#1}
+\makeatother
+\setlength{\JustifyingParindent}{0pt}
+
+% Colunas com largura fixa: centralizada, à esquerda, justificada e à direita
+\newcolumntype{C}[1]{>{\centering\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
+\newcolumntype{L}[1]{>{\raggedright\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
+\newcolumntype{J}[1]{>{\justifying\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\let\newline\\\arraybackslash\hspace{0pt}}m{#1}}
+
+\newcommand\Tstrut{\rule{0pt}{3em}}         % pading top para o titulo
+\newcommand\Bstrut{\rule[-1.2em]{0pt}{0pt}} % padding bottom para o titulo
+\newcommand{\TBstrut}{\Tstrut\Bstrut}
+\newcommand{\tab}[1]{\hspace{13pt}\rlap{#1}}
+
+
+% Imagens e PDFs (capas)
+\usepackage{graphicx}
+\usepackage{pdfpages}
+\graphicspath{ {img/} }
+\setkeys{Gin}{width=0.8\textwidth}
+
+
+% Sumário
+\usepackage{tocloft}
+\setlength{\cftbeforesubsecskip}{6pt} % Espaço antes de cada subseção
+\setlength{\cftbeforesecskip}{18pt} % Espaço antes de cada seção
+\cftsetrmarg{2.55em plus1fil} % Não justifica as entradas longas
+
+% Links do sumário
+\usepackage[hidelinks]{hyperref}

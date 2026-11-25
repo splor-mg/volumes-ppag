@@ -1,0 +1,199 @@
+\documentclass{article}
+
+\input{load_bibliotecas}
+\renewcommand{\contentsname}{Sumário}
+
+\begin{document}
+
+
+% Capa
+\begin{titlepage}
+\newgeometry{top=0cm, right=0cm, left=-6cm, bottom=0cm}
+\includepdf[pages={3},scale=1.0]{capaPPAG.pdf}
+\end{titlepage}
+
+% Pagina título
+\restoregeometry
+\newgeometry{top=1cm}
+\thispagestyle{empty}
+\begin{center}
+\vspace*{18em}
+
+\fontsize{25pt}{30pt}\selectfont {\textbf{PLANO PLURIANUAL DE AÇÃO GOVERNAMENTAL}} \\
+\fontsize{25pt}{30pt}\selectfont {\textbf{\VAR{ppag|replace('-', ' - ')}}} \\
+\vspace*{3em}
+
+\fontsize{20pt}{30pt}\selectfont {\textbf{EXERCÍCIO \VAR{anos[0]}}} \\
+\vspace*{6em}
+
+\fontsize{18pt}{25pt}\selectfont {\textbf{VOLUME II}} \\
+\fontsize{18pt}{25pt}\selectfont {ANEXO II - PROGRAMAS E AÇÕES POR SETOR DE GOVERNO} \\
+\fontsize{18pt}{25pt}\selectfont {ANEXO III - PROGRAMAS E AÇÕES INCLUÍDOS E EXCLUÍDOS} \\
+
+\end{center}
+% \Pagina título
+
+% Preciso que o sumário comece em uma página ímpar
+%\afterpage{\null\thispagestyle{empty}\newpage}
+\newpage
+
+% Sumario
+\restoregeometry
+\small
+\tableofcontents
+\newpage
+\BLOCK{macro contra_capa(titulo, tipo)}
+\restoregeometry
+\thispagestyle{plain}
+\vspace*{8cm}
+\phantomsection
+ \addcontentsline{toc}{\VAR{tipo}}{\VAR{titulo}}
+\centering{\huge{{\textbf{\VAR{titulo}}}}}
+\newpage\BLOCK{endmacro}
+\BLOCK{macro caixa(titulo, cor, largura)}
+\centering \colorbox{\VAR{cor}}{\begin{minipage}[c]{\VAR{largura}cm} \centering  \textcolor{white}{ \footnotesize{\textbf{\VAR{titulo}}}} \end{minipage}}\BLOCK{endmacro}
+\BLOCK{macro cabecalho(estilo, titulo)}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{\VAR{estilo}}{
+\fancyhead{ \centering{\colorbox{myblack}{\begin{minipage}[c]{18.5cm} \centering  \textcolor{white}{\normalsize {\textbf{PROJETO DO PLANO PLURIANUAL DE AÇÃO GOVERNAMENTAL \VAR{ppag} - Exercício \VAR{anos[0]} \newline \VAR{titulo}}}} \end{minipage}}}
+}
+}\BLOCK{endmacro}
+\BLOCK{macro layout_programa(programa, justificativa)}
+\vspace*{-1cm}
+\noindent\begin{longtable}[c]{m{3cm}m{9cm}m{5cm}}
+\rowcolor{myblack}
+\rowcolor{myblack}
+\multicolumn{2}{L{14.3cm}}{\textcolor{white} {\footnotesize \textbf{PROGRAMA  \VAR{programa.titulo} }}} &
+\multicolumn{1}{R{4cm}}{\textcolor{white} {\footnotesize \textbf{ \VAR{programa.setor} }}} \\
+\multicolumn{1}{L{3cm}}{ÓRGÃO: } & \multicolumn{2}{L{14.5cm}}{ \VAR{programa.orgao} } \\
+\multicolumn{1}{L{3cm}}{OBJETIVO: } & \multicolumn{2}{J{15cm}}{ \VAR{programa.objetivo} } \Tstrut \\
+\BLOCK{if justificativa}
+\multicolumn{1}{L{3cm}}{JUSTIFICATIVA: } & \multicolumn{2}{J{15cm}}{ \VAR{programa.justificativa} } \\
+\BLOCK{endif}
+\multicolumn{3}{c}{} \\
+\end{longtable}\BLOCK{endmacro}
+\BLOCK{macro layout_acao(acao)}
+\begin{figure}[H]
+\fonteOito
+\noindent\begin{longtable}[c]{m{3cm}m{9cm}m{5cm}}
+\rowcolor{gray!50}
+\multicolumn{3}{L{18cm}}{\scriptsize \textbf{\VAR{acao.titulo}}} \\
+\multicolumn{1}{L{3cm}}{\hspace{0.5cm} FINALIDADE: } & \multicolumn{2}{J{14.5cm}}{ \VAR{acao.finalidade} } \\
+\multicolumn{1}{L{3cm}}{\hspace{0.5cm} JUSTIFICATIVA: } & \multicolumn{2}{J{14.5cm}}{ \VAR{acao.justificativa} } \\
+\end{longtable}
+\end{figure}
+\vspace*{-1.4cm}\BLOCK{endmacro}
+\BLOCK{macro programas_incl_excl(programas)}
+\BLOCK{for programa in programas}
+\newgeometry{left=3pt,right=3pt, top=2cm}
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand*{\arraystretch}{1.3}
+\fonteOito
+\pagestyle{programas_excluidos_incluidos}
+\vspace*{-0.07cm}
+\VAR{layout_programa(programa, true)}
+\vspace*{-0.55cm}
+\BLOCK{if programa.uos}
+\VAR{caixa("AÇÕES", "gray!80", "18")}
+\BLOCK{endif}
+\BLOCK{for uo in programa.uos}
+\VAR{caixa(uo.titulo, "gray!70", "17.95")}
+\vspace*{-0.72cm}
+\BLOCK{for acao in uo.acoes}
+\VAR{layout_acao(acao)}
+\BLOCK{endfor}
+\vspace*{1.4cm}
+\BLOCK{endfor}
+\BLOCK{endfor}
+\BLOCK{endmacro}
+\BLOCK{macro acoes_incl_excl(programas)}
+\BLOCK{for programa in programas}
+\newgeometry{left=3pt,right=3pt, top=2cm}
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand*{\arraystretch}{1.3}
+\fonteOito
+\pagestyle{acoes_incl_exc}
+\VAR{layout_programa(programa, false)}
+\BLOCK{for uo in programa.uos}
+\vspace*{-0.95cm}
+\begin{figure}[H]
+\fonteOito
+\VAR{caixa(uo.titulo, "gray!70", "18")}
+\vspace*{-0.7cm}
+\BLOCK{for acao in uo.acoes}
+\BLOCK{if acao.novo_tipo}
+\BLOCK{if acao.segundo_tipo}
+\vspace*{1cm}
+\BLOCK{endif}
+\VAR{caixa("AÇÕES " ~ acao.tipo, "gray!80", "18")}
+\BLOCK{if acao.segundo_tipo}
+\vspace*{-0.75cm}
+\BLOCK{endif}
+\BLOCK{endif}
+\VAR{layout_acao(acao)}
+\BLOCK{if loop.first}
+\end{figure}
+\vspace*{-0.5cm}
+\BLOCK{endif}
+\BLOCK{endfor}
+\vspace*{1.4cm}
+\BLOCK{endfor}
+\BLOCK{endfor}
+\BLOCK{endmacro}
+
+
+\VAR{contra_capa("ANEXO II - PROGRAMAS E AÇÕES POR SETOR DE GOVERNO", "section")}\BLOCK{for uo in uos}
+\BLOCK{if uo.novo_setor}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{prog_acoes_setor}{
+\fancyhead[CE,CO]{\textbf{\centering \footnotesize Programas e Ações por Setor de Governo \\ \VAR{uo.setor}}
+}
+}
+\restoregeometry
+\setlength{\tabcolsep}{2.5pt}
+\newgeometry{left=3pt,right=3pt, top=1cm}
+\vspace*{6cm}
+\thispagestyle{plain}
+\renewcommand*{\arraystretch}{1.5}
+\noindent\begin{longtable}[c]{m{3cm}m{13cm}}
+\rowcolor{vermelhoTitulo}
+\multicolumn{2}{C{16.5cm}}{\newline \textcolor{white} {\textbf{ \fontsize{15pt}{12pt}\selectfont { \VAR{uo.setor} }}} \newline} \\
+\multicolumn{2}{C{16.5cm}}{} \\
+\BLOCK{for codigo, nome in uo.uos_setor}
+\multicolumn{1}{L{3cm}}{\normalsize{\VAR{codigo}}} & \multicolumn{1}{J{13cm}}{\normalsize{\VAR{nome}}} \\
+\BLOCK{if not loop.last}
+
+\BLOCK{endif}
+\BLOCK{endfor}
+\end{longtable}
+\phantomsection
+\addcontentsline{toc}{section}{ \VAR{uo.setor} }
+\newpage
+\BLOCK{endif}
+\newgeometry{left=3pt,right=3pt, top=2cm}
+\setlength{\tabcolsep}{2.5pt}
+\color{myblack}
+\centering
+\fonteOito
+\addcontentsline{toc}{subsection}{ \VAR{uo.sumario} }
+\VAR{caixa(uo.titulo, "vermelhoTitulo", "18.5")}%
+\pagestyle{prog_acoes_setor}%
+\BLOCK{for programa in uo.programas}
+\BLOCK{include "programa.tex.j2"}
+\vspace*{-0.3cm}
+\BLOCK{include "indicadores.tex.j2"}
+\vspace*{-0.5cm}
+\BLOCK{include "valores.tex.j2"}
+\vspace*{-0.5cm}
+\BLOCK{for acao in programa.acoes}
+\BLOCK{include "acao.tex.j2"}
+\BLOCK{endfor}
+\afterpage{\clearpage}
+\newpage
+\BLOCK{endfor}
+\BLOCK{endfor}
+\VAR{cabecalho("programas_excluidos_incluidos", "PROGRAMAS INCLUÍDOS")}\VAR{contra_capa("ANEXO III - DEMONSTRATIVO DE PROGRAMAS E AÇÕES INCLUÍDOS E EXCLUÍDOS", "section")}\VAR{contra_capa("PROGRAMAS INCLUÍDOS", "subsection")}\VAR{programas_incl_excl(incluidos)|trim}\VAR{cabecalho("programas_excluidos_incluidos", "PROGRAMAS EXCLUÍDOS")}\VAR{contra_capa("PROGRAMAS EXCLUÍDOS", "subsection")}\VAR{programas_incl_excl(excluidos)|trim}
+\VAR{cabecalho("acoes_incl_exc", "AÇÕES INCLUÍDAS OU EXCLUÍDAS DE PROGRAMAS EXISTENTES")}\VAR{contra_capa("AÇÕES INCLUÍDAS OU EXCLUÍDAS DE PROGRAMAS EXISTENTES", "subsection")}\VAR{acoes_incl_excl(acoes_programas)|trim}
+\BLOCK{include "ficha_tecnica.tex.j2"}
+
+\end{document}
