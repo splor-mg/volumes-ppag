@@ -1,4 +1,5 @@
 import difflib
+import shutil
 import numpy as np
 import pypdfium2 as pdfium
 import typer
@@ -88,12 +89,11 @@ def diff(volumes: Annotated[Optional[List[str]], typer.Argument()] = None):
     """
     Diferença dos arquivos .tex e .pdf (salvos em checks/diff/).
     """
-    Path('checks/diff').mkdir(exist_ok=True)
+    shutil.rmtree('checks/diff', ignore_errors=True)
+    Path('checks/diff').mkdir()
     diferente = False
     for report in [Report(nome) for nome in volumes or VOLUMES]:
         print(f'-- Comparando {report.name} com checks/assets/ ...')
-        Path(report.diff).unlink(missing_ok=True)
-        Path(report.diff_pdf).unlink(missing_ok=True)
         tex = compara_tex(report)
         pdf = compara_pdf(report)
         if not tex and not pdf:
@@ -113,7 +113,7 @@ def diff(volumes: Annotated[Optional[List[str]], typer.Argument()] = None):
 @app.command()
 def snapshot(volumes: Annotated[Optional[List[str]], typer.Argument()] = None):
     """
-    Salva os arquivos tex e pdf dos relatórios para o golden test.
+    Salva os arquivos .tex e .pdf dos relatórios para o golden test.
     """
     for nome in volumes or VOLUMES:
         Report(nome).snapshot()

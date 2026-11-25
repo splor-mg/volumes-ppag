@@ -8,7 +8,7 @@ from pathlib import Path
 
 from utils.python.latex import TINYTEX
 
-PASTAS = ['data', 'volume1/pdf', 'volume2/pdf', 'pdf', 'logs', 'datapackages', 'checks/diff']
+PASTAS = ['data', 'volume1/pdf', 'volume2/pdf', 'pdf', 'logs', 'datapackages']
 
 VERSAO_TINYTEX = '2026.03'
 CTAN = 'https://www.texlive.info/tlnet-archive/2026/03/01/tlnet'
@@ -34,7 +34,7 @@ def callback():
 @app.command()
 def reset():
     """
-    Apaga data, datapackages, pdfs, logs e diffs gerados
+    Apaga data, datapackages, pdfs e logs gerados
     """
     limpas = []
     for pasta in PASTAS:

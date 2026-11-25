@@ -52,7 +52,7 @@ As tarefas ficam em `pyproject.toml` e rodam com `poetry run task <tarefa>`. Par
 
 ## Geração dos pdfs
 
-1. Remover os arquivos gerados anteriormente (datapackages, data, pdfs, logs e diffs):
+1. Remover os arquivos gerados anteriormente (datapackages, data, pdfs e logs):
 
     ```bash
     poetry run task reset
