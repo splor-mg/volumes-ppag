@@ -11,7 +11,7 @@ DADOS = Path('data')
 PROGRAMAS = le_tabela(DADOS / 'programas.txt')
 ACOES = le_tabela(DADOS / 'acoes.txt')
 INDICADORES = le_tabela(DADOS / 'indicadores.txt')
-VALORES = le_tabela(DADOS / 'valores.txt')
+DESPESAS = le_tabela(DADOS / 'despesas.txt')
 TERRITORIOS = le_tabela(DADOS / 'territorios.txt')
 SUMARIO = le_tabela(DADOS / 'sumario.txt')
 
@@ -27,7 +27,7 @@ def prepara_volume1():
     for _, linha in sumario.iterrows():
         area_cod = linha['area_tematica_cod']
         programa_cod = linha['programa_cod']
-        programa = prepara_programa(PLANEJAMENTO, INDICADORES, VALORES, programa_cod, area_cod)
+        programa = prepara_programa(PLANEJAMENTO, INDICADORES, DESPESAS, programa_cod, area_cod)
 
         acoes_programa = VIGENTES[(VIGENTES['area_tematica_cod'] == area_cod)
                                   & (VIGENTES['programa_cod'] == programa_cod)]
@@ -62,7 +62,7 @@ def prepara_volume2():
         acoes_uo = VIGENTES[VIGENTES['uo_acao_cod'] == uo_cod]
         for programa_cod in acoes_uo['programa_cod'].unique():
             area_cod = unico(PLANEJAMENTO.loc[PLANEJAMENTO['programa_cod'] == programa_cod, 'area_tematica_cod'])
-            programa = prepara_programa(PLANEJAMENTO, INDICADORES, VALORES, programa_cod, area_cod)
+            programa = prepara_programa(PLANEJAMENTO, INDICADORES, DESPESAS, programa_cod, area_cod)
             acoes_programa = acoes_uo[(acoes_uo['area_tematica_cod'] == area_cod)
                                       & (acoes_uo['programa_cod'] == programa_cod)]
             programa['acoes'] = [prepara_acao(VIGENTES, TERRITORIOS, area_cod, programa_cod, uo_cod, acao_cod)

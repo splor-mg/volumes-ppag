@@ -5,7 +5,7 @@ from utils.python.funcoes import ANOS, negrito, unico
 from utils.python.trata_bancos import DESPESAS
 
 
-def prepara_programa(planejamento, indicadores, valores, programa_cod, area_cod):
+def prepara_programa(planejamento, indicadores, despesas, programa_cod, area_cod):
     programa = planejamento[(planejamento['programa_cod'] == programa_cod)
                             & (planejamento['area_tematica_cod'] == area_cod)]
 
@@ -23,12 +23,12 @@ def prepara_programa(planejamento, indicadores, valores, programa_cod, area_cod)
             'valores': [indicador[f'previsao_ano{i}'] for i in range(len(ANOS))],
         })
 
-    despesas = []
-    for _, valor in valores[valores['programa_cod'] == programa_cod].iterrows():
-        despesas.append({
-            'rotulo': valor['despesa'],
-            'total': valor['despesa'] == DESPESAS[5],
-            'valores': [valor['vlr_loa_desp']] + [valor[f'vlr_meta_orcamentaria_ano{i}'] for i in range(1, len(ANOS))],
+    orcamento = []
+    for _, despesa in despesas[despesas['programa_cod'] == programa_cod].iterrows():
+        orcamento.append({
+            'rotulo': despesa['despesa'],
+            'total': despesa['despesa'] == DESPESAS[5],
+            'valores': [despesa['vlr_loa_desp']] + [despesa[f'vlr_meta_orcamentaria_ano{i}'] for i in range(1, len(ANOS))],
         })
 
     return {
@@ -42,7 +42,7 @@ def prepara_programa(planejamento, indicadores, valores, programa_cod, area_cod)
         'areas': areas,
         'diretrizes': programa['diretriz_estrategica'].unique(),
         'indicadores': linhas,
-        'valores': despesas,
+        'valores': orcamento,
     }
 
 

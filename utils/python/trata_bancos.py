@@ -66,7 +66,6 @@ def trata_acoes():
 
 def trata_indicadores():
     indicadores = le_ppo('planejamento_indicador')
-    indicadores = pd.concat([indicadores] + [indicadores[indicadores['indicador_cod'] == '3338']] * 2)   # EXCLUIR LINHA
     textos = ['indicador_desc', 'unidade_medida']
     tabela = indicadores[['programa_cod'] + textos].copy()
     tabela[textos] = tabela[textos].apply(corrige_caracteres_especiais)
@@ -108,7 +107,7 @@ def trata_territorios():
     return territorios[chave + [regiao] + valores]
 
 
-def trata_valores():
+def trata_despesas():
     despesa = le_ppo('orcamento_despesa')
     despesa['despesa'] = despesa['categoria_cod'].map({'4': 3, '9': 1}).fillna(2).astype(int)
     investimento = le_ppo('orcamento_despesa_investimento')
@@ -116,28 +115,28 @@ def trata_valores():
     orcamento = pd.concat([despesa, investimento])
     orcamento['vlr_loa_desp'] = orcamento['vlr_loa_desp'].astype(float)
 
-    valores = orcamento.pivot_table(index='programa_cod', columns='despesa',
-                                    values='vlr_loa_desp', aggfunc='sum', fill_value=0)
-    valores = valores.reindex(columns=[1, 2, 3, 4], fill_value=0)
-    valores[5] = valores.sum(axis=1)
-    fiscal = valores.index != '999'
-    valores.loc[fiscal, 1] += valores.loc[fiscal, 2] + valores.loc[fiscal, 3]
-    valores = valores.stack().rename('vlr_loa_desp').reset_index()
+    despesas = orcamento.pivot_table(index='programa_cod', columns='despesa',
+                                     values='vlr_loa_desp', aggfunc='sum', fill_value=0)
+    despesas = despesas.reindex(columns=[1, 2, 3, 4], fill_value=0)
+    despesas[5] = despesas.sum(axis=1)
+    fiscal = despesas.index != '999'
+    despesas.loc[fiscal, 1] += despesas.loc[fiscal, 2] + despesas.loc[fiscal, 3]
+    despesas = despesas.stack().rename('vlr_loa_desp').reset_index()
 
     planejamento = le_ppo('planejamento_programa')
     planejamento = planejamento[planejamento['programa_exclusao'] == 'N']
     seguintes = [f'vlr_meta_orcamentaria_ano{i}' for i in range(1, len(ANOS))]
     planejamento[seguintes] = planejamento[seguintes].astype(float)
-    total = valores['despesa'] == 5
+    total = despesas['despesa'] == 5
     for coluna in seguintes:
         meta = planejamento.groupby('programa_cod')[coluna].mean()
-        valores[coluna] = valores['programa_cod'].map(meta).where(total)
+        despesas[coluna] = despesas['programa_cod'].map(meta).where(total)
 
     colunas = ['vlr_loa_desp'] + seguintes
-    valores[colunas] = valores[colunas].apply(formatar_num).fillna('-')
-    valores.loc[total, colunas] = valores.loc[total, colunas].map(negrito)
-    valores['despesa'] = valores['despesa'].map(DESPESAS)
-    return valores[['programa_cod', 'despesa'] + colunas]
+    despesas[colunas] = despesas[colunas].apply(formatar_num).fillna('-')
+    despesas.loc[total, colunas] = despesas.loc[total, colunas].map(negrito)
+    despesas['despesa'] = despesas['despesa'].map(DESPESAS)
+    return despesas[['programa_cod', 'despesa'] + colunas]
 
 
 def trata_sumario():
@@ -163,7 +162,7 @@ if __name__ == '__main__':
     TABELAS = {
         'programas': trata_programas,
         'indicadores': trata_indicadores,
-        'valores': trata_valores,
+        'despesas': trata_despesas,
         'acoes': trata_acoes,
         'territorios': trata_territorios,
         'sumario': trata_sumario,
