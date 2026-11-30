@@ -5,7 +5,7 @@ from pathlib import Path
 
 from utils.python.funcoes import le_tabela
 from utils.python.latex import compila, renderiza
-from utils.python.volumes import prepara_anexo3, prepara_volume2
+from utils.python.volumes import prepara_anexo3, prepara_anexo2
 
 NOME = 'volume2'
 DADOS = Path('data')
@@ -18,7 +18,7 @@ try:
     tex = renderiza(
         JINJA2,
         NOME,
-        uos=prepara_volume2(),
+        uos=prepara_anexo2(),
         incluidos=incluidos,
         excluidos=excluidos,
         acoes_programas=acoes_programas,

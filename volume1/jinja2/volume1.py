@@ -5,7 +5,7 @@ from pathlib import Path
 
 from utils.python.funcoes import le_tabela
 from utils.python.latex import compila, renderiza
-from utils.python.volumes import prepara_volume1
+from utils.python.volumes import prepara_anexo1
 
 NOME = 'volume1'
 DADOS = Path('data')
@@ -17,7 +17,7 @@ try:
     tex = renderiza(
         JINJA2,
         NOME,
-        programas=prepara_volume1(),
+        programas=prepara_anexo1(),
         ficha_tecnica=le_tabela(DADOS / 'ficha_tecnica.txt').to_dict('records'),
     )
     AUX_FILES.mkdir(parents=True, exist_ok=True)
