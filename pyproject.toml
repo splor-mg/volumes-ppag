@@ -19,9 +19,13 @@ package-mode = false
 taskipy = '>=1.12'
 pypdfium2 = '^5.15.2'
 
+[tool.poetry.group.docs.dependencies]
+zensical = '>=0.0.67,<0.0.68'
+mkdocstrings-python = '>=2.0.9,<3.0.0'
+
 [tool.taskipy.tasks]
 latex = { cmd = 'python -m utils.python.utils latex', help = 'Instala o LaTeX em .venv/tinytex' }
-reset = { cmd = 'python -m utils.python.utils reset', help = 'Apaga data, pdfs, logs e diffs' }
+reset = { cmd = 'python -m utils.python.utils reset', help = 'Apaga data, pdfs e logs' }
 extract = { cmd = 'dpm install', help = 'Baixa as bases definidas em data.toml' }
 tests = { cmd = 'python -m utils.tests.planejamento 2> logs/tests.log', help = 'Confere as bases do PPO' }
 data = { cmd = 'python -m utils.python.trata_bancos 2> logs/data.log', help = 'Gera os dados dos volumes em data/' }
@@ -30,3 +34,5 @@ v2 = { cmd = 'python -m volume2.jinja2.volume2 2> logs/volume2.log', help = 'Ger
 vols = { cmd = 'task reset && task extract && task tests && task data && task v1 && task v2', help = 'Gera os volumes 1 e 2' }
 diff = { cmd = 'python checks/utils.py diff', help = 'Mostra as diferenças de tex e pdf' }
 snapshot = { cmd = 'python checks/utils.py snapshot', help = 'Atualiza checks/assets/ com os volumes gerados' }
+serve = { cmd = 'zensical serve', help = 'Visualiza a documentação localmente' }
+build = { cmd = 'zensical build --clean', help = 'Gera a documentação em site/' }
