@@ -1413,7 +1413,28 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 39412 (antes) / 39417 (agora) @@
+@@ linha 38849 (antes) / 38854 (agora) @@
+  \endhead
+  \endfoot
+  \endlastfoot
+- \multicolumn{1}{L{6cm}}{PROJETOS MULTISSETORIAIS DE RESILIÊNCIA HÍDRICA (UNIDADE)} &
+- \multicolumn{1}{C{2cm}}{31/03/2026} &
+- \multicolumn{1}{C{1.5cm}}{Em Apuração} &
+- \multicolumn{1}{R{1.5cm}}{Em Apuração} &
+- \multicolumn{1}{R{1.5cm}}{Em Apuração} &
+- \multicolumn{1}{R{1.5cm}}{Em Apuração} &
+- \multicolumn{1}{R{1.5cm}}{Em Apuração}  \\
+- \multicolumn{1}{L{6cm}}{PROJETOS MULTISSETORIAIS DE RESILIÊNCIA HÍDRICA (UNIDADE)} &
+- \multicolumn{1}{C{2cm}}{31/03/2026} &
+- \multicolumn{1}{C{1.5cm}}{Em Apuração} &
+- \multicolumn{1}{R{1.5cm}}{Em Apuração} &
+- \multicolumn{1}{R{1.5cm}}{Em Apuração} &
+- \multicolumn{1}{R{1.5cm}}{Em Apuração} &
+- \multicolumn{1}{R{1.5cm}}{Em Apuração}  \\
+  \multicolumn{1}{L{6cm}}{PROJETOS MULTISSETORIAIS DE RESILIÊNCIA HÍDRICA (UNIDADE)} &
+  \multicolumn{1}{C{2cm}}{31/03/2026} &
+  \multicolumn{1}{C{1.5cm}}{Em Apuração} &
+@@ linha 39412 (antes) / 39403 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- ASSEGURAR RELAÇÃO VIRTUOSA COM OS ATORES ESTRATÉGICOS DOS GOVERNOS FEDERAL, MUNICIPAIS E MEIOS DE COMUNICAÇÃO} \\ &  & \multicolumn{2}{J{17cm}}{- DAR TRANSPARÊNCIA ÀS AÇÕES DO GOVERNO POR MEIO DE UMA COMUNICAÇÃO CLARA E EFICIENTE.} \\
   \end{longtable}
@@ -1422,7 +1443,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 39593 (antes) / 39598 (agora) @@
+@@ linha 39593 (antes) / 39584 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- ARTICULAR FLUXOS DE COMUNICAÇÃO E DISCUSSÃO COM A ASSEMBLEIA LEGISLATIVA DE MINAS GERAIS, MUNICÍPIOS, GOVERNO FEDERAL E DEMAIS ATORES ESTRATÉGICOS, DE MANEIRA A FACILITAR O ENTENDIMENTO DOS PROJETOS E FLUIDIFICAR A COMUNICAÇÃO} \\ &  & \multicolumn{2}{J{17cm}}{- PROMOVER PREPARAÇÃO ADEQUADA DOS PROJETOS DE LEI ENVOLVENDO TEMPESTIVAMENTE AS INSTÂNCIAS PARA APRIMORAR A QUALIDADE TÉCNICA, NORMATIVA E LEGAL DOS TEXTOS NO INTUITO DE GERAR DISCUSSÃO DE QUALIDADE COM PODER LEGISLATIVO} \\
   \end{longtable}
@@ -1431,7 +1452,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 39775 (antes) / 39780 (agora) @@
+@@ linha 39775 (antes) / 39766 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- ARTICULAR FLUXOS DE COMUNICAÇÃO E DISCUSSÃO COM A ASSEMBLEIA LEGISLATIVA DE MINAS GERAIS, MUNICÍPIOS, GOVERNO FEDERAL E DEMAIS ATORES ESTRATÉGICOS, DE MANEIRA A FACILITAR O ENTENDIMENTO DOS PROJETOS E FLUIDIFICAR A COMUNICAÇÃO} \\ &  & \multicolumn{2}{J{17cm}}{- ASSEGURAR RELAÇÃO VIRTUOSA COM OS ATORES ESTRATÉGICOS DOS GOVERNOS FEDERAL, MUNICIPAIS E MEIOS DE COMUNICAÇÃO} \\ &  & \multicolumn{2}{J{17cm}}{- DAR TRANSPARÊNCIA ÀS AÇÕES DO GOVERNO POR MEIO DE UMA COMUNICAÇÃO CLARA E EFICIENTE.} \\
   \end{longtable}
@@ -1440,7 +1461,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 40136 (antes) / 40141 (agora) @@
+@@ linha 40136 (antes) / 40127 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- DAR TRANSPARÊNCIA ÀS AÇÕES DO GOVERNO POR MEIO DE UMA COMUNICAÇÃO CLARA E EFICIENTE.} \\
   \end{longtable}
@@ -1449,7 +1470,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 40321 (antes) / 40326 (agora) @@
+@@ linha 40321 (antes) / 40312 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- ARTICULAR FLUXOS DE COMUNICAÇÃO E DISCUSSÃO COM A ASSEMBLEIA LEGISLATIVA DE MINAS GERAIS, MUNICÍPIOS, GOVERNO FEDERAL E DEMAIS ATORES ESTRATÉGICOS, DE MANEIRA A FACILITAR O ENTENDIMENTO DOS PROJETOS E FLUIDIFICAR A COMUNICAÇÃO} \\ &  & \multicolumn{2}{J{17cm}}{- ASSEGURAR RELAÇÃO VIRTUOSA COM OS ATORES ESTRATÉGICOS DOS GOVERNOS FEDERAL, MUNICIPAIS E MEIOS DE COMUNICAÇÃO} \\ &  & \multicolumn{2}{J{17cm}}{- DAR TRANSPARÊNCIA ÀS AÇÕES DO GOVERNO POR MEIO DE UMA COMUNICAÇÃO CLARA E EFICIENTE.} \\
   \end{longtable}
@@ -1458,7 +1479,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 40354 (antes) / 40359 (agora) @@
+@@ linha 40354 (antes) / 40345 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{PERCENTUAL MÉDIO DE CUMPRIMENTO DO NÍVEL DE ACORDO DE SERVIÇO - SISTEMAS DE INFORMAÇÃO (PERCENTUAL)} &
   \multicolumn{1}{C{2cm}}{31/12/2025} &
@@ -1475,7 +1496,7 @@
   \end{longtable}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 40619 (antes) / 40624 (agora) @@
+@@ linha 40619 (antes) / 40610 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- ARTICULAR FLUXOS DE COMUNICAÇÃO E DISCUSSÃO COM A ASSEMBLEIA LEGISLATIVA DE MINAS GERAIS, MUNICÍPIOS, GOVERNO FEDERAL E DEMAIS ATORES ESTRATÉGICOS, DE MANEIRA A FACILITAR O ENTENDIMENTO DOS PROJETOS E FLUIDIFICAR A COMUNICAÇÃO} \\ &  & \multicolumn{2}{J{17cm}}{- ASSEGURAR RELAÇÃO VIRTUOSA COM OS ATORES ESTRATÉGICOS DOS GOVERNOS FEDERAL, MUNICIPAIS E MEIOS DE COMUNICAÇÃO} \\ &  & \multicolumn{2}{J{17cm}}{- CONSTRUIR E SEDIMENTAR VISÃO DE GOVERNO COM A SOCIEDADE, SERVIDORES, PODERES LEGISLATIVO E JUDICIÁRIO, ÓRGÃOS ESSENCIAIS À JUSTIÇA  E MEIOS DE COMUNICAÇÃO.} \\ &  & \multicolumn{2}{J{17cm}}{- GERENCIAR A AGENDA PARA MELHOR GESTÃO DAS AÇÕES TRANSVERSAIS ESTRATÉGICAS, PROMOVENDO TOMADAS DE DECISÃO TEMPESTIVAS E ASSERTIVAS} \\
   \end{longtable}
@@ -1484,7 +1505,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 40916 (antes) / 40921 (agora) @@
+@@ linha 40916 (antes) / 40907 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- CONSTRUIR E SEDIMENTAR VISÃO DE GOVERNO COM A SOCIEDADE, SERVIDORES, PODERES LEGISLATIVO E JUDICIÁRIO, ÓRGÃOS ESSENCIAIS À JUSTIÇA  E MEIOS DE COMUNICAÇÃO.} \\
   \end{longtable}
@@ -1493,7 +1514,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 40949 (antes) / 40954 (agora) @@
+@@ linha 40949 (antes) / 40940 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{PERCENTUAL DE SEGUROS E PECÚLIOS CONCEDIDOS NO PRAZO     (PERCENTUAL)} &
   \multicolumn{1}{C{2cm}}{30/06/2026} &
@@ -1502,7 +1523,7 @@
   \multicolumn{1}{R{1.5cm}}{95} &
   \multicolumn{1}{R{1.5cm}}{95} &
   \multicolumn{1}{R{1.5cm}}{95} &
-@@ linha 41165 (antes) / 41170 (agora) @@
+@@ linha 41165 (antes) / 41156 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- ARTICULAR FLUXOS DE COMUNICAÇÃO E DISCUSSÃO COM A ASSEMBLEIA LEGISLATIVA DE MINAS GERAIS, MUNICÍPIOS, GOVERNO FEDERAL E DEMAIS ATORES ESTRATÉGICOS, DE MANEIRA A FACILITAR O ENTENDIMENTO DOS PROJETOS E FLUIDIFICAR A COMUNICAÇÃO} \\ &  & \multicolumn{2}{J{17cm}}{- ATUAR NA REDUÇÃO SUBSTANCIAL DOS RISCOS DE DESASTRES, NAS PERDAS DE VIDAS E NA RECUPERAÇÃO, MEIOS DE SUBSISTÊNCIA E SAÚDE, BEM COMO DE ATIVOS ECONÔMICOS, FÍSICOS, SOCIAIS, CULTURAIS E AMBIENTAIS DE PESSOAS, EMPRESAS E CIDADES DO ESTADO DE MINAS GERAIS} \\ &  & \multicolumn{2}{J{17cm}}{- BUSCAR APRIMORAR A ARTICULAÇÃO COM ATORES ESTRATÉGICOS PARA ATENDER A DEMANDA CRESCENTE EM PROTEÇÃO E DEFESA CIVIL} \\ &  & \multicolumn{2}{J{17cm}}{- DAR TRANSPARÊNCIA ÀS AÇÕES DO GOVERNO POR MEIO DE UMA COMUNICAÇÃO CLARA E EFICIENTE.} \\ &  & \multicolumn{2}{J{17cm}}{- GERENCIAR A AGENDA PARA MELHOR GESTÃO DAS AÇÕES TRANSVERSAIS ESTRATÉGICAS, PROMOVENDO TOMADAS DE DECISÃO TEMPESTIVAS E ASSERTIVAS} \\
   \end{longtable}
@@ -1511,7 +1532,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 41873 (antes) / 41878 (agora) @@
+@@ linha 41873 (antes) / 41864 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- APERFEIÇOAR A GOVERNANÇA DAS OBRAS PÚBLICAS E RETOMAR CAPACIDADE DE EXECUÇÃO, BUSCANDO SOLUÇÕES DE PARCERIA PARA CONCLUSÃO E ADOTANDO MEDIDAS PREVENTIVAS NA CONSERVAÇÃO DE OBRAS} \\ &  & \multicolumn{2}{J{17cm}}{- AVALIAR MODELAGEM DE CONTRATOS COM PARCEIROS PRIVADOS PARA IDENTIFICAR POSSIBILIDADES DE OTIMIZAÇÃO} \\ &  & \multicolumn{2}{J{17cm}}{- FIRMAR PARCERIAS COM SETOR PRIVADO PARA INVESTIMENTOS EM INFRAESTRUTURA E PROMOVER MELHORA DA QUALIDADE DOS SERVIÇOS SEM ONERAR COFRES PÚBLICOS} \\ &  & \multicolumn{2}{J{17cm}}{- PRIORIZAR INICIATIVAS QUE RESULTEM EM MELHORIA NA QUALIDADE DOS SERVIÇOS DE TRANSPORTE METROPOLITANO E INTERMUNICIPAL COM IMPACTO TARIFÁRIO BAIXO} \\ &  & \multicolumn{2}{J{17cm}}{- PROMOVER INVESTIMENTOS EM INFRAESTRUTURA, LOGÍSTICA, ENERGIA E SERVIÇOS COM CAPACIDADE DE INDUZIR O DESENVOLVIMENTO DE NOVOS NEGÓCIOS E ATIVIDADES PRODUTIVAS NAS REGIÕES NORTE E NORDESTE DO ESTADO} \\
   \end{longtable}
@@ -1520,7 +1541,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 42382 (antes) / 42387 (agora) @@
+@@ linha 42382 (antes) / 42373 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER O MELHOR DESTINO TURÍSTICO E CULTURAL DO BRASIL.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- APERFEIÇOAR A GOVERNANÇA DAS OBRAS PÚBLICAS E RETOMAR CAPACIDADE DE EXECUÇÃO, BUSCANDO SOLUÇÕES DE PARCERIA PARA CONCLUSÃO E ADOTANDO MEDIDAS PREVENTIVAS NA CONSERVAÇÃO DE OBRAS} \\ &  & \multicolumn{2}{J{17cm}}{- AVALIAR MODELAGEM DE CONTRATOS COM PARCEIROS PRIVADOS PARA IDENTIFICAR POSSIBILIDADES DE OTIMIZAÇÃO} \\ &  & \multicolumn{2}{J{17cm}}{- FIRMAR PARCERIAS COM SETOR PRIVADO PARA INVESTIMENTOS EM INFRAESTRUTURA E PROMOVER MELHORA DA QUALIDADE DOS SERVIÇOS SEM ONERAR COFRES PÚBLICOS} \\ &  & \multicolumn{2}{J{17cm}}{- PRIORIZAR INICIATIVAS QUE RESULTEM EM MELHORIA NA QUALIDADE DOS SERVIÇOS DE TRANSPORTE METROPOLITANO E INTERMUNICIPAL COM IMPACTO TARIFÁRIO BAIXO} \\ &  & \multicolumn{2}{J{17cm}}{- PROMOVER INVESTIMENTOS EM INFRAESTRUTURA, LOGÍSTICA, ENERGIA E SERVIÇOS COM CAPACIDADE DE INDUZIR O DESENVOLVIMENTO DE NOVOS NEGÓCIOS E ATIVIDADES PRODUTIVAS NAS REGIÕES NORTE E NORDESTE DO ESTADO} \\
   \end{longtable}
@@ -1529,7 +1550,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 43207 (antes) / 43212 (agora) @@
+@@ linha 43207 (antes) / 43198 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER O MELHOR DESTINO TURÍSTICO E CULTURAL DO BRASIL.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- PRIORIZAR INICIATIVAS QUE RESULTEM EM MELHORIA NA QUALIDADE DOS SERVIÇOS DE TRANSPORTE METROPOLITANO E INTERMUNICIPAL COM IMPACTO TARIFÁRIO BAIXO} \\ &  & \multicolumn{2}{J{17cm}}{- PROMOVER INVESTIMENTOS EM INFRAESTRUTURA, LOGÍSTICA, ENERGIA E SERVIÇOS COM CAPACIDADE DE INDUZIR O DESENVOLVIMENTO DE NOVOS NEGÓCIOS E ATIVIDADES PRODUTIVAS NAS REGIÕES NORTE E NORDESTE DO ESTADO} \\
   \end{longtable}
@@ -1538,7 +1559,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 43679 (antes) / 43684 (agora) @@
+@@ linha 43679 (antes) / 43670 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- APERFEIÇOAR A GOVERNANÇA DAS OBRAS PÚBLICAS E RETOMAR CAPACIDADE DE EXECUÇÃO, BUSCANDO SOLUÇÕES DE PARCERIA PARA CONCLUSÃO E ADOTANDO MEDIDAS PREVENTIVAS NA CONSERVAÇÃO DE OBRAS} \\ &  & \multicolumn{2}{J{17cm}}{- AVALIAR MODELAGEM DE CONTRATOS COM PARCEIROS PRIVADOS PARA IDENTIFICAR POSSIBILIDADES DE OTIMIZAÇÃO} \\ &  & \multicolumn{2}{J{17cm}}{- PROMOVER INVESTIMENTOS EM INFRAESTRUTURA, LOGÍSTICA, ENERGIA E SERVIÇOS COM CAPACIDADE DE INDUZIR O DESENVOLVIMENTO DE NOVOS NEGÓCIOS E ATIVIDADES PRODUTIVAS NAS REGIÕES NORTE E NORDESTE DO ESTADO} \\
   \end{longtable}
@@ -1547,7 +1568,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 45508 (antes) / 45513 (agora) @@
+@@ linha 45508 (antes) / 45499 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- APERFEIÇOAR A GOVERNANÇA DAS OBRAS PÚBLICAS E RETOMAR CAPACIDADE DE EXECUÇÃO, BUSCANDO SOLUÇÕES DE PARCERIA PARA CONCLUSÃO E ADOTANDO MEDIDAS PREVENTIVAS NA CONSERVAÇÃO DE OBRAS} \\ &  & \multicolumn{2}{J{17cm}}{- PROMOVER INVESTIMENTOS EM INFRAESTRUTURA, LOGÍSTICA, ENERGIA E SERVIÇOS COM CAPACIDADE DE INDUZIR O DESENVOLVIMENTO DE NOVOS NEGÓCIOS E ATIVIDADES PRODUTIVAS NAS REGIÕES NORTE E NORDESTE DO ESTADO} \\
   \end{longtable}
@@ -1556,7 +1577,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 45923 (antes) / 45928 (agora) @@
+@@ linha 45923 (antes) / 45914 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- PRIORIZAR INICIATIVAS QUE RESULTEM EM MELHORIA NA QUALIDADE DOS SERVIÇOS DE TRANSPORTE METROPOLITANO E INTERMUNICIPAL COM IMPACTO TARIFÁRIO BAIXO} \\
   \end{longtable}
@@ -1565,7 +1586,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 46220 (antes) / 46225 (agora) @@
+@@ linha 46220 (antes) / 46211 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- AVALIAR MODELAGEM DE CONTRATOS COM PARCEIROS PRIVADOS PARA IDENTIFICAR POSSIBILIDADES DE OTIMIZAÇÃO} \\
   \end{longtable}
@@ -1574,7 +1595,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 46372 (antes) / 46377 (agora) @@
+@@ linha 46372 (antes) / 46363 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROTEGER, RECUPERAR E PROMOVER O USO SUSTENTÁVEL DOS ECOSSISTEMAS.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- ADOTAR MEDIDAS DE PROTEÇÃO E DE PREVENÇÃO A DANOS AMBIENTAIS, VISANDO À PRESERVAÇÃO DA VIDA E AO EQUILÍBRIO DOS ECOSSISTEMAS NATURAIS E TRANSFORMADOS} \\ &  & \multicolumn{2}{J{17cm}}{- ALCANÇAR MELHORES ÍNDICES DE SUSTENTABILIDADE AMBIENTAL E SER REFERÊNCIA NA GESTÃO DE CRISES AMBIENTAIS} \\ &  & \multicolumn{2}{J{17cm}}{- ESTIMULAR INICIATIVAS PÚBLICAS E PRIVADAS QUE ALIEM PRESERVAÇÃO DO MEIO AMBIENTE E DESENVOLVIMENTO ECONÔMICO NAS DIVERSAS REGIÕES DO ESTADO DE MINAS GERAIS} \\ &  & \multicolumn{2}{J{17cm}}{- PRIORIZAR EFICIÊNCIA E FISCALIZAÇÃO PREVENTIVA, ADOTANDO PROGRESSIVAMENTE INCENTIVOS EM VEZ DE AUTUAÇÕES} \\
   \end{longtable}
@@ -1583,7 +1604,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 46873 (antes) / 46878 (agora) @@
+@@ linha 46873 (antes) / 46864 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROTEGER, RECUPERAR E PROMOVER O USO SUSTENTÁVEL DOS ECOSSISTEMAS.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- ADOTAR MEDIDAS DE PROTEÇÃO E DE PREVENÇÃO A DANOS AMBIENTAIS, VISANDO À PRESERVAÇÃO DA VIDA E AO EQUILÍBRIO DOS ECOSSISTEMAS NATURAIS E TRANSFORMADOS} \\ &  & \multicolumn{2}{J{17cm}}{- ALCANÇAR MELHORES ÍNDICES DE SUSTENTABILIDADE AMBIENTAL E SER REFERÊNCIA NA GESTÃO DE CRISES AMBIENTAIS} \\
   \end{longtable}
@@ -1592,7 +1613,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 46913 (antes) / 46918 (agora) @@
+@@ linha 46913 (antes) / 46904 (agora) @@
   \multicolumn{1}{R{1.5cm}}{680}  \\
   \multicolumn{1}{L{6cm}}{PERCENTUAL DE POPULAÇÃO URBANA ATENDIDA POR SOLUÇÃO DE TRATAMENTO DE ESGOTO SANITÁRIO. (PERCENTUAL \%                  )} &
   \multicolumn{1}{C{2cm}}{31/12/2025} &
@@ -1601,7 +1622,7 @@
   \multicolumn{1}{R{1.5cm}}{54} &
   \multicolumn{1}{R{1.5cm}}{57} &
   \multicolumn{1}{R{1.5cm}}{58} &
-@@ linha 47314 (antes) / 47319 (agora) @@
+@@ linha 47314 (antes) / 47305 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROTEGER, RECUPERAR E PROMOVER O USO SUSTENTÁVEL DOS ECOSSISTEMAS.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- ADOTAR MEDIDAS DE PROTEÇÃO E DE PREVENÇÃO A DANOS AMBIENTAIS, VISANDO À PRESERVAÇÃO DA VIDA E AO EQUILÍBRIO DOS ECOSSISTEMAS NATURAIS E TRANSFORMADOS} \\ &  & \multicolumn{2}{J{17cm}}{- ALCANÇAR MELHORES ÍNDICES DE SUSTENTABILIDADE AMBIENTAL E SER REFERÊNCIA NA GESTÃO DE CRISES AMBIENTAIS} \\ &  & \multicolumn{2}{J{17cm}}{- PRIORIZAR EFICIÊNCIA E FISCALIZAÇÃO PREVENTIVA, ADOTANDO PROGRESSIVAMENTE INCENTIVOS EM VEZ DE AUTUAÇÕES} \\ &  & \multicolumn{2}{J{17cm}}{- TER LEGITIMIDADE E GESTÃO PARTICIPATIVA DA POPULAÇÃO NA FORMULAÇÃO E CONDUÇÃO DE POLÍTICAS AMBIENTAIS} \\
   \end{longtable}
@@ -1610,7 +1631,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 47654 (antes) / 47659 (agora) @@
+@@ linha 47654 (antes) / 47645 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROTEGER, RECUPERAR E PROMOVER O USO SUSTENTÁVEL DOS ECOSSISTEMAS.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- ADOTAR MEDIDAS DE PROTEÇÃO E DE PREVENÇÃO A DANOS AMBIENTAIS, VISANDO À PRESERVAÇÃO DA VIDA E AO EQUILÍBRIO DOS ECOSSISTEMAS NATURAIS E TRANSFORMADOS} \\ &  & \multicolumn{2}{J{17cm}}{- ALCANÇAR MELHORES ÍNDICES DE SUSTENTABILIDADE AMBIENTAL E SER REFERÊNCIA NA GESTÃO DE CRISES AMBIENTAIS} \\ &  & \multicolumn{2}{J{17cm}}{- ESTIMULAR INICIATIVAS PÚBLICAS E PRIVADAS QUE ALIEM PRESERVAÇÃO DO MEIO AMBIENTE E DESENVOLVIMENTO ECONÔMICO NAS DIVERSAS REGIÕES DO ESTADO DE MINAS GERAIS} \\
   \end{longtable}
@@ -1619,7 +1640,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 47694 (antes) / 47699 (agora) @@
+@@ linha 47694 (antes) / 47685 (agora) @@
   \multicolumn{1}{R{1.5cm}}{180}  \\
   \multicolumn{1}{L{6cm}}{CAPACITAÇÃO EM GEOTECNOLOGIAS (PERCENTUAL)} &
   \multicolumn{1}{C{2cm}}{31/12/2025} &
@@ -1636,7 +1657,7 @@
   \multicolumn{1}{R{1.5cm}}{15} &
   \multicolumn{1}{R{1.5cm}}{17} &
   \multicolumn{1}{R{1.5cm}}{19} &
-@@ linha 47715 (antes) / 47720 (agora) @@
+@@ linha 47715 (antes) / 47706 (agora) @@
   \multicolumn{1}{R{1.5cm}}{50}  \\
   \multicolumn{1}{L{6cm}}{INCREMENTO DE ABRANGÊNCIA DOS PROGRAMAS, PROJETOS E AÇÕES INSTITUCIONAIS DE EDUCAÇÃO AMBIENTAL  (PERCENTUAL)} &
   \multicolumn{1}{C{2cm}}{31/12/2025} &
@@ -1645,7 +1666,7 @@
   \multicolumn{1}{R{1.5cm}}{         5} &
   \multicolumn{1}{R{1.5cm}}{         6} &
   \multicolumn{1}{R{1.5cm}}{         7} &
-@@ linha 48219 (antes) / 48224 (agora) @@
+@@ linha 48219 (antes) / 48210 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROTEGER, RECUPERAR E PROMOVER O USO SUSTENTÁVEL DOS ECOSSISTEMAS.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- ADOTAR MEDIDAS DE PROTEÇÃO E DE PREVENÇÃO A DANOS AMBIENTAIS, VISANDO À PRESERVAÇÃO DA VIDA E AO EQUILÍBRIO DOS ECOSSISTEMAS NATURAIS E TRANSFORMADOS} \\ &  & \multicolumn{2}{J{17cm}}{- ALCANÇAR MELHORES ÍNDICES DE SUSTENTABILIDADE AMBIENTAL E SER REFERÊNCIA NA GESTÃO DE CRISES AMBIENTAIS} \\ &  & \multicolumn{2}{J{17cm}}{- APRIMORAR MECANISMOS INOVADORES EM TODAS AS ETAPAS DA FISCALIZAÇÃO, AUTUAÇÃO, RECUPERAÇÃO E ARRECADAÇÃO} \\ &  & \multicolumn{2}{J{17cm}}{- GARANTIR EFICIÊNCIA, TRANSPARÊNCIA E RIGOR TÉCNICO NA CONCESSÃO DE ATOS AUTORIZATIVOS E ATENDIMENTO AOS CIDADÃOS, DE FORMA CÉLERE, ADOTANDO SOLUÇÕES DIGITAIS INOVADORAS} \\ &  & \multicolumn{2}{J{17cm}}{- REALIZAR PARCERIAS COM SETOR PRIVADO PARA GESTÃO DE PARQUES ESTADUAIS, SANEAMENTO E OUTROS SERVIÇOS} \\ &  & \multicolumn{2}{J{17cm}}{- TER LEGITIMIDADE E GESTÃO PARTICIPATIVA DA POPULAÇÃO NA FORMULAÇÃO E CONDUÇÃO DE POLÍTICAS AMBIENTAIS} \\
   \end{longtable}
@@ -1654,7 +1675,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 48967 (antes) / 48972 (agora) @@
+@@ linha 48967 (antes) / 48958 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROTEGER, RECUPERAR E PROMOVER O USO SUSTENTÁVEL DOS ECOSSISTEMAS.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- ADOTAR MEDIDAS DE PROTEÇÃO E DE PREVENÇÃO A DANOS AMBIENTAIS, VISANDO À PRESERVAÇÃO DA VIDA E AO EQUILÍBRIO DOS ECOSSISTEMAS NATURAIS E TRANSFORMADOS} \\ &  & \multicolumn{2}{J{17cm}}{- ALCANÇAR MELHORES ÍNDICES DE SUSTENTABILIDADE AMBIENTAL E SER REFERÊNCIA NA GESTÃO DE CRISES AMBIENTAIS} \\ &  & \multicolumn{2}{J{17cm}}{- TER LEGITIMIDADE E GESTÃO PARTICIPATIVA DA POPULAÇÃO NA FORMULAÇÃO E CONDUÇÃO DE POLÍTICAS AMBIENTAIS} \\
   \end{longtable}
@@ -1663,7 +1684,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 49245 (antes) / 49250 (agora) @@
+@@ linha 49245 (antes) / 49236 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROTEGER, RECUPERAR E PROMOVER O USO SUSTENTÁVEL DOS ECOSSISTEMAS.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- ADOTAR MEDIDAS DE PROTEÇÃO E DE PREVENÇÃO A DANOS AMBIENTAIS, VISANDO À PRESERVAÇÃO DA VIDA E AO EQUILÍBRIO DOS ECOSSISTEMAS NATURAIS E TRANSFORMADOS} \\ &  & \multicolumn{2}{J{17cm}}{- ALCANÇAR MELHORES ÍNDICES DE SUSTENTABILIDADE AMBIENTAL E SER REFERÊNCIA NA GESTÃO DE CRISES AMBIENTAIS} \\ &  & \multicolumn{2}{J{17cm}}{- AMPLIAR ALCANCE DA MUNICIPALIZAÇÃO DE LICENCIAMENTO E FISCALIZAÇÃO} \\ &  & \multicolumn{2}{J{17cm}}{- APRIMORAR ACOMPANHAMENTO DE CONDICIONANTES DE LICENCIAMENTOS NO CURSO DA LICENÇA} \\ &  & \multicolumn{2}{J{17cm}}{- ESTIMULAR INICIATIVAS PÚBLICAS E PRIVADAS QUE ALIEM PRESERVAÇÃO DO MEIO AMBIENTE E DESENVOLVIMENTO ECONÔMICO NAS DIVERSAS REGIÕES DO ESTADO DE MINAS GERAIS} \\ &  & \multicolumn{2}{J{17cm}}{- GARANTIR EFICIÊNCIA, TRANSPARÊNCIA E RIGOR TÉCNICO NA CONCESSÃO DE ATOS AUTORIZATIVOS E ATENDIMENTO AOS CIDADÃOS, DE FORMA CÉLERE, ADOTANDO SOLUÇÕES DIGITAIS INOVADORAS} \\ &  & \multicolumn{2}{J{17cm}}{- TER LEGITIMIDADE E GESTÃO PARTICIPATIVA DA POPULAÇÃO NA FORMULAÇÃO E CONDUÇÃO DE POLÍTICAS AMBIENTAIS} \\
   \end{longtable}
@@ -1672,7 +1693,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 49278 (antes) / 49283 (agora) @@
+@@ linha 49278 (antes) / 49269 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{REDUÇÃO DO PASSIVO DE PROCESSOS DE LICENCIAMENTO AMBIENTAL (PERCENTUAL)} &
   \multicolumn{1}{C{2cm}}{31/12/2022} &
@@ -1681,7 +1702,7 @@
   \multicolumn{1}{R{1.5cm}}{100} &
   \multicolumn{1}{R{1.5cm}}{100} &
   \multicolumn{1}{R{1.5cm}}{100} &
-@@ linha 49491 (antes) / 49496 (agora) @@
+@@ linha 49491 (antes) / 49482 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROTEGER, RECUPERAR E PROMOVER O USO SUSTENTÁVEL DOS ECOSSISTEMAS.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- ADOTAR MEDIDAS DE PROTEÇÃO E DE PREVENÇÃO A DANOS AMBIENTAIS, VISANDO À PRESERVAÇÃO DA VIDA E AO EQUILÍBRIO DOS ECOSSISTEMAS NATURAIS E TRANSFORMADOS} \\ &  & \multicolumn{2}{J{17cm}}{- ALCANÇAR MELHORES ÍNDICES DE SUSTENTABILIDADE AMBIENTAL E SER REFERÊNCIA NA GESTÃO DE CRISES AMBIENTAIS} \\ &  & \multicolumn{2}{J{17cm}}{- APRIMORAR MECANISMOS INOVADORES EM TODAS AS ETAPAS DA FISCALIZAÇÃO, AUTUAÇÃO, RECUPERAÇÃO E ARRECADAÇÃO} \\
   \end{longtable}
@@ -1690,7 +1711,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 49524 (antes) / 49529 (agora) @@
+@@ linha 49524 (antes) / 49515 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{EXPANSÃO E FORTALECIMENTO DA POLÍTICA ESTADUAL DE RECURSOS HÍDRICOS (\%)} &
   \multicolumn{1}{C{2cm}}{27/08/2025} &
@@ -1699,7 +1720,7 @@
   \multicolumn{1}{R{1.5cm}}{         9} &
   \multicolumn{1}{R{1.5cm}}{16} &
   \multicolumn{1}{R{1.5cm}}{26} &
-@@ linha 50206 (antes) / 50211 (agora) @@
+@@ linha 50206 (antes) / 50197 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ OBJETIVO ESTRATÉGICO VINCULADO.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ DIRETRIZ ESTRATÉGICA VINCULADA} \\
   \end{longtable}
@@ -1708,7 +1729,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 50350 (antes) / 50355 (agora) @@
+@@ linha 50350 (antes) / 50341 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ OBJETIVO ESTRATÉGICO VINCULADO.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ DIRETRIZ ESTRATÉGICA VINCULADA} \\
   \end{longtable}
@@ -1717,7 +1738,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 50494 (antes) / 50499 (agora) @@
+@@ linha 50494 (antes) / 50485 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ OBJETIVO ESTRATÉGICO VINCULADO.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ DIRETRIZ ESTRATÉGICA VINCULADA} \\
   \end{longtable}
@@ -1726,7 +1747,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 50527 (antes) / 50532 (agora) @@
+@@ linha 50527 (antes) / 50518 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{TAXA DE CONGESTIONAMENTO (\%)} &
   \multicolumn{1}{C{2cm}}{31/12/2018} &
@@ -1743,234 +1764,7 @@
   \end{longtable}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 50792 (antes) / 50797 (agora) @@
-  \multicolumn{1}{|R{1.7cm}}{\textbf{Físicas}} & \multicolumn{1}{|R{1.7cm}}{\textbf{Financeira}} &
-  \multicolumn{1}{|R{1.7cm}}{\textbf{Físicas}} & \multicolumn{1}{|R{1.7cm}}{\textbf{Financeira}}  \\
-  \multicolumn{1}{R{2.8cm}|}{\textbf{ Região Intermediária de Barbacena }} &
-- \multicolumn{1}{R{1.7cm}|}{341} & 
-- \multicolumn{1}{R{1.7cm}|}{188.226.802} & 
-- \multicolumn{1}{R{1.7cm}|}{341} & 
-- \multicolumn{1}{R{1.7cm}|}{195.379.420} & 
-- \multicolumn{1}{R{1.7cm}|}{341} & 
-- \multicolumn{1}{R{1.7cm}|}{202.217.701} & 
-- \multicolumn{1}{R{1.7cm}|}{341} & 
-- \multicolumn{1}{R{1.7cm}|}{209.295.319} \\
-+ \multicolumn{1}{R{1.7cm}|}{304} & 
-+ \multicolumn{1}{R{1.7cm}|}{173.536.703} & 
-+ \multicolumn{1}{R{1.7cm}|}{304} & 
-+ \multicolumn{1}{R{1.7cm}|}{180.131.097} & 
-+ \multicolumn{1}{R{1.7cm}|}{304} & 
-+ \multicolumn{1}{R{1.7cm}|}{186.435.686} & 
-+ \multicolumn{1}{R{1.7cm}|}{304} & 
-+ \multicolumn{1}{R{1.7cm}|}{192.960.933} \\
-  \multicolumn{1}{R{2.8cm}|}{\textbf{ Região Intermediária de Belo Horizonte }} &
-- \multicolumn{1}{R{1.7cm}|}{6.537} & 
-- \multicolumn{1}{R{1.7cm}|}{3.668.380.011} & 
-- \multicolumn{1}{R{1.7cm}|}{6.537} & 
-- \multicolumn{1}{R{1.7cm}|}{3.807.778.457} & 
-- \multicolumn{1}{R{1.7cm}|}{6.537} & 
-- \multicolumn{1}{R{1.7cm}|}{3.941.050.708} & 
-- \multicolumn{1}{R{1.7cm}|}{6.537} & 
-- \multicolumn{1}{R{1.7cm}|}{4.078.987.474} \\
-+ \multicolumn{1}{R{1.7cm}|}{1.048} & 
-+ \multicolumn{1}{R{1.7cm}|}{574.195.897} & 
-+ \multicolumn{1}{R{1.7cm}|}{1.048} & 
-+ \multicolumn{1}{R{1.7cm}|}{596.015.344} & 
-+ \multicolumn{1}{R{1.7cm}|}{1.048} & 
-+ \multicolumn{1}{R{1.7cm}|}{616.875.879} & 
-+ \multicolumn{1}{R{1.7cm}|}{1.048} & 
-+ \multicolumn{1}{R{1.7cm}|}{638.466.535} \\
-  \multicolumn{1}{R{2.8cm}|}{\textbf{ Região Intermediária de Divinópolis }} &
-- \multicolumn{1}{R{1.7cm}|}{691} & 
-- \multicolumn{1}{R{1.7cm}|}{385.299.834} & 
-- \multicolumn{1}{R{1.7cm}|}{691} & 
-- \multicolumn{1}{R{1.7cm}|}{399.941.229} & 
-- \multicolumn{1}{R{1.7cm}|}{691} & 
-- \multicolumn{1}{R{1.7cm}|}{413.939.172} & 
-- \multicolumn{1}{R{1.7cm}|}{691} & 
-- \multicolumn{1}{R{1.7cm}|}{428.427.044} \\
-+ \multicolumn{1}{R{1.7cm}|}{631} & 
-+ \multicolumn{1}{R{1.7cm}|}{335.820.429} & 
-+ \multicolumn{1}{R{1.7cm}|}{631} & 
-+ \multicolumn{1}{R{1.7cm}|}{348.581.605} & 
-+ \multicolumn{1}{R{1.7cm}|}{631} & 
-+ \multicolumn{1}{R{1.7cm}|}{360.781.962} & 
-+ \multicolumn{1}{R{1.7cm}|}{631} & 
-+ \multicolumn{1}{R{1.7cm}|}{373.409.331} \\
-  \multicolumn{1}{R{2.8cm}|}{\textbf{ Região Intermediária de Governador Valadares }} &
-- \multicolumn{1}{R{1.7cm}|}{362} & 
-- \multicolumn{1}{R{1.7cm}|}{237.035.013} & 
-- \multicolumn{1}{R{1.7cm}|}{362} & 
-- \multicolumn{1}{R{1.7cm}|}{246.042.340} & 
-- \multicolumn{1}{R{1.7cm}|}{362} & 
-- \multicolumn{1}{R{1.7cm}|}{254.653.826} & 
-- \multicolumn{1}{R{1.7cm}|}{362} & 
-- \multicolumn{1}{R{1.7cm}|}{263.566.711} \\
-+ \multicolumn{1}{R{1.7cm}|}{301} & 
-+ \multicolumn{1}{R{1.7cm}|}{163.994.538} & 
-+ \multicolumn{1}{R{1.7cm}|}{301} & 
-+ \multicolumn{1}{R{1.7cm}|}{170.226.328} & 
-+ \multicolumn{1}{R{1.7cm}|}{301} & 
-+ \multicolumn{1}{R{1.7cm}|}{176.184.248} & 
-+ \multicolumn{1}{R{1.7cm}|}{301} & 
-+ \multicolumn{1}{R{1.7cm}|}{182.350.700} \\
-  \multicolumn{1}{R{2.8cm}|}{\textbf{ Região Intermediária de Ipatinga }} &
-- \multicolumn{1}{R{1.7cm}|}{426} & 
-- \multicolumn{1}{R{1.7cm}|}{231.012.219} & 
-- \multicolumn{1}{R{1.7cm}|}{426} & 
-- \multicolumn{1}{R{1.7cm}|}{239.790.681} & 
-- \multicolumn{1}{R{1.7cm}|}{426} & 
-- \multicolumn{1}{R{1.7cm}|}{248.183.355} & 
-- \multicolumn{1}{R{1.7cm}|}{426} & 
-- \multicolumn{1}{R{1.7cm}|}{256.869.773} \\
-+ \multicolumn{1}{R{1.7cm}|}{528} & 
-+ \multicolumn{1}{R{1.7cm}|}{272.628.946} & 
-+ \multicolumn{1}{R{1.7cm}|}{528} & 
-+ \multicolumn{1}{R{1.7cm}|}{282.988.846} & 
-+ \multicolumn{1}{R{1.7cm}|}{528} & 
-+ \multicolumn{1}{R{1.7cm}|}{292.893.455} & 
-+ \multicolumn{1}{R{1.7cm}|}{528} & 
-+ \multicolumn{1}{R{1.7cm}|}{303.144.726} \\
-  \multicolumn{1}{R{2.8cm}|}{\textbf{ Região Intermediária de Juíz de Fora }} &
-- \multicolumn{1}{R{1.7cm}|}{1.159} & 
-- \multicolumn{1}{R{1.7cm}|}{681.523.212} & 
-- \multicolumn{1}{R{1.7cm}|}{1.159} & 
-- \multicolumn{1}{R{1.7cm}|}{707.421.098} & 
-- \multicolumn{1}{R{1.7cm}|}{1.159} & 
-- \multicolumn{1}{R{1.7cm}|}{732.180.837} & 
-- \multicolumn{1}{R{1.7cm}|}{1.159} & 
-- \multicolumn{1}{R{1.7cm}|}{757.807.166} \\
-+ \multicolumn{1}{R{1.7cm}|}{1.105} & 
-+ \multicolumn{1}{R{1.7cm}|}{647.820.783} & 
-+ \multicolumn{1}{R{1.7cm}|}{1.105} & 
-+ \multicolumn{1}{R{1.7cm}|}{672.437.966} & 
-+ \multicolumn{1}{R{1.7cm}|}{1.105} & 
-+ \multicolumn{1}{R{1.7cm}|}{695.973.299} & 
-+ \multicolumn{1}{R{1.7cm}|}{1.105} & 
-+ \multicolumn{1}{R{1.7cm}|}{720.332.365} \\
-  \multicolumn{1}{R{2.8cm}|}{\textbf{ Região Intermediária de Montes Claros }} &
-- \multicolumn{1}{R{1.7cm}|}{555} & 
-- \multicolumn{1}{R{1.7cm}|}{322.493.735} & 
-- \multicolumn{1}{R{1.7cm}|}{555} & 
-- \multicolumn{1}{R{1.7cm}|}{334.748.493} & 
-- \multicolumn{1}{R{1.7cm}|}{555} & 
-- \multicolumn{1}{R{1.7cm}|}{346.464.691} & 
-- \multicolumn{1}{R{1.7cm}|}{555} & 
-- \multicolumn{1}{R{1.7cm}|}{358.590.953} \\
-+ \multicolumn{1}{R{1.7cm}|}{949} & 
-+ \multicolumn{1}{R{1.7cm}|}{470.983.623} & 
-+ \multicolumn{1}{R{1.7cm}|}{949} & 
-+ \multicolumn{1}{R{1.7cm}|}{488.881.003} & 
-+ \multicolumn{1}{R{1.7cm}|}{949} & 
-+ \multicolumn{1}{R{1.7cm}|}{505.991.833} & 
-+ \multicolumn{1}{R{1.7cm}|}{949} & 
-+ \multicolumn{1}{R{1.7cm}|}{523.701.550} \\
-  \multicolumn{1}{R{2.8cm}|}{\textbf{ Região Intermediária de Patos de Minas }} &
-- \multicolumn{1}{R{1.7cm}|}{367} & 
-- \multicolumn{1}{R{1.7cm}|}{196.880.493} & 
-- \multicolumn{1}{R{1.7cm}|}{367} & 
-- \multicolumn{1}{R{1.7cm}|}{204.361.951} & 
-- \multicolumn{1}{R{1.7cm}|}{367} & 
-- \multicolumn{1}{R{1.7cm}|}{211.514.618} & 
-- \multicolumn{1}{R{1.7cm}|}{367} & 
-- \multicolumn{1}{R{1.7cm}|}{218.917.632} \\
-+ \multicolumn{1}{R{1.7cm}|}{5.567} & 
-+ \multicolumn{1}{R{1.7cm}|}{3.199.892.317} & 
-+ \multicolumn{1}{R{1.7cm}|}{5.567} & 
-+ \multicolumn{1}{R{1.7cm}|}{3.321.488.227} & 
-+ \multicolumn{1}{R{1.7cm}|}{5.567} & 
-+ \multicolumn{1}{R{1.7cm}|}{3.437.740.325} & 
-+ \multicolumn{1}{R{1.7cm}|}{5.567} & 
-+ \multicolumn{1}{R{1.7cm}|}{3.558.061.226} \\
-  \multicolumn{1}{R{2.8cm}|}{\textbf{ Região Intermediária de Pouso Alegre }} &
-- \multicolumn{1}{R{1.7cm}|}{726} & 
-- \multicolumn{1}{R{1.7cm}|}{384.109.062} & 
-- \multicolumn{1}{R{1.7cm}|}{726} & 
-- \multicolumn{1}{R{1.7cm}|}{398.705.206} & 
-- \multicolumn{1}{R{1.7cm}|}{726} & 
-- \multicolumn{1}{R{1.7cm}|}{412.659.884} & 
-- \multicolumn{1}{R{1.7cm}|}{726} & 
-- \multicolumn{1}{R{1.7cm}|}{427.102.982} \\
-+ \multicolumn{1}{R{1.7cm}|}{1.078} & 
-+ \multicolumn{1}{R{1.7cm}|}{615.613.620} & 
-+ \multicolumn{1}{R{1.7cm}|}{1.078} & 
-+ \multicolumn{1}{R{1.7cm}|}{639.006.937} & 
-+ \multicolumn{1}{R{1.7cm}|}{1.078} & 
-+ \multicolumn{1}{R{1.7cm}|}{661.372.179} & 
-+ \multicolumn{1}{R{1.7cm}|}{1.078} & 
-+ \multicolumn{1}{R{1.7cm}|}{684.520.205} \\
-  \multicolumn{1}{R{2.8cm}|}{\textbf{ Região Intermediária de Teófilo Otoni }} &
-- \multicolumn{1}{R{1.7cm}|}{407} & 
-- \multicolumn{1}{R{1.7cm}|}{229.983.324} & 
-- \multicolumn{1}{R{1.7cm}|}{407} & 
-- \multicolumn{1}{R{1.7cm}|}{238.722.689} & 
-- \multicolumn{1}{R{1.7cm}|}{407} & 
-- \multicolumn{1}{R{1.7cm}|}{247.077.983} & 
-- \multicolumn{1}{R{1.7cm}|}{407} & 
-- \multicolumn{1}{R{1.7cm}|}{255.725.712} \\
-+ \multicolumn{1}{R{1.7cm}|}{616} & 
-+ \multicolumn{1}{R{1.7cm}|}{348.006.743} & 
-+ \multicolumn{1}{R{1.7cm}|}{616} & 
-+ \multicolumn{1}{R{1.7cm}|}{361.231.000} & 
-+ \multicolumn{1}{R{1.7cm}|}{616} & 
-+ \multicolumn{1}{R{1.7cm}|}{373.874.084} & 
-+ \multicolumn{1}{R{1.7cm}|}{616} & 
-+ \multicolumn{1}{R{1.7cm}|}{386.959.679} \\
-  \multicolumn{1}{R{2.8cm}|}{\textbf{ Região Intermediária de Uberaba }} &
-- \multicolumn{1}{R{1.7cm}|}{443} & 
-- \multicolumn{1}{R{1.7cm}|}{246.376.009} & 
-- \multicolumn{1}{R{1.7cm}|}{443} & 
-- \multicolumn{1}{R{1.7cm}|}{255.738.297} & 
-- \multicolumn{1}{R{1.7cm}|}{443} & 
-- \multicolumn{1}{R{1.7cm}|}{264.689.137} & 
-- \multicolumn{1}{R{1.7cm}|}{443} & 
-- \multicolumn{1}{R{1.7cm}|}{273.953.258} \\
-+ \multicolumn{1}{R{1.7cm}|}{153} & 
-+ \multicolumn{1}{R{1.7cm}|}{80.897.556} & 
-+ \multicolumn{1}{R{1.7cm}|}{153} & 
-+ \multicolumn{1}{R{1.7cm}|}{83.971.663} & 
-+ \multicolumn{1}{R{1.7cm}|}{153} & 
-+ \multicolumn{1}{R{1.7cm}|}{86.910.668} & 
-+ \multicolumn{1}{R{1.7cm}|}{153} & 
-+ \multicolumn{1}{R{1.7cm}|}{89.952.543} \\
-  \multicolumn{1}{R{2.8cm}|}{\textbf{ Região Intermediária de Uberlândia }} &
-- \multicolumn{1}{R{1.7cm}|}{596} & 
-- \multicolumn{1}{R{1.7cm}|}{313.369.257} & 
-- \multicolumn{1}{R{1.7cm}|}{596} & 
-- \multicolumn{1}{R{1.7cm}|}{325.277.290} & 
-- \multicolumn{1}{R{1.7cm}|}{596} & 
-- \multicolumn{1}{R{1.7cm}|}{336.661.993} & 
-- \multicolumn{1}{R{1.7cm}|}{596} & 
-- \multicolumn{1}{R{1.7cm}|}{348.445.166} \\
-+ \multicolumn{1}{R{1.7cm}|}{325} & 
-+ \multicolumn{1}{R{1.7cm}|}{173.502.855} & 
-+ \multicolumn{1}{R{1.7cm}|}{325} & 
-+ \multicolumn{1}{R{1.7cm}|}{180.095.965} & 
-+ \multicolumn{1}{R{1.7cm}|}{325} & 
-+ \multicolumn{1}{R{1.7cm}|}{186.399.323} & 
-+ \multicolumn{1}{R{1.7cm}|}{325} & 
-+ \multicolumn{1}{R{1.7cm}|}{192.923.299} \\
-  \multicolumn{1}{R{2.8cm}|}{\textbf{ Região Intermediária de Varginha }} &
-- \multicolumn{1}{R{1.7cm}|}{939} & 
-- \multicolumn{1}{R{1.7cm}|}{503.366.112} & 
-- \multicolumn{1}{R{1.7cm}|}{939} & 
-- \multicolumn{1}{R{1.7cm}|}{522.494.025} & 
-- \multicolumn{1}{R{1.7cm}|}{939} & 
-- \multicolumn{1}{R{1.7cm}|}{540.781.312} & 
-- \multicolumn{1}{R{1.7cm}|}{939} & 
-- \multicolumn{1}{R{1.7cm}|}{559.708.660} \\
-+ \multicolumn{1}{R{1.7cm}|}{944} & 
-+ \multicolumn{1}{R{1.7cm}|}{531.161.073} & 
-+ \multicolumn{1}{R{1.7cm}|}{944} & 
-+ \multicolumn{1}{R{1.7cm}|}{551.345.195} & 
-+ \multicolumn{1}{R{1.7cm}|}{944} & 
-+ \multicolumn{1}{R{1.7cm}|}{570.642.276} & 
-+ \multicolumn{1}{R{1.7cm}|}{944} & 
-+ \multicolumn{1}{R{1.7cm}|}{590.614.758} \\
-  \rowcolor{gray!40}
-  \multicolumn{1}{R{2.8cm}|}{\textbf{ \textbf{ TOTAL } }} &
-  \multicolumn{1}{R{1.7cm}|}{\textbf{ 13.549 }} & 
-@@ linha 51637 (antes) / 51642 (agora) @@
+@@ linha 51637 (antes) / 51628 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ OBJETIVO ESTRATÉGICO VINCULADO.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ DIRETRIZ ESTRATÉGICA VINCULADA} \\
   \end{longtable}
@@ -1979,7 +1773,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 51670 (antes) / 51675 (agora) @@
+@@ linha 51670 (antes) / 51661 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{NÚMERO DE DEFENSORES PÚBLICOS POR 100.000 HABITANTES (DEFENSORES POR 100 MIL HABITANTES)} &
   \multicolumn{1}{C{2cm}}{31/07/2026} &
@@ -2032,7 +1826,7 @@
   \end{longtable}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 52461 (antes) / 52466 (agora) @@
+@@ linha 52461 (antes) / 52452 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ OBJETIVO ESTRATÉGICO VINCULADO.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ DIRETRIZ ESTRATÉGICA VINCULADA} \\
   \end{longtable}
@@ -2041,7 +1835,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 52605 (antes) / 52610 (agora) @@
+@@ linha 52605 (antes) / 52596 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ OBJETIVO ESTRATÉGICO VINCULADO.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ DIRETRIZ ESTRATÉGICA VINCULADA} \\
   \end{longtable}
@@ -2050,7 +1844,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 53039 (antes) / 53044 (agora) @@
+@@ linha 53039 (antes) / 53030 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ OBJETIVO ESTRATÉGICO VINCULADO.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ DIRETRIZ ESTRATÉGICA VINCULADA} \\
   \end{longtable}
@@ -2059,7 +1853,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 53183 (antes) / 53188 (agora) @@
+@@ linha 53183 (antes) / 53174 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ OBJETIVO ESTRATÉGICO VINCULADO.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ DIRETRIZ ESTRATÉGICA VINCULADA} \\
   \end{longtable}
@@ -2068,7 +1862,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 53216 (antes) / 53221 (agora) @@
+@@ linha 53216 (antes) / 53207 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{ÍNDICE DE CUMPRIMENTO DO PLANO ANUAL DE FISCALIZAÇÃO. (\%)} &
   \multicolumn{1}{C{2cm}}{31/12/2024} &
@@ -2093,7 +1887,7 @@
   \multicolumn{1}{R{1.5cm}}{80} &
   \multicolumn{1}{R{1.5cm}}{80} &
   \multicolumn{1}{R{1.5cm}}{80} &
-@@ linha 53244 (antes) / 53249 (agora) @@
+@@ linha 53244 (antes) / 53235 (agora) @@
   \multicolumn{1}{R{1.5cm}}{78}  \\
   \multicolumn{1}{L{6cm}}{ÍNDICE DE PROCESSOS DE AUDITORIAS DELIBERADOS NO PRAZO DE 360 DIAS DA AUTUAÇÃO, EM RELAÇÃO AO TOTAL DE AUDITORIAS AUTUADAS NO ANO ANTERIOR (\%)} &
   \multicolumn{1}{C{2cm}}{31/12/2024} &
@@ -2102,7 +1896,7 @@
   \multicolumn{1}{R{1.5cm}}{40} &
   \multicolumn{1}{R{1.5cm}}{40} &
   \multicolumn{1}{R{1.5cm}}{40} &
-@@ linha 53272 (antes) / 53277 (agora) @@
+@@ linha 53272 (antes) / 53263 (agora) @@
   \multicolumn{1}{R{1.5cm}}{7.000}  \\
   \multicolumn{1}{L{6cm}}{VOLUME DE RECURSOS PÚBLICOS AFETOS A PROCESSOS LICITATÓRIOS SUBMETIDOS À FISCALIZAÇÃO POR MEIO DE TRILHAS ELETRÔNICAS (BILHÕES DE REAIS (R\$))} &
   \multicolumn{1}{C{2cm}}{31/12/2024} &
@@ -2111,7 +1905,7 @@
   \multicolumn{1}{R{1.5cm}}{15} &
   \multicolumn{1}{R{1.5cm}}{15} &
   \multicolumn{1}{R{1.5cm}}{15} &
-@@ linha 53478 (antes) / 53483 (agora) @@
+@@ linha 53478 (antes) / 53469 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ OBJETIVO ESTRATÉGICO VINCULADO.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ DIRETRIZ ESTRATÉGICA VINCULADA} \\
   \end{longtable}
@@ -2120,7 +1914,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 53511 (antes) / 53516 (agora) @@
+@@ linha 53511 (antes) / 53502 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{ÍNDICE DE APROVEITAMENTO DE PARTICIPANTES CERTIFICADOS COM TÍTULO DE PÓS-GRADUAÇÃO REALIZADA PELA ESCOLA DE CONTAS (EAD) (\%)} &
   \multicolumn{1}{C{2cm}}{31/12/2024} &
@@ -2137,7 +1931,7 @@
   \multicolumn{1}{R{1.5cm}}{68} &
   \multicolumn{1}{R{1.5cm}}{68} &
   \multicolumn{1}{R{1.5cm}}{68} &
-@@ linha 53532 (antes) / 53537 (agora) @@
+@@ linha 53532 (antes) / 53523 (agora) @@
   \multicolumn{1}{R{1.5cm}}{76}  \\
   \multicolumn{1}{L{6cm}}{PERCENTUAL DE SERVIDORES QUE EXERÇAM ATIVIDADES DE FISCALIZAÇÃO QUE REALIZARAM 40 HORAS DE CAPACITAÇÃO (\%)} &
   \multicolumn{1}{C{2cm}}{31/12/2024} &
@@ -2146,7 +1940,7 @@
   \multicolumn{1}{R{1.5cm}}{80} &
   \multicolumn{1}{R{1.5cm}}{80} &
   \multicolumn{1}{R{1.5cm}}{80} &
-@@ linha 53680 (antes) / 53685 (agora) @@
+@@ linha 53680 (antes) / 53671 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ OBJETIVO ESTRATÉGICO VINCULADO.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ DIRETRIZ ESTRATÉGICA VINCULADA} \\
   \end{longtable}
@@ -2155,7 +1949,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 53824 (antes) / 53829 (agora) @@
+@@ linha 53824 (antes) / 53815 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ OBJETIVO ESTRATÉGICO VINCULADO.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ DIRETRIZ ESTRATÉGICA VINCULADA} \\
   \end{longtable}
@@ -2164,7 +1958,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 53968 (antes) / 53973 (agora) @@
+@@ linha 53968 (antes) / 53959 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ OBJETIVO ESTRATÉGICO VINCULADO.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ DIRETRIZ ESTRATÉGICA VINCULADA} \\
   \end{longtable}
@@ -2173,7 +1967,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 54112 (antes) / 54117 (agora) @@
+@@ linha 54112 (antes) / 54103 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ OBJETIVO ESTRATÉGICO VINCULADO.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- NÃO HÁ DIRETRIZ ESTRATÉGICA VINCULADA} \\
   \end{longtable}
@@ -2182,7 +1976,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 54269 (antes) / 54274 (agora) @@
+@@ linha 54269 (antes) / 54260 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- CONDUZIR A IMPLEMENTAÇÃO DA SIMPLIFICAÇÃO DE PROCESSOS, DE INOVAÇÕES E TECNOLOGIAS DIGITAIS NA ADMINISTRAÇÃO PÚBLICA, FOCANDO EM OBTER UM SALTO DE QUALIDADE NOS SERVIÇOS, MAXIMIZAR AS POTENCIAIS SINERGIAS E MINIMIZAR IMPACTO FISCAL} \\
   \end{longtable}
@@ -2191,7 +1985,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 54713 (antes) / 54718 (agora) @@
+@@ linha 54713 (antes) / 54704 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- CONDUZIR A IMPLEMENTAÇÃO DA SIMPLIFICAÇÃO DE PROCESSOS, DE INOVAÇÕES E TECNOLOGIAS DIGITAIS NA ADMINISTRAÇÃO PÚBLICA, FOCANDO EM OBTER UM SALTO DE QUALIDADE NOS SERVIÇOS, MAXIMIZAR AS POTENCIAIS SINERGIAS E MINIMIZAR IMPACTO FISCAL} \\
   \end{longtable}
@@ -2200,7 +1994,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 54915 (antes) / 54920 (agora) @@
+@@ linha 54915 (antes) / 54906 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- COORDENAR AS AÇÕES GOVERNAMENTAIS POR MEIO DA GESTÃO ESTRATÉGICA, COM FOCO NA TRANSVERSALIDADE E INTERSETORIALIDADE DE PROGRAMAS E PROJETOS E NO ALINHAMENTO DOS MESMOS COM A ESTRATÉGIA CENTRAL} \\
   \end{longtable}
@@ -2209,7 +2003,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 54948 (antes) / 54953 (agora) @@
+@@ linha 54948 (antes) / 54939 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{EFETIVIDADE NA REALIZAÇÃO DE INVESTIMENTOS (PERCENTAGEM \%)} &
   \multicolumn{1}{C{2cm}}{31/12/2025} &
@@ -2218,7 +2012,7 @@
   \multicolumn{1}{R{1.5cm}}{95} &
   \multicolumn{1}{R{1.5cm}}{95} &
   \multicolumn{1}{R{1.5cm}}{95} &
-@@ linha 55096 (antes) / 55101 (agora) @@
+@@ linha 55096 (antes) / 55087 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- CONDUZIR A IMPLEMENTAÇÃO DA SIMPLIFICAÇÃO DE PROCESSOS, DE INOVAÇÕES E TECNOLOGIAS DIGITAIS NA ADMINISTRAÇÃO PÚBLICA, FOCANDO EM OBTER UM SALTO DE QUALIDADE NOS SERVIÇOS, MAXIMIZAR AS POTENCIAIS SINERGIAS E MINIMIZAR IMPACTO FISCAL} \\ &  & \multicolumn{2}{J{17cm}}{- COORDENAR AS AÇÕES GOVERNAMENTAIS POR MEIO DA GESTÃO ESTRATÉGICA, COM FOCO NA TRANSVERSALIDADE E INTERSETORIALIDADE DE PROGRAMAS E PROJETOS E NO ALINHAMENTO DOS MESMOS COM A ESTRATÉGIA CENTRAL} \\ &  & \multicolumn{2}{J{17cm}}{- FOMENTAR E APOIAR OS ÓRGÃOS E ENTIDADES NA CAPTAÇÃO DE RECURSOS E PARCERIAS COM OUTROS PODERES, ENTES DA FEDERAÇÃO, ENTIDADES PRIVADAS E DO TERCEIRO SETOR } \\
   \end{longtable}
@@ -2227,7 +2021,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 55240 (antes) / 55245 (agora) @@
+@@ linha 55240 (antes) / 55231 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- COORDENAR AS AÇÕES GOVERNAMENTAIS POR MEIO DA GESTÃO ESTRATÉGICA, COM FOCO NA TRANSVERSALIDADE E INTERSETORIALIDADE DE PROGRAMAS E PROJETOS E NO ALINHAMENTO DOS MESMOS COM A ESTRATÉGIA CENTRAL} \\
   \end{longtable}
@@ -2236,7 +2030,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 55504 (antes) / 55509 (agora) @@
+@@ linha 55504 (antes) / 55495 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- CONDUZIR A IMPLEMENTAÇÃO DA SIMPLIFICAÇÃO DE PROCESSOS, DE INOVAÇÕES E TECNOLOGIAS DIGITAIS NA ADMINISTRAÇÃO PÚBLICA, FOCANDO EM OBTER UM SALTO DE QUALIDADE NOS SERVIÇOS, MAXIMIZAR AS POTENCIAIS SINERGIAS E MINIMIZAR IMPACTO FISCAL} \\ &  & \multicolumn{2}{J{17cm}}{- COORDENAR AS AÇÕES GOVERNAMENTAIS POR MEIO DA GESTÃO ESTRATÉGICA, COM FOCO NA TRANSVERSALIDADE E INTERSETORIALIDADE DE PROGRAMAS E PROJETOS E NO ALINHAMENTO DOS MESMOS COM A ESTRATÉGIA CENTRAL} \\ &  & \multicolumn{2}{J{17cm}}{- FOMENTAR E APOIAR OS ÓRGÃOS E ENTIDADES NA CAPTAÇÃO DE RECURSOS E PARCERIAS COM OUTROS PODERES, ENTES DA FEDERAÇÃO, ENTIDADES PRIVADAS E DO TERCEIRO SETOR } \\
   \end{longtable}
@@ -2245,7 +2039,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 55764 (antes) / 55769 (agora) @@
+@@ linha 55764 (antes) / 55755 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- FOMENTAR A GESTÃO DE PESSOAS BASEADA NO MÉRITO E COMPETÊNCIA, PROMOVENDO A ATRAÇÃO, SELEÇÃO, DESEMPENHO E DESENVOLVIMENTO DOS GESTORES PÚBLICOS ESTADUAIS, BEM COMO ATUAR NA MODERNIZAÇÃO DOS PROCESSOS DE PESSOAL DA ADMINISTRAÇÃO PÚBLICA ESTADUAL} \\
   \end{longtable}
@@ -2254,7 +2048,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 55797 (antes) / 55802 (agora) @@
+@@ linha 55797 (antes) / 55788 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{PERÍCIAS MÉDICAS AGENDADAS TEMPESTIVAMENTE  (\%)} &
   \multicolumn{1}{C{2cm}}{31/12/2024} &
@@ -2263,7 +2057,7 @@
   \multicolumn{1}{R{1.5cm}}{35} &
   \multicolumn{1}{R{1.5cm}}{40} &
   \multicolumn{1}{R{1.5cm}}{45} &
-@@ linha 56287 (antes) / 56292 (agora) @@
+@@ linha 56287 (antes) / 56278 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- CONDUZIR A IMPLEMENTAÇÃO DA SIMPLIFICAÇÃO DE PROCESSOS, DE INOVAÇÕES E TECNOLOGIAS DIGITAIS NA ADMINISTRAÇÃO PÚBLICA, FOCANDO EM OBTER UM SALTO DE QUALIDADE NOS SERVIÇOS, MAXIMIZAR AS POTENCIAIS SINERGIAS E MINIMIZAR IMPACTO FISCAL} \\
   \end{longtable}
@@ -2272,7 +2066,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 56320 (antes) / 56325 (agora) @@
+@@ linha 56320 (antes) / 56311 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{COEFICIENTE DE EFICIÊNCIA DAS UAIS (PERCENTUAL)} &
   \multicolumn{1}{C{2cm}}{01/01/2023} &
@@ -2281,7 +2075,7 @@
   \multicolumn{1}{R{1.5cm}}{98} &
   \multicolumn{1}{R{1.5cm}}{98} &
   \multicolumn{1}{R{1.5cm}}{98} &
-@@ linha 56334 (antes) / 56339 (agora) @@
+@@ linha 56334 (antes) / 56325 (agora) @@
   \multicolumn{1}{R{1.5cm}}{35}  \\
   \multicolumn{1}{L{6cm}}{ÍNDICE DE TRANSFORMAÇÃO DIGITAL DE SERVIÇOS PÚBLICOS - ITD (PERCENTUAL)} &
   \multicolumn{1}{C{2cm}}{31/05/2023} &
@@ -2290,7 +2084,7 @@
   \multicolumn{1}{R{1.5cm}}{87} &
   \multicolumn{1}{R{1.5cm}}{87} &
   \multicolumn{1}{R{1.5cm}}{87} &
-@@ linha 56773 (antes) / 56778 (agora) @@
+@@ linha 56773 (antes) / 56764 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- CONDUZIR A IMPLEMENTAÇÃO DA SIMPLIFICAÇÃO DE PROCESSOS, DE INOVAÇÕES E TECNOLOGIAS DIGITAIS NA ADMINISTRAÇÃO PÚBLICA, FOCANDO EM OBTER UM SALTO DE QUALIDADE NOS SERVIÇOS, MAXIMIZAR AS POTENCIAIS SINERGIAS E MINIMIZAR IMPACTO FISCAL} \\ &  & \multicolumn{2}{J{17cm}}{- COORDENAR AS AÇÕES GOVERNAMENTAIS POR MEIO DA GESTÃO ESTRATÉGICA, COM FOCO NA TRANSVERSALIDADE E INTERSETORIALIDADE DE PROGRAMAS E PROJETOS E NO ALINHAMENTO DOS MESMOS COM A ESTRATÉGIA CENTRAL} \\
   \end{longtable}
@@ -2299,7 +2093,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 56806 (antes) / 56811 (agora) @@
+@@ linha 56806 (antes) / 56797 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{EXPERIÊNCIA DA EQUIPE DEMANDANTE EM RELAÇÃO À ATUAÇÃO DO ECIA (NOTA)} &
   \multicolumn{1}{C{2cm}}{30/06/2023} &
@@ -2316,7 +2110,7 @@
   \end{longtable}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 57072 (antes) / 57077 (agora) @@
+@@ linha 57072 (antes) / 57063 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- COORDENAR AS AÇÕES GOVERNAMENTAIS POR MEIO DA GESTÃO ESTRATÉGICA, COM FOCO NA TRANSVERSALIDADE E INTERSETORIALIDADE DE PROGRAMAS E PROJETOS E NO ALINHAMENTO DOS MESMOS COM A ESTRATÉGIA CENTRAL} \\
   \end{longtable}
@@ -2325,7 +2119,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 57267 (antes) / 57272 (agora) @@
+@@ linha 57267 (antes) / 57258 (agora) @@
   \multicolumn{3}{l}{\textbf{UNIDADE RESPONSÁVEL: }} & 
   \multicolumn{1}{L{15cm}}{ 1501 - SECRETARIA DE ESTADO DE PLANEJAMENTO E GESTÃO } \Tstrut \\
   \multicolumn{3}{l}{\textbf{OBJETIVO DO PROGRAMA: }} & 
@@ -2334,7 +2128,7 @@
   \multicolumn{4}{l}{\textbf{OBJETIVOS DE DESENVOLVIMENTO SUSTENTÁVEL}} \\
   & \multicolumn{3}{l}{16 - PAZ, JUSTIÇA E INSTITUIÇÕES EFICAZES} \\
   & \multicolumn{3}{l}{17 - PARCERIAS E MEIOS DE IMPLEMENTAÇÃO} \\\multicolumn{4}{l}{\textbf{OBJETIVOS ESTRATÉGICOS}} \\
-@@ linha 57275 (antes) / 57280 (agora) @@
+@@ linha 57275 (antes) / 57266 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- POTENCIALIZAR A ABRANGÊNCIA E EFICÁCIA DOS SERVIÇOS COMPARTILHADOS, CENTRALIZANDO E DANDO TRANSPARÊNCIA AOS PROCESSOS DE COMPRAS, ALAVANCANDO TECNOLOGIAS DIGITAIS E AUTOMATIZANDO PROCESSOS VISANDO A MAXIMIZAÇÃO DAS SINERGIAS E OTIMIZAÇÃO DOS RECURSOS} \\
   \end{longtable}
@@ -2343,7 +2137,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 57308 (antes) / 57313 (agora) @@
+@@ linha 57308 (antes) / 57299 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{ÍNDICE DE DISPONIBILIDADE DE ELEVADORES NA CIDADE ADMINISTRATIVA  (\%)} &
   \multicolumn{1}{C{2cm}}{30/04/2025} &
@@ -2352,7 +2146,7 @@
   \multicolumn{1}{R{1.5cm}}{90} &
   \multicolumn{1}{R{1.5cm}}{91} &
   \multicolumn{1}{R{1.5cm}}{92} &
-@@ linha 57316 (antes) / 57321 (agora) @@
+@@ linha 57316 (antes) / 57307 (agora) @@
   \multicolumn{1}{L{6cm}}{ÍNDICE DE QUALIDADE DO SERVIÇO DE TRANSPORTE FRETADO DA CIDADE ADMINISTRATIVA  (\%)} &
   \multicolumn{1}{C{2cm}}{31/12/2024} &
   \multicolumn{1}{C{1.5cm}}{100} &
@@ -2381,7 +2175,7 @@
   \multicolumn{1}{R{1.5cm}}{93} &
   \multicolumn{1}{R{1.5cm}}{94} &
   \multicolumn{1}{R{1.5cm}}{95} &
-@@ linha 57595 (antes) / 57600 (agora) @@
+@@ linha 57595 (antes) / 57586 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- COORDENAR AS AÇÕES GOVERNAMENTAIS POR MEIO DA GESTÃO ESTRATÉGICA, COM FOCO NA TRANSVERSALIDADE E INTERSETORIALIDADE DE PROGRAMAS E PROJETOS E NO ALINHAMENTO DOS MESMOS COM A ESTRATÉGIA CENTRAL} \\ &  & \multicolumn{2}{J{17cm}}{- REALIZAR O PLANEJAMENTO E GESTÃO DO ORÇAMENTO PÚBLICO, TENDO COMO FOCO A MELHORIA DA QUALIDADE DO GASTO,  E SUA UTILIZAÇÃO COMO FERRAMENTA GERENCIAL} \\
   \end{longtable}
@@ -2390,7 +2184,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 57628 (antes) / 57633 (agora) @@
+@@ linha 57628 (antes) / 57619 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{ÍNDICE DE AVALIAÇÃO DO PLANEJAMENTO MINEIRO - IAPM  (\%)} &
   \multicolumn{1}{C{2cm}}{20/02/2025} &
@@ -2423,7 +2217,7 @@
   \multicolumn{1}{R{1.5cm}}{89} &
   \multicolumn{1}{R{1.5cm}}{90} &
   \multicolumn{1}{R{1.5cm}}{91} &
-@@ linha 57848 (antes) / 57853 (agora) @@
+@@ linha 57848 (antes) / 57839 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- POTENCIALIZAR A ABRANGÊNCIA E EFICÁCIA DOS SERVIÇOS COMPARTILHADOS, CENTRALIZANDO E DANDO TRANSPARÊNCIA AOS PROCESSOS DE COMPRAS, ALAVANCANDO TECNOLOGIAS DIGITAIS E AUTOMATIZANDO PROCESSOS VISANDO A MAXIMIZAÇÃO DAS SINERGIAS E OTIMIZAÇÃO DOS RECURSOS} \\
   \end{longtable}
@@ -2432,7 +2226,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 58050 (antes) / 58055 (agora) @@
+@@ linha 58050 (antes) / 58041 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- POTENCIALIZAR A ABRANGÊNCIA E EFICÁCIA DOS SERVIÇOS COMPARTILHADOS, CENTRALIZANDO E DANDO TRANSPARÊNCIA AOS PROCESSOS DE COMPRAS, ALAVANCANDO TECNOLOGIAS DIGITAIS E AUTOMATIZANDO PROCESSOS VISANDO A MAXIMIZAÇÃO DAS SINERGIAS E OTIMIZAÇÃO DOS RECURSOS} \\
   \end{longtable}
@@ -2441,7 +2235,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 58535 (antes) / 58540 (agora) @@
+@@ linha 58535 (antes) / 58526 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- CONDUZIR A IMPLEMENTAÇÃO DA SIMPLIFICAÇÃO DE PROCESSOS, DE INOVAÇÕES E TECNOLOGIAS DIGITAIS NA ADMINISTRAÇÃO PÚBLICA, FOCANDO EM OBTER UM SALTO DE QUALIDADE NOS SERVIÇOS, MAXIMIZAR AS POTENCIAIS SINERGIAS E MINIMIZAR IMPACTO FISCAL} \\
   \end{longtable}
@@ -2450,7 +2244,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 59027 (antes) / 59032 (agora) @@
+@@ linha 59027 (antes) / 59018 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- CONDUZIR A IMPLEMENTAÇÃO DA SIMPLIFICAÇÃO DE PROCESSOS, DE INOVAÇÕES E TECNOLOGIAS DIGITAIS NA ADMINISTRAÇÃO PÚBLICA, FOCANDO EM OBTER UM SALTO DE QUALIDADE NOS SERVIÇOS, MAXIMIZAR AS POTENCIAIS SINERGIAS E MINIMIZAR IMPACTO FISCAL} \\ &  & \multicolumn{2}{J{17cm}}{- COORDENAR AS AÇÕES GOVERNAMENTAIS POR MEIO DA GESTÃO ESTRATÉGICA, COM FOCO NA TRANSVERSALIDADE E INTERSETORIALIDADE DE PROGRAMAS E PROJETOS E NO ALINHAMENTO DOS MESMOS COM A ESTRATÉGIA CENTRAL} \\ &  & \multicolumn{2}{J{17cm}}{- FOMENTAR A GESTÃO DE PESSOAS BASEADA NO MÉRITO E COMPETÊNCIA, PROMOVENDO A ATRAÇÃO, SELEÇÃO, DESEMPENHO E DESENVOLVIMENTO DOS GESTORES PÚBLICOS ESTADUAIS, BEM COMO ATUAR NA MODERNIZAÇÃO DOS PROCESSOS DE PESSOAL DA ADMINISTRAÇÃO PÚBLICA ESTADUAL} \\ &  & \multicolumn{2}{J{17cm}}{- FOMENTAR E APOIAR OS ÓRGÃOS E ENTIDADES NA CAPTAÇÃO DE RECURSOS E PARCERIAS COM OUTROS PODERES, ENTES DA FEDERAÇÃO, ENTIDADES PRIVADAS E DO TERCEIRO SETOR } \\ &  & \multicolumn{2}{J{17cm}}{- POTENCIALIZAR A ABRANGÊNCIA E EFICÁCIA DOS SERVIÇOS COMPARTILHADOS, CENTRALIZANDO E DANDO TRANSPARÊNCIA AOS PROCESSOS DE COMPRAS, ALAVANCANDO TECNOLOGIAS DIGITAIS E AUTOMATIZANDO PROCESSOS VISANDO A MAXIMIZAÇÃO DAS SINERGIAS E OTIMIZAÇÃO DOS RECURSOS} \\ &  & \multicolumn{2}{J{17cm}}{- REALIZAR O PLANEJAMENTO E GESTÃO DO ORÇAMENTO PÚBLICO, TENDO COMO FOCO A MELHORIA DA QUALIDADE DO GASTO,  E SUA UTILIZAÇÃO COMO FERRAMENTA GERENCIAL} \\
   \end{longtable}
@@ -2459,7 +2253,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 78637 (antes) / 78642 (agora) @@
+@@ linha 78637 (antes) / 78628 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- RECUPERAR O EQUILÍBRIO ECONÔMICO-FINANCEIRO DO ESTADO.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- REALIZAR O PLANEJAMENTO E GESTÃO DO ORÇAMENTO PÚBLICO, TENDO COMO FOCO A MELHORIA DA QUALIDADE DO GASTO,  E SUA UTILIZAÇÃO COMO FERRAMENTA GERENCIAL} \\
   \end{longtable}
@@ -2468,7 +2262,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 78787 (antes) / 78792 (agora) @@
+@@ linha 78787 (antes) / 78778 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROPORCIONAR ACESSO A SERVIÇOS DE SAÚDE DE QUALIDADE.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- EXPANDIR O ACESSO E MELHORAR A QUALIDADE DA ATENÇÃO PRIMÁRIA, FOMENTANDO A INCORPORAÇÃO DE NOVAS TECNOLOGIAS, ESTIMULANDO A INTEGRAÇÃO DE SISTEMAS DE INFORMAÇÃO E AUTOMATIZAÇÃO DE PROCESSOS} \\ &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ATENÇÃO SECUNDÁRIA E TERCIÁRIA EXPANDINDO A OFERTA E MELHORANDO A QUALIDADE DE SERVIÇOS REGIONALIZADOS} \\
   \end{longtable}
@@ -2477,7 +2271,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 78820 (antes) / 78825 (agora) @@
+@@ linha 78820 (antes) / 78811 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{GASTO PER CAPITA COM A SAÚDE DO BENEFICIÁRIO DO IPSM (R\$ MIL POR ANO)} &
   \multicolumn{1}{C{2cm}}{16/08/2023} &
@@ -2494,7 +2288,7 @@
   \end{longtable}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 79242 (antes) / 79247 (agora) @@
+@@ linha 79242 (antes) / 79233 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROPORCIONAR ACESSO A SERVIÇOS DE SAÚDE DE QUALIDADE.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ATENÇÃO SECUNDÁRIA E TERCIÁRIA EXPANDINDO A OFERTA E MELHORANDO A QUALIDADE DE SERVIÇOS REGIONALIZADOS} \\
   \end{longtable}
@@ -2503,7 +2297,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 79861 (antes) / 79866 (agora) @@
+@@ linha 79861 (antes) / 79852 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROPORCIONAR ACESSO A SERVIÇOS DE SAÚDE DE QUALIDADE.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- EXPANDIR O ACESSO E MELHORAR A QUALIDADE DA ATENÇÃO PRIMÁRIA, FOMENTANDO A INCORPORAÇÃO DE NOVAS TECNOLOGIAS, ESTIMULANDO A INTEGRAÇÃO DE SISTEMAS DE INFORMAÇÃO E AUTOMATIZAÇÃO DE PROCESSOS} \\ &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ATENÇÃO SECUNDÁRIA E TERCIÁRIA EXPANDINDO A OFERTA E MELHORANDO A QUALIDADE DE SERVIÇOS REGIONALIZADOS} \\ &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ESTRUTURA DE GOVERNANÇA E A REGIONALIZAÇÃO DA ATENÇÃO À SAÚDE, CONSIDERANDO AS ESPECIFICIDADES REGIONAIS E A NECESSIDADE DE APERFEIÇOAR AÇÕES DE APOIO INSTITUCIONAL JUNTO AOS MUNICÍPIOS} \\ &  & \multicolumn{2}{J{17cm}}{- RECUPERAR O PODER DE GESTÃO DA SAÚDE NO ÂMBITO DA JUDICIALIZAÇÃO, BUSCANDO SOLUCIONAR, DE FORMA CÉLERE, PROBLEMAS NAS FONTES ORIGINÁRIAS DO CONFLITO} \\
   \end{longtable}
@@ -2512,7 +2306,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 79894 (antes) / 79899 (agora) @@
+@@ linha 79894 (antes) / 79885 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{ÍNDICE DE SATISFAÇÃO DOS ALUNOS (\%)} &
   \multicolumn{1}{C{2cm}}{31/12/2025} &
@@ -2521,7 +2315,7 @@
   \multicolumn{1}{R{1.5cm}}{98} &
   \multicolumn{1}{R{1.5cm}}{98} &
   \multicolumn{1}{R{1.5cm}}{98} &
-@@ linha 80107 (antes) / 80112 (agora) @@
+@@ linha 80107 (antes) / 80098 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROPORCIONAR ACESSO A SERVIÇOS DE SAÚDE DE QUALIDADE.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- EXPANDIR O ACESSO E MELHORAR A QUALIDADE DA ATENÇÃO PRIMÁRIA, FOMENTANDO A INCORPORAÇÃO DE NOVAS TECNOLOGIAS, ESTIMULANDO A INTEGRAÇÃO DE SISTEMAS DE INFORMAÇÃO E AUTOMATIZAÇÃO DE PROCESSOS} \\ &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ATENÇÃO SECUNDÁRIA E TERCIÁRIA EXPANDINDO A OFERTA E MELHORANDO A QUALIDADE DE SERVIÇOS REGIONALIZADOS} \\
   \end{longtable}
@@ -2530,7 +2324,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 80140 (antes) / 80145 (agora) @@
+@@ linha 80140 (antes) / 80131 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{ÍNDICE DE COBERTURA EM CONSULTA MÉDICA (CONSULTA REALIZADA/BENEFICIÁRIO)} &
   \multicolumn{1}{C{2cm}}{31/12/2025} &
@@ -2559,7 +2353,7 @@
   \multicolumn{1}{R{1.5cm}}{20} &
   \multicolumn{1}{R{1.5cm}}{20} &
   \multicolumn{1}{R{1.5cm}}{20} &
-@@ linha 80886 (antes) / 80891 (agora) @@
+@@ linha 80886 (antes) / 80877 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROPORCIONAR ACESSO A SERVIÇOS DE SAÚDE DE QUALIDADE.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ESTRUTURA DE GOVERNANÇA E A REGIONALIZAÇÃO DA ATENÇÃO À SAÚDE, CONSIDERANDO AS ESPECIFICIDADES REGIONAIS E A NECESSIDADE DE APERFEIÇOAR AÇÕES DE APOIO INSTITUCIONAL JUNTO AOS MUNICÍPIOS} \\
   \end{longtable}
@@ -2568,7 +2362,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 81030 (antes) / 81035 (agora) @@
+@@ linha 81030 (antes) / 81021 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROPORCIONAR ACESSO A SERVIÇOS DE SAÚDE DE QUALIDADE.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ATENÇÃO SECUNDÁRIA E TERCIÁRIA EXPANDINDO A OFERTA E MELHORANDO A QUALIDADE DE SERVIÇOS REGIONALIZADOS} \\ &  & \multicolumn{2}{J{17cm}}{- GARANTIR A INTEGRALIDADE DAS AÇÕES E DOS SERVIÇOS DE ACORDO COM A REGIONALIZAÇÃO E A HIERARQUIZAÇÃO DO ATENDIMENTO, ADEQUANDO-OS ÀS DIVERSAS REALIDADES EPIDEMIOLÓGICAS DO ESTADO} \\ &  & \multicolumn{2}{J{17cm}}{- PROMOVER A READEQUAÇÃO DOS HOSPITAIS DE PEQUENO PORTE DE ACORDO COM A ESTRUTURA FUNCIONAL E A VOCAÇÃO DE CADA UM E AS NECESSIDADES SANITÁRIAS DE CADA REGIÃO, GARANTINDO A PRESTAÇÃO DE PRONTO ATENDIMENTO, COM VISTAS A FORTALECER E AUMENTAR A RESOLUTIVIDADE DA POLÍTICA HOSPITALAR NO ESTADO} \\ &  & \multicolumn{2}{J{17cm}}{- RECUPERAR O PODER DE GESTÃO DA SAÚDE NO ÂMBITO DA JUDICIALIZAÇÃO, BUSCANDO SOLUCIONAR, DE FORMA CÉLERE, PROBLEMAS NAS FONTES ORIGINÁRIAS DO CONFLITO} \\ &  & \multicolumn{2}{J{17cm}}{- UNIVERSALIZAR A ASSISTÊNCIA, GARANTINDO ÀS POPULAÇÕES URBANA E RURAL IGUALDADE NO ACESSO A TODOS OS NÍVEIS DE ATENÇÃO DOS SERVIÇOS DE SAÚDE} \\
   \end{longtable}
@@ -2577,7 +2371,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 81063 (antes) / 81068 (agora) @@
+@@ linha 81063 (antes) / 81054 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{RAZÃO DE MORTALIDADE MATERNA (1/100.000)} &
   \multicolumn{1}{C{2cm}}{31/12/2025} &
@@ -2602,7 +2396,7 @@
   \multicolumn{1}{R{1.5cm}}{69} &
   \multicolumn{1}{R{1.5cm}}{69} &
   \multicolumn{1}{R{1.5cm}}{69} &
-@@ linha 81409 (antes) / 81414 (agora) @@
+@@ linha 81409 (antes) / 81400 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- EXPANDIR O ACESSO E MELHORAR A QUALIDADE DA ATENÇÃO PRIMÁRIA, FOMENTANDO A INCORPORAÇÃO DE NOVAS TECNOLOGIAS, ESTIMULANDO A INTEGRAÇÃO DE SISTEMAS DE INFORMAÇÃO E AUTOMATIZAÇÃO DE PROCESSOS} \\ &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ESTRUTURA DE GOVERNANÇA E A REGIONALIZAÇÃO DA ATENÇÃO À SAÚDE, CONSIDERANDO AS ESPECIFICIDADES REGIONAIS E A NECESSIDADE DE APERFEIÇOAR AÇÕES DE APOIO INSTITUCIONAL JUNTO AOS MUNICÍPIOS} \\
   \end{longtable}
@@ -2611,7 +2405,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 81835 (antes) / 81840 (agora) @@
+@@ linha 81835 (antes) / 81826 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROPORCIONAR ACESSO A SERVIÇOS DE SAÚDE DE QUALIDADE.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- EXPANDIR O ACESSO E MELHORAR A QUALIDADE DA ATENÇÃO PRIMÁRIA, FOMENTANDO A INCORPORAÇÃO DE NOVAS TECNOLOGIAS, ESTIMULANDO A INTEGRAÇÃO DE SISTEMAS DE INFORMAÇÃO E AUTOMATIZAÇÃO DE PROCESSOS} \\
   \end{longtable}
@@ -2620,7 +2414,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 81868 (antes) / 81873 (agora) @@
+@@ linha 81868 (antes) / 81859 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{PERCENTUAL DE INTERNAÇÕES POR CONDIÇÕES SENSÍVEIS À ATENÇÃO PRIMÁRIA (\%)} &
   \multicolumn{1}{C{2cm}}{31/12/2025} &
@@ -2637,7 +2431,7 @@
   \end{longtable}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 82213 (antes) / 82218 (agora) @@
+@@ linha 82213 (antes) / 82204 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROPORCIONAR ACESSO A SERVIÇOS DE SAÚDE DE QUALIDADE.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ATENÇÃO SECUNDÁRIA E TERCIÁRIA EXPANDINDO A OFERTA E MELHORANDO A QUALIDADE DE SERVIÇOS REGIONALIZADOS} \\ &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ESTRUTURA DE GOVERNANÇA E A REGIONALIZAÇÃO DA ATENÇÃO À SAÚDE, CONSIDERANDO AS ESPECIFICIDADES REGIONAIS E A NECESSIDADE DE APERFEIÇOAR AÇÕES DE APOIO INSTITUCIONAL JUNTO AOS MUNICÍPIOS} \\ &  & \multicolumn{2}{J{17cm}}{- UNIVERSALIZAR A ASSISTÊNCIA, GARANTINDO ÀS POPULAÇÕES URBANA E RURAL IGUALDADE NO ACESSO A TODOS OS NÍVEIS DE ATENÇÃO DOS SERVIÇOS DE SAÚDE} \\
   \end{longtable}
@@ -2646,7 +2440,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 82246 (antes) / 82251 (agora) @@
+@@ linha 82246 (antes) / 82237 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{PERCENTUAL DE CONSULTAS, EXAMES E/OU PROCEDIMENTOS DAS LINHAS DE CUIDADO PRIORITÁRIAS REALIZADOS NA ATENÇÃO AMBULATORIAL ESPECIALIZADA (PERCENTUAL)} &
   \multicolumn{1}{C{2cm}}{31/12/2025} &
@@ -2655,7 +2449,7 @@
   \multicolumn{1}{R{1.5cm}}{85} &
   \multicolumn{1}{R{1.5cm}}{85} &
   \multicolumn{1}{R{1.5cm}}{85} &
-@@ linha 82926 (antes) / 82931 (agora) @@
+@@ linha 82926 (antes) / 82917 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROPORCIONAR ACESSO A SERVIÇOS DE SAÚDE DE QUALIDADE.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ATENÇÃO SECUNDÁRIA E TERCIÁRIA EXPANDINDO A OFERTA E MELHORANDO A QUALIDADE DE SERVIÇOS REGIONALIZADOS} \\ &  & \multicolumn{2}{J{17cm}}{- GARANTIR A INTEGRALIDADE DAS AÇÕES E DOS SERVIÇOS DE ACORDO COM A REGIONALIZAÇÃO E A HIERARQUIZAÇÃO DO ATENDIMENTO, ADEQUANDO-OS ÀS DIVERSAS REALIDADES EPIDEMIOLÓGICAS DO ESTADO} \\ &  & \multicolumn{2}{J{17cm}}{- RECUPERAR O PODER DE GESTÃO DA SAÚDE NO ÂMBITO DA JUDICIALIZAÇÃO, BUSCANDO SOLUCIONAR, DE FORMA CÉLERE, PROBLEMAS NAS FONTES ORIGINÁRIAS DO CONFLITO} \\ &  & \multicolumn{2}{J{17cm}}{- UNIVERSALIZAR A ASSISTÊNCIA, GARANTINDO ÀS POPULAÇÕES URBANA E RURAL IGUALDADE NO ACESSO A TODOS OS NÍVEIS DE ATENÇÃO DOS SERVIÇOS DE SAÚDE} \\
   \end{longtable}
@@ -2664,7 +2458,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 83439 (antes) / 83444 (agora) @@
+@@ linha 83439 (antes) / 83430 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- EXPANDIR O ACESSO E MELHORAR A QUALIDADE DA ATENÇÃO PRIMÁRIA, FOMENTANDO A INCORPORAÇÃO DE NOVAS TECNOLOGIAS, ESTIMULANDO A INTEGRAÇÃO DE SISTEMAS DE INFORMAÇÃO E AUTOMATIZAÇÃO DE PROCESSOS} \\ &  & \multicolumn{2}{J{17cm}}{- GARANTIR A INTEGRALIDADE DAS AÇÕES E DOS SERVIÇOS DE ACORDO COM A REGIONALIZAÇÃO E A HIERARQUIZAÇÃO DO ATENDIMENTO, ADEQUANDO-OS ÀS DIVERSAS REALIDADES EPIDEMIOLÓGICAS DO ESTADO} \\
   \end{longtable}
@@ -2673,7 +2467,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 83472 (antes) / 83477 (agora) @@
+@@ linha 83472 (antes) / 83463 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{PERCENTUAL DE CASOS DE DOENÇAS DE NOTIFICAÇÃO COMPULSÓRIA (DNC) DIGITADOS NO SINAN COM ENCERRAMENTO OPORTUNO DA INVESTIGAÇÃO (\%)} &
   \multicolumn{1}{C{2cm}}{28/07/2023} &
@@ -2682,7 +2476,7 @@
   \multicolumn{1}{R{1.5cm}}{89} &
   \multicolumn{1}{R{1.5cm}}{90} &
   \multicolumn{1}{R{1.5cm}}{90} &
-@@ linha 84018 (antes) / 84023 (agora) @@
+@@ linha 84018 (antes) / 84009 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROPORCIONAR ACESSO A SERVIÇOS DE SAÚDE DE QUALIDADE.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- EXPANDIR O ACESSO E MELHORAR A QUALIDADE DA ATENÇÃO PRIMÁRIA, FOMENTANDO A INCORPORAÇÃO DE NOVAS TECNOLOGIAS, ESTIMULANDO A INTEGRAÇÃO DE SISTEMAS DE INFORMAÇÃO E AUTOMATIZAÇÃO DE PROCESSOS} \\ &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ESTRUTURA DE GOVERNANÇA E A REGIONALIZAÇÃO DA ATENÇÃO À SAÚDE, CONSIDERANDO AS ESPECIFICIDADES REGIONAIS E A NECESSIDADE DE APERFEIÇOAR AÇÕES DE APOIO INSTITUCIONAL JUNTO AOS MUNICÍPIOS} \\ &  & \multicolumn{2}{J{17cm}}{- GARANTIR A INTEGRALIDADE DAS AÇÕES E DOS SERVIÇOS DE ACORDO COM A REGIONALIZAÇÃO E A HIERARQUIZAÇÃO DO ATENDIMENTO, ADEQUANDO-OS ÀS DIVERSAS REALIDADES EPIDEMIOLÓGICAS DO ESTADO} \\
   \end{longtable}
@@ -2691,7 +2485,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 84257 (antes) / 84262 (agora) @@
+@@ linha 84257 (antes) / 84248 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROPORCIONAR ACESSO A SERVIÇOS DE SAÚDE DE QUALIDADE.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ATENÇÃO SECUNDÁRIA E TERCIÁRIA EXPANDINDO A OFERTA E MELHORANDO A QUALIDADE DE SERVIÇOS REGIONALIZADOS} \\
   \end{longtable}
@@ -2700,7 +2494,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 84752 (antes) / 84757 (agora) @@
+@@ linha 84752 (antes) / 84743 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROPORCIONAR ACESSO A SERVIÇOS DE SAÚDE DE QUALIDADE.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- EXPANDIR O ACESSO E MELHORAR A QUALIDADE DA ATENÇÃO PRIMÁRIA, FOMENTANDO A INCORPORAÇÃO DE NOVAS TECNOLOGIAS, ESTIMULANDO A INTEGRAÇÃO DE SISTEMAS DE INFORMAÇÃO E AUTOMATIZAÇÃO DE PROCESSOS} \\ &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ATENÇÃO SECUNDÁRIA E TERCIÁRIA EXPANDINDO A OFERTA E MELHORANDO A QUALIDADE DE SERVIÇOS REGIONALIZADOS} \\
   \end{longtable}
@@ -2709,7 +2503,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 84785 (antes) / 84790 (agora) @@
+@@ linha 84785 (antes) / 84776 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{ÍNDICE DE REAPROVEITAMENTO DE CONSULTAS - GECEM     (PERCENTUAL)} &
   \multicolumn{1}{C{2cm}}{30/06/2026} &
@@ -2734,7 +2528,7 @@
   \multicolumn{1}{L{6cm}}{MÉDIA MENSAL DE CIRURGIAS REALIZADAS - HGIP         (CIRURGIAS/MÊS)} &
   \multicolumn{1}{C{2cm}}{30/06/2026} &
   \multicolumn{1}{C{1.5cm}}{495} &
-@@ linha 84813 (antes) / 84818 (agora) @@
+@@ linha 84813 (antes) / 84804 (agora) @@
   \multicolumn{1}{R{1.5cm}}{11.917}  \\
   \multicolumn{1}{L{6cm}}{TAXA DE MORTALIDADE INSTITUCIONAL - HGIP     (PERCENTUAL)} &
   \multicolumn{1}{C{2cm}}{30/06/2026} &
@@ -2771,7 +2565,7 @@
   \end{longtable}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 85092 (antes) / 85097 (agora) @@
+@@ linha 85092 (antes) / 85083 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- REDUZIR A VULNERABILIDADE SOCIAL PROMOVENDO O ACESSO A DIREITOS E A TRAJETÓRIA PARA AUTONOMIA.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- EXPANDIR O ACESSO E MELHORAR A QUALIDADE DA ATENÇÃO PRIMÁRIA, FOMENTANDO A INCORPORAÇÃO DE NOVAS TECNOLOGIAS, ESTIMULANDO A INTEGRAÇÃO DE SISTEMAS DE INFORMAÇÃO E AUTOMATIZAÇÃO DE PROCESSOS} \\ &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ATENÇÃO SECUNDÁRIA E TERCIÁRIA EXPANDINDO A OFERTA E MELHORANDO A QUALIDADE DE SERVIÇOS REGIONALIZADOS} \\
   \end{longtable}
@@ -2780,7 +2574,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 85549 (antes) / 85554 (agora) @@
+@@ linha 85549 (antes) / 85540 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ATENÇÃO SECUNDÁRIA E TERCIÁRIA EXPANDINDO A OFERTA E MELHORANDO A QUALIDADE DE SERVIÇOS REGIONALIZADOS} \\
   \end{longtable}
@@ -2789,7 +2583,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 85695 (antes) / 85700 (agora) @@
+@@ linha 85695 (antes) / 85686 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ATENÇÃO SECUNDÁRIA E TERCIÁRIA EXPANDINDO A OFERTA E MELHORANDO A QUALIDADE DE SERVIÇOS REGIONALIZADOS} \\
   \end{longtable}
@@ -2798,7 +2592,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 85840 (antes) / 85845 (agora) @@
+@@ linha 85840 (antes) / 85831 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROPORCIONAR ACESSO A SERVIÇOS DE SAÚDE DE QUALIDADE.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ATENÇÃO SECUNDÁRIA E TERCIÁRIA EXPANDINDO A OFERTA E MELHORANDO A QUALIDADE DE SERVIÇOS REGIONALIZADOS} \\
   \end{longtable}
@@ -2807,7 +2601,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 85986 (antes) / 85991 (agora) @@
+@@ linha 85986 (antes) / 85977 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ATENÇÃO SECUNDÁRIA E TERCIÁRIA EXPANDINDO A OFERTA E MELHORANDO A QUALIDADE DE SERVIÇOS REGIONALIZADOS} \\
   \end{longtable}
@@ -2816,7 +2610,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 86188 (antes) / 86193 (agora) @@
+@@ linha 86188 (antes) / 86179 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- PROPORCIONAR ACESSO A SERVIÇOS DE SAÚDE DE QUALIDADE.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ATENÇÃO SECUNDÁRIA E TERCIÁRIA EXPANDINDO A OFERTA E MELHORANDO A QUALIDADE DE SERVIÇOS REGIONALIZADOS} \\
   \end{longtable}
@@ -2825,7 +2619,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 86804 (antes) / 86809 (agora) @@
+@@ linha 86804 (antes) / 86795 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- INCREMENTAR AS AÇÕES DE PREVENÇÃO SOCIAL À CRIMINALIDADE, INVESTIR NA APROXIMAÇÃO COM A SOCIEDADE E APRIMORAR A COMUNICAÇÃO SOBRE AS VARIAÇÕES NOS ÍNDICES DE SEGURANÇA PÚBLICA E SEUS IMPACTOS} \\
   \end{longtable}
@@ -2834,7 +2628,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 87224 (antes) / 87229 (agora) @@
+@@ linha 87224 (antes) / 87215 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- REDUZIR A VULNERABILIDADE SOCIAL PROMOVENDO O ACESSO A DIREITOS E A TRAJETÓRIA PARA AUTONOMIA.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- INCREMENTAR AS AÇÕES DE PREVENÇÃO SOCIAL À CRIMINALIDADE, INVESTIR NA APROXIMAÇÃO COM A SOCIEDADE E APRIMORAR A COMUNICAÇÃO SOBRE AS VARIAÇÕES NOS ÍNDICES DE SEGURANÇA PÚBLICA E SEUS IMPACTOS} \\
   \end{longtable}
@@ -2843,7 +2637,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 87368 (antes) / 87373 (agora) @@
+@@ linha 87368 (antes) / 87359 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- AUMENTAR A SEGURANÇA E A SENSAÇÃO DE SEGURANÇA.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- AVALIAR A DISTRIBUIÇÃO DAS FORÇAS DE SEGURANÇA E PROTEÇÃO PÚBLICAS, BUSCAR A OTIMIZAÇÃO EM LOCALIZAÇÃO, INFRAESTRUTURA E RECURSOS, E CONTINUAR A AMPLIAÇÃO DA COBERTURA DA ATUAÇÃO DO CORPO DE BOMBEIROS MILITAR DE MINAS GERAIS} \\ &  & \multicolumn{2}{J{17cm}}{- BUSCAR MEIOS ALTERNATIVOS PARA MODERNIZAR A POLÍCIA CIVIL, VISANDO A AMPLIAR SUA FORMAÇÃO, SUA CAPACIDADE DE TRABALHO, DE IDENTIFICAÇÃO E ESCLARECIMENTO DE CRIMES E SUA ARTICULAÇÃO COM OUTROS ÓRGÃOS E COM A ESFERA FEDERAL, EM ESPECIAL NOS TEMAS RELACIONADOS AO CRIME ORGANIZADO, TRÁFICO DE DROGAS E COMBATE A CORRUPÇÃO} \\ &  & \multicolumn{2}{J{17cm}}{- CONTRIBUIR PARA A REDUÇÃO DA CRIMINALIDADE NO ESTADO DE MINAS GERAIS, CONSOLIDANDO NOVAS INICIATIVAS E AS DEMAIS EM CURSO DA POLÍCIA MILITAR, POLÍCIA CIVIL E SECRETARIA DE ESTADO DE JUSTIÇA E SEGURANÇA PÚBLICA} \\ &  & \multicolumn{2}{J{17cm}}{- DESARTICULAR A LÓGICA DO CICLO VICIOSO DA CRIMINALIDADE, FORTALECENDO OS SISTEMAS SOCIOEDUCATIVO E PRISIONAL COM SOLUÇÕES ALTERNATIVAS, GARANTINDO SAÚDE, EDUCAÇÃO E TRABALHO AO INTERNO E AO DETENTO, VISANDO À SUA REINTEGRAÇÃO SOCIAL} \\ &  & \multicolumn{2}{J{17cm}}{- DESENVOLVER MATURIDADE INSTITUCIONAL COLETIVA ENTRE OS ÓRGÃOS DE SEGURANÇA E PROTEÇÃO PÚBLICAS, VISANDO À INTEGRAÇÃO DO PLANEJAMENTO, DAS METAS, DO MONITORAMENTO E DAS AÇÕES, ALÉM DE REFINAR A INTERLOCUÇÃO ENTRE ESSES ÓRGÃOS E OS DEMAIS COMPONENTES DO SISTEMA DE JUSTIÇA CRIMINAL} \\ &  & \multicolumn{2}{J{17cm}}{- FOCAR NA DESBUROCRATIZAÇÃO E NA AMPLIAÇÃO DO USO DAS TECNOLOGIAS DIGITAIS PARA MELHORAR A INFRAESTRUTURA, A FORMAÇÃO, A DISTRIBUIÇÃO DOS RECURSOS E AS ATIVIDADES DAS FORÇAS DE SEGURANÇA} \\ &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ATIVIDADE CORRECIONAL NO QUE TANGE À SUPERVISÃO, AO CONTROLE DE QUALIDADE E À ORIENTAÇÃO REALIZADA PELAS CORREGEDORIAS DOS ÓRGÃOS DE SEGURANÇA PÚBLICA E PELAS OUVIDORIAS} \\ &  & \multicolumn{2}{J{17cm}}{- INCREMENTAR AS AÇÕES DE PREVENÇÃO SOCIAL À CRIMINALIDADE, INVESTIR NA APROXIMAÇÃO COM A SOCIEDADE E APRIMORAR A COMUNICAÇÃO SOBRE AS VARIAÇÕES NOS ÍNDICES DE SEGURANÇA PÚBLICA E SEUS IMPACTOS} \\ &  & \multicolumn{2}{J{17cm}}{- INVESTIR EM INTELIGÊNCIA DE SEGURANÇA PÚBLICA, PROMOVENDO CENTRALIDADE E INTEGRAÇÃO DOS SISTEMAS DE INFORMAÇÃO EXISTENTES, ASSIM COMO AMPLIANDO AS HABILIDADES DAS ÁREAS DE ESTATÍSTICA E ANÁLISE CRIMINAL} \\
   \end{longtable}
@@ -2852,7 +2646,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 88526 (antes) / 88531 (agora) @@
+@@ linha 88526 (antes) / 88517 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- AUMENTAR A SEGURANÇA E A SENSAÇÃO DE SEGURANÇA.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- INCREMENTAR AS AÇÕES DE PREVENÇÃO SOCIAL À CRIMINALIDADE, INVESTIR NA APROXIMAÇÃO COM A SOCIEDADE E APRIMORAR A COMUNICAÇÃO SOBRE AS VARIAÇÕES NOS ÍNDICES DE SEGURANÇA PÚBLICA E SEUS IMPACTOS} \\
   \end{longtable}
@@ -2861,7 +2655,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 88882 (antes) / 88887 (agora) @@
+@@ linha 88882 (antes) / 88873 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- AUMENTAR A SEGURANÇA E A SENSAÇÃO DE SEGURANÇA.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- AVALIAR A DISTRIBUIÇÃO DAS FORÇAS DE SEGURANÇA E PROTEÇÃO PÚBLICAS, BUSCAR A OTIMIZAÇÃO EM LOCALIZAÇÃO, INFRAESTRUTURA E RECURSOS, E CONTINUAR A AMPLIAÇÃO DA COBERTURA DA ATUAÇÃO DO CORPO DE BOMBEIROS MILITAR DE MINAS GERAIS} \\ &  & \multicolumn{2}{J{17cm}}{- BUSCAR MEIOS ALTERNATIVOS PARA MODERNIZAR A POLÍCIA CIVIL, VISANDO A AMPLIAR SUA FORMAÇÃO, SUA CAPACIDADE DE TRABALHO, DE IDENTIFICAÇÃO E ESCLARECIMENTO DE CRIMES E SUA ARTICULAÇÃO COM OUTROS ÓRGÃOS E COM A ESFERA FEDERAL, EM ESPECIAL NOS TEMAS RELACIONADOS AO CRIME ORGANIZADO, TRÁFICO DE DROGAS E COMBATE A CORRUPÇÃO} \\ &  & \multicolumn{2}{J{17cm}}{- CONTRIBUIR PARA A REDUÇÃO DA CRIMINALIDADE NO ESTADO DE MINAS GERAIS, CONSOLIDANDO NOVAS INICIATIVAS E AS DEMAIS EM CURSO DA POLÍCIA MILITAR, POLÍCIA CIVIL E SECRETARIA DE ESTADO DE JUSTIÇA E SEGURANÇA PÚBLICA} \\ &  & \multicolumn{2}{J{17cm}}{- DESARTICULAR A LÓGICA DO CICLO VICIOSO DA CRIMINALIDADE, FORTALECENDO OS SISTEMAS SOCIOEDUCATIVO E PRISIONAL COM SOLUÇÕES ALTERNATIVAS, GARANTINDO SAÚDE, EDUCAÇÃO E TRABALHO AO INTERNO E AO DETENTO, VISANDO À SUA REINTEGRAÇÃO SOCIAL} \\ &  & \multicolumn{2}{J{17cm}}{- DESENVOLVER MATURIDADE INSTITUCIONAL COLETIVA ENTRE OS ÓRGÃOS DE SEGURANÇA E PROTEÇÃO PÚBLICAS, VISANDO À INTEGRAÇÃO DO PLANEJAMENTO, DAS METAS, DO MONITORAMENTO E DAS AÇÕES, ALÉM DE REFINAR A INTERLOCUÇÃO ENTRE ESSES ÓRGÃOS E OS DEMAIS COMPONENTES DO SISTEMA DE JUSTIÇA CRIMINAL} \\ &  & \multicolumn{2}{J{17cm}}{- FOCAR NA DESBUROCRATIZAÇÃO E NA AMPLIAÇÃO DO USO DAS TECNOLOGIAS DIGITAIS PARA MELHORAR A INFRAESTRUTURA, A FORMAÇÃO, A DISTRIBUIÇÃO DOS RECURSOS E AS ATIVIDADES DAS FORÇAS DE SEGURANÇA} \\ &  & \multicolumn{2}{J{17cm}}{- FORTALECER A ATIVIDADE CORRECIONAL NO QUE TANGE À SUPERVISÃO, AO CONTROLE DE QUALIDADE E À ORIENTAÇÃO REALIZADA PELAS CORREGEDORIAS DOS ÓRGÃOS DE SEGURANÇA PÚBLICA E PELAS OUVIDORIAS} \\ &  & \multicolumn{2}{J{17cm}}{- INCREMENTAR AS AÇÕES DE PREVENÇÃO SOCIAL À CRIMINALIDADE, INVESTIR NA APROXIMAÇÃO COM A SOCIEDADE E APRIMORAR A COMUNICAÇÃO SOBRE AS VARIAÇÕES NOS ÍNDICES DE SEGURANÇA PÚBLICA E SEUS IMPACTOS} \\ &  & \multicolumn{2}{J{17cm}}{- INVESTIR EM INTELIGÊNCIA DE SEGURANÇA PÚBLICA, PROMOVENDO CENTRALIDADE E INTEGRAÇÃO DOS SISTEMAS DE INFORMAÇÃO EXISTENTES, ASSIM COMO AMPLIANDO AS HABILIDADES DAS ÁREAS DE ESTATÍSTICA E ANÁLISE CRIMINAL} \\
   \end{longtable}
@@ -2870,7 +2664,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 89253 (antes) / 89258 (agora) @@
+@@ linha 89253 (antes) / 89244 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- AUMENTAR A SEGURANÇA E A SENSAÇÃO DE SEGURANÇA.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- AVALIAR A DISTRIBUIÇÃO DAS FORÇAS DE SEGURANÇA E PROTEÇÃO PÚBLICAS, BUSCAR A OTIMIZAÇÃO EM LOCALIZAÇÃO, INFRAESTRUTURA E RECURSOS, E CONTINUAR A AMPLIAÇÃO DA COBERTURA DA ATUAÇÃO DO CORPO DE BOMBEIROS MILITAR DE MINAS GERAIS} \\ &  & \multicolumn{2}{J{17cm}}{- OTIMIZAR VISTORIAS REALIZADAS PELO CORPO DE BOMBEIROS MILITAR DE MINAS GERAIS EM ESTABELECIMENTOS DE USO COLETIVO, ASSEGURANDO TRANSPARÊNCIA E CELERIDADE NESSES PROCEDIMENTOS, INICIANDO GESTÃO POR METAS E SOLUÇÕES ALTERNATIVAS, E DISSEMINAR A CULTURA DE PREVENÇÃO DE INCÊNDIOS E DE OUTROS DESASTRES} \\
   \end{longtable}
@@ -2879,7 +2673,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 90470 (antes) / 90475 (agora) @@
+@@ linha 90470 (antes) / 90461 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- AUMENTAR A SEGURANÇA E A SENSAÇÃO DE SEGURANÇA.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- CONTRIBUIR PARA A REDUÇÃO DA CRIMINALIDADE NO ESTADO DE MINAS GERAIS, CONSOLIDANDO NOVAS INICIATIVAS E AS DEMAIS EM CURSO DA POLÍCIA MILITAR, POLÍCIA CIVIL E SECRETARIA DE ESTADO DE JUSTIÇA E SEGURANÇA PÚBLICA} \\ &  & \multicolumn{2}{J{17cm}}{- DESARTICULAR A LÓGICA DO CICLO VICIOSO DA CRIMINALIDADE, FORTALECENDO OS SISTEMAS SOCIOEDUCATIVO E PRISIONAL COM SOLUÇÕES ALTERNATIVAS, GARANTINDO SAÚDE, EDUCAÇÃO E TRABALHO AO INTERNO E AO DETENTO, VISANDO À SUA REINTEGRAÇÃO SOCIAL} \\
   \end{longtable}
@@ -2888,7 +2682,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 90614 (antes) / 90619 (agora) @@
+@@ linha 90614 (antes) / 90605 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- AUMENTAR A SEGURANÇA E A SENSAÇÃO DE SEGURANÇA.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- CONTRIBUIR PARA A REDUÇÃO DA CRIMINALIDADE NO ESTADO DE MINAS GERAIS, CONSOLIDANDO NOVAS INICIATIVAS E AS DEMAIS EM CURSO DA POLÍCIA MILITAR, POLÍCIA CIVIL E SECRETARIA DE ESTADO DE JUSTIÇA E SEGURANÇA PÚBLICA} \\ &  & \multicolumn{2}{J{17cm}}{- INCREMENTAR AS AÇÕES DE PREVENÇÃO SOCIAL À CRIMINALIDADE, INVESTIR NA APROXIMAÇÃO COM A SOCIEDADE E APRIMORAR A COMUNICAÇÃO SOBRE AS VARIAÇÕES NOS ÍNDICES DE SEGURANÇA PÚBLICA E SEUS IMPACTOS} \\
   \end{longtable}
@@ -2897,7 +2691,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 90668 (antes) / 90673 (agora) @@
+@@ linha 90668 (antes) / 90659 (agora) @@
   \multicolumn{1}{R{1.5cm}}{400}  \\
   \multicolumn{1}{L{6cm}}{PERCENTUAL DE ADESÃO DOS EGRESSOS ATENDIDOS AO PRESP (\%)} &
   \multicolumn{1}{C{2cm}}{30/06/2025} &
@@ -2923,7 +2717,7 @@
   \end{longtable}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 90881 (antes) / 90886 (agora) @@
+@@ linha 90881 (antes) / 90872 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- AUMENTAR A SEGURANÇA E A SENSAÇÃO DE SEGURANÇA.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- DESARTICULAR A LÓGICA DO CICLO VICIOSO DA CRIMINALIDADE, FORTALECENDO OS SISTEMAS SOCIOEDUCATIVO E PRISIONAL COM SOLUÇÕES ALTERNATIVAS, GARANTINDO SAÚDE, EDUCAÇÃO E TRABALHO AO INTERNO E AO DETENTO, VISANDO À SUA REINTEGRAÇÃO SOCIAL} \\ &  & \multicolumn{2}{J{17cm}}{- FOCAR NA DESBUROCRATIZAÇÃO E NA AMPLIAÇÃO DO USO DAS TECNOLOGIAS DIGITAIS PARA MELHORAR A INFRAESTRUTURA, A FORMAÇÃO, A DISTRIBUIÇÃO DOS RECURSOS E AS ATIVIDADES DAS FORÇAS DE SEGURANÇA} \\
   \end{longtable}
@@ -2932,7 +2726,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 90914 (antes) / 90919 (agora) @@
+@@ linha 90914 (antes) / 90905 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{NÚMERO DE INDIVÍDUOS PRIVADOS DE LIBERDADE CUSTODIADOS EM CUSTÓDIAS ALTERNATIVAS (APAC E CURAR) POR VAGAS DISPONÍVEIS EM CUSTÓDIAS ALTERNATIVAS (APAC E CURAR) (TAXA DE OCUPAÇÃO)} &
   \multicolumn{1}{C{2cm}}{17/07/2026} &
@@ -2949,7 +2743,7 @@
   \end{longtable}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 91471 (antes) / 91476 (agora) @@
+@@ linha 91471 (antes) / 91462 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- AUMENTAR A SEGURANÇA E A SENSAÇÃO DE SEGURANÇA.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- AVALIAR A DISTRIBUIÇÃO DAS FORÇAS DE SEGURANÇA E PROTEÇÃO PÚBLICAS, BUSCAR A OTIMIZAÇÃO EM LOCALIZAÇÃO, INFRAESTRUTURA E RECURSOS, E CONTINUAR A AMPLIAÇÃO DA COBERTURA DA ATUAÇÃO DO CORPO DE BOMBEIROS MILITAR DE MINAS GERAIS} \\ &  & \multicolumn{2}{J{17cm}}{- CONTRIBUIR PARA A REDUÇÃO DA CRIMINALIDADE NO ESTADO DE MINAS GERAIS, CONSOLIDANDO NOVAS INICIATIVAS E AS DEMAIS EM CURSO DA POLÍCIA MILITAR, POLÍCIA CIVIL E SECRETARIA DE ESTADO DE JUSTIÇA E SEGURANÇA PÚBLICA} \\ &  & \multicolumn{2}{J{17cm}}{- DESENVOLVER MATURIDADE INSTITUCIONAL COLETIVA ENTRE OS ÓRGÃOS DE SEGURANÇA E PROTEÇÃO PÚBLICAS, VISANDO À INTEGRAÇÃO DO PLANEJAMENTO, DAS METAS, DO MONITORAMENTO E DAS AÇÕES, ALÉM DE REFINAR A INTERLOCUÇÃO ENTRE ESSES ÓRGÃOS E OS DEMAIS COMPONENTES DO SISTEMA DE JUSTIÇA CRIMINAL} \\ &  & \multicolumn{2}{J{17cm}}{- FOCAR NA DESBUROCRATIZAÇÃO E NA AMPLIAÇÃO DO USO DAS TECNOLOGIAS DIGITAIS PARA MELHORAR A INFRAESTRUTURA, A FORMAÇÃO, A DISTRIBUIÇÃO DOS RECURSOS E AS ATIVIDADES DAS FORÇAS DE SEGURANÇA} \\ &  & \multicolumn{2}{J{17cm}}{- INCREMENTAR AS AÇÕES DE PREVENÇÃO SOCIAL À CRIMINALIDADE, INVESTIR NA APROXIMAÇÃO COM A SOCIEDADE E APRIMORAR A COMUNICAÇÃO SOBRE AS VARIAÇÕES NOS ÍNDICES DE SEGURANÇA PÚBLICA E SEUS IMPACTOS} \\ &  & \multicolumn{2}{J{17cm}}{- INVESTIR EM INTELIGÊNCIA DE SEGURANÇA PÚBLICA, PROMOVENDO CENTRALIDADE E INTEGRAÇÃO DOS SISTEMAS DE INFORMAÇÃO EXISTENTES, ASSIM COMO AMPLIANDO AS HABILIDADES DAS ÁREAS DE ESTATÍSTICA E ANÁLISE CRIMINAL} \\
   \end{longtable}
@@ -2958,7 +2752,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 91511 (antes) / 91516 (agora) @@
+@@ linha 91511 (antes) / 91502 (agora) @@
   \multicolumn{1}{R{1.5cm}}{80}  \\
   \multicolumn{1}{L{6cm}}{ÍNDICE DE SATISFAÇÃO DOS DISCENTES COM OS CURSOS OFERECIDOS PELA ACADEMIA ESTADUAL DE SEGURANÇA PÚBLICA (PERCENTUAL \%                  )} &
   \multicolumn{1}{C{2cm}}{16/07/2026} &
@@ -2975,7 +2769,7 @@
   \multicolumn{1}{R{1.5cm}}{90} &
   \multicolumn{1}{R{1.5cm}}{90} &
   \multicolumn{1}{R{1.5cm}}{90} &
-@@ linha 92022 (antes) / 92027 (agora) @@
+@@ linha 92022 (antes) / 92013 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- AUMENTAR A SEGURANÇA E A SENSAÇÃO DE SEGURANÇA.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- CONTRIBUIR PARA A REDUÇÃO DA CRIMINALIDADE NO ESTADO DE MINAS GERAIS, CONSOLIDANDO NOVAS INICIATIVAS E AS DEMAIS EM CURSO DA POLÍCIA MILITAR, POLÍCIA CIVIL E SECRETARIA DE ESTADO DE JUSTIÇA E SEGURANÇA PÚBLICA} \\ &  & \multicolumn{2}{J{17cm}}{- INCREMENTAR AS AÇÕES DE PREVENÇÃO SOCIAL À CRIMINALIDADE, INVESTIR NA APROXIMAÇÃO COM A SOCIEDADE E APRIMORAR A COMUNICAÇÃO SOBRE AS VARIAÇÕES NOS ÍNDICES DE SEGURANÇA PÚBLICA E SEUS IMPACTOS} \\
   \end{longtable}
@@ -2984,7 +2778,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 93008 (antes) / 93013 (agora) @@
+@@ linha 93008 (antes) / 92999 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- AUMENTAR A SEGURANÇA E A SENSAÇÃO DE SEGURANÇA.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- CONTRIBUIR PARA A REDUÇÃO DA CRIMINALIDADE NO ESTADO DE MINAS GERAIS, CONSOLIDANDO NOVAS INICIATIVAS E AS DEMAIS EM CURSO DA POLÍCIA MILITAR, POLÍCIA CIVIL E SECRETARIA DE ESTADO DE JUSTIÇA E SEGURANÇA PÚBLICA} \\ &  & \multicolumn{2}{J{17cm}}{- DESENVOLVER MATURIDADE INSTITUCIONAL COLETIVA ENTRE OS ÓRGÃOS DE SEGURANÇA E PROTEÇÃO PÚBLICAS, VISANDO À INTEGRAÇÃO DO PLANEJAMENTO, DAS METAS, DO MONITORAMENTO E DAS AÇÕES, ALÉM DE REFINAR A INTERLOCUÇÃO ENTRE ESSES ÓRGÃOS E OS DEMAIS COMPONENTES DO SISTEMA DE JUSTIÇA CRIMINAL} \\
   \end{longtable}
@@ -2993,7 +2787,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 93285 (antes) / 93290 (agora) @@
+@@ linha 93285 (antes) / 93276 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- AUMENTAR A SEGURANÇA E A SENSAÇÃO DE SEGURANÇA.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- DESARTICULAR A LÓGICA DO CICLO VICIOSO DA CRIMINALIDADE, FORTALECENDO OS SISTEMAS SOCIOEDUCATIVO E PRISIONAL COM SOLUÇÕES ALTERNATIVAS, GARANTINDO SAÚDE, EDUCAÇÃO E TRABALHO AO INTERNO E AO DETENTO, VISANDO À SUA REINTEGRAÇÃO SOCIAL} \\
   \end{longtable}
@@ -3002,7 +2796,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 93318 (antes) / 93323 (agora) @@
+@@ linha 93318 (antes) / 93309 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{ÍNDICE DE ATENDIMENTO TÉCNICO (\%)} &
   \multicolumn{1}{C{2cm}}{16/07/2026} &
@@ -3075,7 +2869,7 @@
   \multicolumn{1}{R{1.5cm}}{95} &
   \multicolumn{1}{R{1.5cm}}{95} &
   \multicolumn{1}{R{1.5cm}}{95} &
-@@ linha 93943 (antes) / 93948 (agora) @@
+@@ linha 93943 (antes) / 93934 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- PROMOVER MELHORA NA GESTÃO PÚBLICA POR MEIO DE ELEVADO GRAU DE TRANSPARÊNCIA ATIVA NAS SECRETARIAS E VINCULADAS E MENOR NECESSIDADE DE BUSCA POR TRANSPARÊNCIA PASSIVA} \\
   \end{longtable}
@@ -3084,7 +2878,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 94196 (antes) / 94201 (agora) @@
+@@ linha 94196 (antes) / 94187 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- AUMENTAR E PROTEGER O VALOR ORGANIZACIONAL DAS INSTITUIÇÕES PÚBLICAS, CUMPRINDO AS ATRIBUIÇÕES CONSTITUCIONAIS E FORNECENDO AVALIAÇÃO E CONSULTORIA BASEADOS EM RISCOS PAUTADAS EM PADRÕES INTERNACIONAIS E NACIONAIS RECONHECIDOS} \\ &  & \multicolumn{2}{J{17cm}}{- AUMENTAR O NÍVEL DE MATURIDADE EM GOVERNANÇA PÚBLICA, GESTÃO DE RISCOS E INTEGRIDADE} \\
   \end{longtable}
@@ -3093,7 +2887,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 94442 (antes) / 94447 (agora) @@
+@@ linha 94442 (antes) / 94433 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- APRIMORAR PADRÕES DE COMPORTAMENTO DE AGENTES PÚBLICOS E DA SOCIEDADE NA GESTÃO PÚBLICA} \\ &  & \multicolumn{2}{J{17cm}}{- COMBATER A CORRUPÇÃO COM EFICIÊNCIA E EFICÁCIA} \\
   \end{longtable}
@@ -3102,7 +2896,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 94746 (antes) / 94751 (agora) @@
+@@ linha 94746 (antes) / 94737 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- APRIMORAR PADRÕES DE COMPORTAMENTO DE AGENTES PÚBLICOS E DA SOCIEDADE NA GESTÃO PÚBLICA} \\ &  & \multicolumn{2}{J{17cm}}{- COMBATER A CORRUPÇÃO COM EFICIÊNCIA E EFICÁCIA} \\
   \end{longtable}
@@ -3111,7 +2905,7 @@
   \vspace*{-0.3cm}
   \renewcommand*{\arraystretch}{1.3}
   \vspace*{-0.5cm}
-@@ linha 94779 (antes) / 94784 (agora) @@
+@@ linha 94779 (antes) / 94770 (agora) @@
   \endlastfoot
   \multicolumn{1}{L{6cm}}{PERCENTUAL DE EXECUÇÃO DO PLANO DE ATIVIDADE DE CONTROLE INTERNO (PERCENTUAL)} &
   \multicolumn{1}{C{2cm}}{31/05/2023} &
@@ -3120,7 +2914,7 @@
   \multicolumn{1}{R{1.5cm}}{85} &
   \multicolumn{1}{R{1.5cm}}{85} &
   \multicolumn{1}{R{1.5cm}}{90} &
-@@ linha 94985 (antes) / 94990 (agora) @@
+@@ linha 94985 (antes) / 94976 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- APRIMORAR PADRÕES DE COMPORTAMENTO DE AGENTES PÚBLICOS E DA SOCIEDADE NA GESTÃO PÚBLICA} \\ &  & \multicolumn{2}{J{17cm}}{- AUMENTAR O NÍVEL DE MATURIDADE EM GOVERNANÇA PÚBLICA, GESTÃO DE RISCOS E INTEGRIDADE} \\ &  & \multicolumn{2}{J{17cm}}{- COMBATER A CORRUPÇÃO COM EFICIÊNCIA E EFICÁCIA} \\ &  & \multicolumn{2}{J{17cm}}{- CONTRIBUIR PARA O APERFEIÇOAMENTO DA PRESTAÇÃO DE SERVIÇOS PÚBLICOS, MELHORANDO A QUALIDADE DO ATENDIMENTO E A CREDIBILIDADE DO ÓRGÃO, APROXIMANDO OUVIDORIA E SOCIEDADE} \\ &  & \multicolumn{2}{J{17cm}}{- PROMOVER MELHORA NA GESTÃO PÚBLICA POR MEIO DE ELEVADO GRAU DE TRANSPARÊNCIA ATIVA NAS SECRETARIAS E VINCULADAS E MENOR NECESSIDADE DE BUSCA POR TRANSPARÊNCIA PASSIVA} \\
   \end{longtable}
@@ -3129,7 +2923,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 95303 (antes) / 95308 (agora) @@
+@@ linha 95303 (antes) / 95294 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- SER UM ESTADO SIMPLES, EFICIENTE, TRANSPARENTE E INOVADOR.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- APRIMORAR PADRÕES DE COMPORTAMENTO DE AGENTES PÚBLICOS E DA SOCIEDADE NA GESTÃO PÚBLICA} \\ &  & \multicolumn{2}{J{17cm}}{- AUMENTAR O NÍVEL DE MATURIDADE EM GOVERNANÇA PÚBLICA, GESTÃO DE RISCOS E INTEGRIDADE} \\ &  & \multicolumn{2}{J{17cm}}{- COMBATER A CORRUPÇÃO COM EFICIÊNCIA E EFICÁCIA} \\ &  & \multicolumn{2}{J{17cm}}{- CONTRIBUIR PARA O APERFEIÇOAMENTO DA PRESTAÇÃO DE SERVIÇOS PÚBLICOS, MELHORANDO A QUALIDADE DO ATENDIMENTO E A CREDIBILIDADE DO ÓRGÃO, APROXIMANDO OUVIDORIA E SOCIEDADE} \\ &  & \multicolumn{2}{J{17cm}}{- PROMOVER MELHORA NA GESTÃO PÚBLICA POR MEIO DE ELEVADO GRAU DE TRANSPARÊNCIA ATIVA NAS SECRETARIAS E VINCULADAS E MENOR NECESSIDADE DE BUSCA POR TRANSPARÊNCIA PASSIVA} \\
   \end{longtable}
@@ -3138,7 +2932,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 95679 (antes) / 95684 (agora) @@
+@@ linha 95679 (antes) / 95670 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- AUMENTAR A SEGURANÇA E A SENSAÇÃO DE SEGURANÇA.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- COMBATER A CORRUPÇÃO COM EFICIÊNCIA E EFICÁCIA} \\
   \end{longtable}
@@ -3147,7 +2941,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 96003 (antes) / 96008 (agora) @@
+@@ linha 96003 (antes) / 95994 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- AUMENTAR A SEGURANÇA E A SENSAÇÃO DE SEGURANÇA.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- COMBATER A CORRUPÇÃO COM EFICIÊNCIA E EFICÁCIA} \\
   \end{longtable}
@@ -3156,7 +2950,7 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
-@@ linha 96147 (antes) / 96152 (agora) @@
+@@ linha 96147 (antes) / 96138 (agora) @@
   &  & \multicolumn{2}{J{17cm}}{- AUMENTAR A SEGURANÇA E A SENSAÇÃO DE SEGURANÇA.} \\\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
   &  & \multicolumn{2}{J{17cm}}{- COMBATER A CORRUPÇÃO COM EFICIÊNCIA E EFICÁCIA} \\
   \end{longtable}
@@ -3165,698 +2959,3 @@
   \vspace*{-0.3cm}
   \vspace*{-0.5cm}
   \renewcommand*{\arraystretch}{1.3}
---- checks/assets/pdf/volume1.pdf
-+++ pdf/volume1.pdf
-@@ página 4 @@
-- 0043 DESJUDICIALIZA MINAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
-- 0044 REPRESENTAÇÃO JURÍDICA DO ESTADO E ENTIDADES . . . . . . . . . . . . . . . . . . 14
-- 0079 MODERNIZAÇÃO E APRIMORAMENTO INSTITUCIONAL . . . . . . . . . . . . . . . . . . . 17
-- 0016 INOVAÇÕES E SOLUÇÕES TECNOLÓGICAS PARA A AGROPECUÁRIA E A
-- 0078 DEFESA SANITÁRIA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
-- 0080 SEGURANÇA DE ALIMENTOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30
-- 0090 ASSISTÊNCIA TECNICA E EXTENSÃO RURAL PARA O ESTADO DE MINAS GERAIS . . 34
-- 0097 MINAS SEM FOME . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
-- 0108 ACESSO A MERCADOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
-- 0110 REGULARIZAÇÃO FUNDIÁRIA - AMPLIAÇÃO DA SEGURANÇA JURÍDICA NO CAMPO . 43
-- 0111 DESENVOLVIMENTO DAS CADEIAS PRODUTIVAS DA AGROPECUÁRIA . . . . . . . . . 46
-- 0112 CERTIFICAÇÕES E HABILITAÇÕES DE PRODUTOS AGROPECUÁRIOS E
-- 0113 GARANTIA DE CONTINUIDADE DA PRODUÇÃO AGROPECUÁRIA . . . . . . . . . . . . . 52
-- 0114 INFRAESTRUTURA RURAL E AGRICULTURA SUSTENTÁVEL . . . . . . . . . . . . . . . . 54
-- 0116 INOVA AGRO GERAIS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 57
-- 0118 EDUCAÇÃO E SUCESSÃO RURAL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 59
-- 0100 MAIS TURISTAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 62
-- 0102 FOMENTO À ECONOMIA DA CRIATIVIDADE . . . . . . . . . . . . . . . . . . . . . . . . . . 66
-- 0103 ESPAÇOS CULTURAIS, CORPOS ARTÍSTICOS E ÓRGÃOS COLEGIADOS . . . . . . . . 77
-- 0105 FORMAÇÃO E CAPACITAÇÃO TÉCNICO-CULTURAL . . . . . . . . . . . . . . . . . . . . . 84
-- 0106 PROTEÇÃO E SALVAGUARDA DE ACERVOS E BENS CULTURAIS . . . . . . . . . . . . . 89
-- 0121 ACESSO E ALCANCE À COMUNICAÇÃO DE INTERESSE PÚBLICO . . . . . . . . . . . . 95
-+ 043 DESJUDICIALIZA MINAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
-+ 044 REPRESENTAÇÃO JURÍDICA DO ESTADO E ENTIDADES . . . . . . . . . . . . . . . . . . . 14
-+ 079 MODERNIZAÇÃO E APRIMORAMENTO INSTITUCIONAL . . . . . . . . . . . . . . . . . . . 17
-+ 016 INOVAÇÕES E SOLUÇÕES TECNOLÓGICAS PARA A AGROPECUÁRIA E A
-+ 078 DEFESA SANITÁRIA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24
-+ 080 SEGURANÇA DE ALIMENTOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30
-+ 090 ASSISTÊNCIA TECNICA E EXTENSÃO RURAL PARA O ESTADO DE MINAS GERAIS . . . 34
-+ 097 MINAS SEM FOME . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 37
-+ 108 ACESSO A MERCADOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
-+ 110 REGULARIZAÇÃO FUNDIÁRIA - AMPLIAÇÃO DA SEGURANÇA JURÍDICA NO CAMPO . . 43
-+ 111 DESENVOLVIMENTO DAS CADEIAS PRODUTIVAS DA AGROPECUÁRIA . . . . . . . . . . 46
-+ 112 CERTIFICAÇÕES E HABILITAÇÕES DE PRODUTOS AGROPECUÁRIOS E
-+ 113 GARANTIA DE CONTINUIDADE DA PRODUÇÃO AGROPECUÁRIA . . . . . . . . . . . . . . 52
-+ 114 INFRAESTRUTURA RURAL E AGRICULTURA SUSTENTÁVEL . . . . . . . . . . . . . . . . . 54
-+ 116 INOVA AGRO GERAIS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 57
-+ 118 EDUCAÇÃO E SUCESSÃO RURAL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 59
-+ 100 MAIS TURISTAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 62
-+ 102 FOMENTO À ECONOMIA DA CRIATIVIDADE . . . . . . . . . . . . . . . . . . . . . . . . . . . 66
-+ 103 ESPAÇOS CULTURAIS, CORPOS ARTÍSTICOS E ÓRGÃOS COLEGIADOS . . . . . . . . . 77
-+ 105 FORMAÇÃO E CAPACITAÇÃO TÉCNICO-CULTURAL . . . . . . . . . . . . . . . . . . . . . . 84
-+ 106 PROTEÇÃO E SALVAGUARDA DE ACERVOS E BENS CULTURAIS . . . . . . . . . . . . . . 89
-+ 121 ACESSO E ALCANCE À COMUNICAÇÃO DE INTERESSE PÚBLICO . . . . . . . . . . . . . 95
-@@ página 5 @@
-- 0013 APORTE DE CAPITAL E MANUTENÇÃO DA INFRAESTRUTURA DA MGI . . . . . . . . . . 103
-- 0014 FINANCIAMENTO À DESCARBONIZAÇÃO E RESILIÊNCIA CLIMÁTICA ENTRE BDMG E
-- 0017 INVESTIMENTO NA INFRAESTRUTURA ADMINISTRATIVA E OPERACIONAL DO BDMG 107
-- 0022 CONSTRUINDO O FUTURO POR MEIO DA CIÊNCIA, DA TECNOLOGIA E DA INOVAÇÃO 109
-- 0024 DESENVOLVIMENTO SOCIOECONÔMICO . . . . . . . . . . . . . . . . . . . . . . . . . . . 112
-- 0029 REGISTRO PÚBLICO DE EMPRESAS MERCANTIS E ATIVIDADES AFINS . . . . . . . . . 115
-- 0035 INVESTIMENTOS CEMIG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 118
-- 0072 DISTRIBUIÇÃO DE ENERGIA ELÉTRICA . . . . . . . . . . . . . . . . . . . . . . . . . . . . 120
-- 0092 TRANSMISSÃO DE ENERGIA ELÉTRICA . . . . . . . . . . . . . . . . . . . . . . . . . . . . 123
-- 0094 GERAÇÃO DE ENERGIA ELÉTRICA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 127
-- 0107 FINANCIAMENTO À SUSTENTABILIDADE E ÀS MICRO E PEQUENAS EMPRESAS DO
-- 0125 POLÍTICA DE REGULARIZAÇÃO FUNDIÁRIA E DE GESTÃO DE IMÓVEIS . . . . . . . . . 132
-- 0126 EXPLORAÇÃO DE JOGOS LOTÉRICOS E SIMILARES . . . . . . . . . . . . . . . . . . . . 139
-- 0132 MINAS EMPREENDEDORA: ESTADO MAIS SIMPLES E LIVRE PARA SE EMPREENDER 141
-- 0133 MINAS GERAÇÃO DE VALOR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 146
-- 0142 MANUTENÇÃO DA INFRAESTRUTURA ADMINISTRATIVA E OPERACIONAL - INVEST
-- 0143 MG TECH - POLÍTICAS DE CIÊNCIA, TECNOLOGIA E INOVAÇÃO . . . . . . . . . . . . . 157
-- 0005 PROGRAMA MINEIRO DE ACESSIBILIDADE, INCLUSÃO E SAÚDE (PROMAIS) . . . . . . 162
-- 0023 POLÍTICAS PARA CRIANÇAS E ADOLESCENTES . . . . . . . . . . . . . . . . . . . . . . . 168
-- 0056 DESENVOLVIMENTO DA INFRAESTRUTURA DO NORTE E NORDESTE DE MINAS
-- 0066 POLÍTICAS DE TRABALHO E EMPREGO . . . . . . . . . . . . . . . . . . . . . . . . . . . . 175
-- 0067 REDE DE DESENVOLVIMENTO DA EDUCAÇÃO PROFISSIONAL . . . . . . . . . . . . . . 179
-- 0068 PRIMEIRA INFÂNCIA MINAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 183
-- 0069 FOMENTO AO ESPORTE, À ATIVIDADE FÍSICA E AO LAZER . . . . . . . . . . . . . . . . 187
-- 0070 POLÍTICAS DE DIREITOS HUMANOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 192
-- 0071 FORTALECIMENTO DO SISTEMA ÚNICO DE ASSISTÊNCIA SOCIAL - SUAS . . . . . . . 199
-- 0073 MORADAS GERAIS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 206
-- 0074 SEGURANÇA ALIMENTAR E NUTRICIONAL SUSTENTÁVEL PARA TODOS OS POVOS
-- DO TERRITÓRIO MINEIRO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 210
-+ 013 APORTE DE CAPITAL E MANUTENÇÃO DA INFRAESTRUTURA DA MGI . . . . . . . . . . 103
-+ 014 FINANCIAMENTO À DESCARBONIZAÇÃO E RESILIÊNCIA CLIMÁTICA ENTRE BDMG E
-+ 017 INVESTIMENTO NA INFRAESTRUTURA ADMINISTRATIVA E OPERACIONAL DO BDMG . 107
-+ 022 CONSTRUINDO O FUTURO POR MEIO DA CIÊNCIA, DA TECNOLOGIA E DA INOVAÇÃO . 109
-+ 024 DESENVOLVIMENTO SOCIOECONÔMICO . . . . . . . . . . . . . . . . . . . . . . . . . . . 112
-+ 029 REGISTRO PÚBLICO DE EMPRESAS MERCANTIS E ATIVIDADES AFINS . . . . . . . . . . 115
-+ 035 INVESTIMENTOS CEMIG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 118
-+ 072 DISTRIBUIÇÃO DE ENERGIA ELÉTRICA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 120
-+ 092 TRANSMISSÃO DE ENERGIA ELÉTRICA . . . . . . . . . . . . . . . . . . . . . . . . . . . . 123
-+ 094 GERAÇÃO DE ENERGIA ELÉTRICA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 127
-+ 107 FINANCIAMENTO À SUSTENTABILIDADE E ÀS MICRO E PEQUENAS EMPRESAS DO
-+ 125 POLÍTICA DE REGULARIZAÇÃO FUNDIÁRIA E DE GESTÃO DE IMÓVEIS . . . . . . . . . . 132
-+ 126 EXPLORAÇÃO DE JOGOS LOTÉRICOS E SIMILARES . . . . . . . . . . . . . . . . . . . . . 139
-+ 132 MINAS EMPREENDEDORA: ESTADO MAIS SIMPLES E LIVRE PARA SE EMPREENDER . 141
-+ 133 MINAS GERAÇÃO DE VALOR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 146
-+ 142 MANUTENÇÃO DA INFRAESTRUTURA ADMINISTRATIVA E OPERACIONAL - INVEST
-+ 143 MG TECH - POLÍTICAS DE CIÊNCIA, TECNOLOGIA E INOVAÇÃO . . . . . . . . . . . . . . 157
-+ 005 PROGRAMA MINEIRO DE ACESSIBILIDADE, INCLUSÃO E SAÚDE (PROMAIS) . . . . . . 162
-+ 023 POLÍTICAS PARA CRIANÇAS E ADOLESCENTES . . . . . . . . . . . . . . . . . . . . . . . 168
-+ 056 DESENVOLVIMENTO DA INFRAESTRUTURA DO NORTE E NORDESTE DE MINAS
-+ 066 POLÍTICAS DE TRABALHO E EMPREGO . . . . . . . . . . . . . . . . . . . . . . . . . . . . 175
-+ 067 REDE DE DESENVOLVIMENTO DA EDUCAÇÃO PROFISSIONAL . . . . . . . . . . . . . . . 179
-+ 068 PRIMEIRA INFÂNCIA MINAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 183
-+ 069 FOMENTO AO ESPORTE, À ATIVIDADE FÍSICA E AO LAZER . . . . . . . . . . . . . . . . . 187
-+ 070 POLÍTICAS DE DIREITOS HUMANOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 192
-+ 071 FORTALECIMENTO DO SISTEMA ÚNICO DE ASSISTÊNCIA SOCIAL - SUAS . . . . . . . . 199
-+ 073 MORADAS GERAIS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 206
-+ 074 SEGURANÇA ALIMENTAR E NUTRICIONAL SUSTENTÁVEL PARA TODOS OS POVOS DO
-+ TERRITÓRIO MINEIRO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 210
-@@ página 6 @@
-- 0083 POLÍTICAS DE PROMOÇÃO AO DESENVOLVIMENTO SOCIAL NO CONTEXTO RURAL -
-- 0084 POLÍTICAS DE INTEGRAÇÃO, REGIONALIZAÇÃO E INOVAÇÃO . . . . . . . . . . . . . . 215
-- 0086 POLÍTICA DOS DIREITOS DAS MULHERES . . . . . . . . . . . . . . . . . . . . . . . . . . 218
-- 0104 ENFRENTAMENTO À VULNERABILIDADE NOS TERRITÓRIOS DE ATUAÇÃO DA FUCAM 220
-- 0124 PROMOÇÃO DO DESENVOLVIMENTO DO NORTE E NORDESTE DE MINAS GERAIS . . 224
-- 0148 APOIO ÀS POLÍTICAS DE DESENVOLVIMENTO SOCIAL . . . . . . . . . . . . . . . . . . . 227
-- 0007 EDUCAÇÃO SUPERIOR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 230
-- 0015 ENSINO SUPERIOR PARA A AGRICULTURA E PECUÁRIA . . . . . . . . . . . . . . . . . . 235
-- 0026 DESENVOLVIMENTO DO ENSINO SUPERIOR NA UEMG . . . . . . . . . . . . . . . . . . . 238
-- 0042 DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA . . . . . . . . . . . . . . . . . . . . . . . . . 244
-- 0051 ATENDIMENTO COMUNITÁRIO E PSICOPEDAGOGICO NA FUNDACÃO HELENA
-- 0075 AMPLIAÇÃO E MODERNIZAÇÃO DA FUNDAÇÃO HELENA ANTIPOFF . . . . . . . . . . . 252
-- 0076 DESENVOLVIMENTO DA EDUCAÇÃO PROFISSIONAL TÉCNICA . . . . . . . . . . . . . . 255
-- 0089 MEMÓRIA VIVA: DIFUSÃO CULTURAL, PATRIMÔNIO MATERIAL E IMATERIAL . . . . . . 257
-- 0091 APRIMORAMENTO DA GESTÃO PÚBLICA POR MEIO DE ENSINO DE EXCELÊNCIA . . . 259
-- 0127 ESCOLA SEGURA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 264
-- 0136 EDUCAÇÃO ESCOLAR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 268
-- 0162 PROGRAMA DE DESENVOLVIMENTO E GESTÃO DE PESSOAS DA REDE ESTADUAL DE
-- 0163 ALIMENTAÇÃO ESCOLAR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 288
-- 0165 ORGANIZAÇÃO, AVALIAÇÃO E GESTÃO ESCOLAR . . . . . . . . . . . . . . . . . . . . . . 293
-- 0167 PROGRAMA ESTADUAL DE DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA . . . . . . . . 298
-- 0168 GESTÃO DA REDE FÍSICA ESTADUAL DE ENSINO . . . . . . . . . . . . . . . . . . . . . . 313
-- 0169 GESTÃO DO SISTEMA ESTADUAL DE EDUCAÇÃO . . . . . . . . . . . . . . . . . . . . . . 318
-- 0172 PROGRAMA ESTADUAL DE COOPERACAO ESTADO-MUNICIPIO NA AREA
-- 0020 FOMENTO E INCENTIVO DE INVESTIMENTOS . . . . . . . . . . . . . . . . . . . . . . . . 325
-- 0033 GESTÃO DA INFORMAÇÃO COM USO DE TECNOLOGIA E COMUNICAÇÃO . . . . . . . 327
-- 0038 TESOURO RESPONSÁVEL E TRANSPARENTE . . . . . . . . . . . . . . . . . . . . . . . . 331
-+ 083 POLÍTICAS DE PROMOÇÃO AO DESENVOLVIMENTO SOCIAL NO CONTEXTO RURAL -
-+ 084 POLÍTICAS DE INTEGRAÇÃO, REGIONALIZAÇÃO E INOVAÇÃO . . . . . . . . . . . . . . . 215
-+ 086 POLÍTICA DOS DIREITOS DAS MULHERES . . . . . . . . . . . . . . . . . . . . . . . . . . . 218
-+ 104 ENFRENTAMENTO À VULNERABILIDADE NOS TERRITÓRIOS DE ATUAÇÃO DA FUCAM . 220
-+ 124 PROMOÇÃO DO DESENVOLVIMENTO DO NORTE E NORDESTE DE MINAS GERAIS . . . 224
-+ 148 APOIO ÀS POLÍTICAS DE DESENVOLVIMENTO SOCIAL . . . . . . . . . . . . . . . . . . . 227
-+ 007 EDUCAÇÃO SUPERIOR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 230
-+ 015 ENSINO SUPERIOR PARA A AGRICULTURA E PECUÁRIA . . . . . . . . . . . . . . . . . . 235
-+ 026 DESENVOLVIMENTO DO ENSINO SUPERIOR NA UEMG . . . . . . . . . . . . . . . . . . . 238
-+ 042 DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA . . . . . . . . . . . . . . . . . . . . . . . . . 244
-+ 051 ATENDIMENTO COMUNITÁRIO E PSICOPEDAGOGICO NA FUNDACÃO HELENA
-+ 075 AMPLIAÇÃO E MODERNIZAÇÃO DA FUNDAÇÃO HELENA ANTIPOFF . . . . . . . . . . . . 252
-+ 076 DESENVOLVIMENTO DA EDUCAÇÃO PROFISSIONAL TÉCNICA . . . . . . . . . . . . . . . 255
-+ 089 MEMÓRIA VIVA: DIFUSÃO CULTURAL, PATRIMÔNIO MATERIAL E IMATERIAL . . . . . . . 257
-+ 091 APRIMORAMENTO DA GESTÃO PÚBLICA POR MEIO DE ENSINO DE EXCELÊNCIA . . . 259
-+ 127 ESCOLA SEGURA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 264
-+ 136 EDUCAÇÃO ESCOLAR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 268
-+ 162 PROGRAMA DE DESENVOLVIMENTO E GESTÃO DE PESSOAS DA REDE ESTADUAL DE
-+ 163 ALIMENTAÇÃO ESCOLAR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 288
-+ 165 ORGANIZAÇÃO, AVALIAÇÃO E GESTÃO ESCOLAR . . . . . . . . . . . . . . . . . . . . . . 293
-+ 167 PROGRAMA ESTADUAL DE DESENVOLVIMENTO DA EDUCAÇÃO BÁSICA . . . . . . . . . 298
-+ 168 GESTÃO DA REDE FÍSICA ESTADUAL DE ENSINO . . . . . . . . . . . . . . . . . . . . . . . 313
-+ 169 GESTÃO DO SISTEMA ESTADUAL DE EDUCAÇÃO . . . . . . . . . . . . . . . . . . . . . . . 318
-+ 172 PROGRAMA ESTADUAL DE COOPERACAO ESTADO-MUNICIPIO NA AREA
-+ 020 FOMENTO E INCENTIVO DE INVESTIMENTOS . . . . . . . . . . . . . . . . . . . . . . . . . 325
-+ 033 GESTÃO DA INFORMAÇÃO COM USO DE TECNOLOGIA E COMUNICAÇÃO . . . . . . . . 327
-+ 038 TESOURO RESPONSÁVEL E TRANSPARENTE . . . . . . . . . . . . . . . . . . . . . . . . . 331
-@@ página 7 @@
-- 0045 RECEITA ESTADUAL DIGITAL, EFICIENTE, MODERNIZADA E MAIS JUSTA . . . . . . . . 338
-- 0018 COMUNICAÇÃO INSTITUCIONAL E DE UTILIDADE PÚBLICA . . . . . . . . . . . . . . . . 343
-- 0034 SUPORTE ÀS AÇÕES DE TRANSPORTE RODOVIÁRIO . . . . . . . . . . . . . . . . . . . 346
-- 0046 SUPORTE AÉREO AOS SERVIÇOS PÚBLICOS ESTADUAIS . . . . . . . . . . . . . . . . . 348
-- 0048 PROTEÇÃO E DEFESA CIVIL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 352
-- 0049 ADMINISTRAÇÃO DOS PRÉDIOS GOVERNAMENTAIS . . . . . . . . . . . . . . . . . . . . 356
-- 0050 SEGURANÇA E INTELIGÊNCIA GOVERNAMENTAL . . . . . . . . . . . . . . . . . . . . . . 358
-- 0101 PROGRAMA ENCONTRO DAS ÁGUAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 360
-- 0109 GESTÃO DE CERIMONIAL E EVENTOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 366
-- 0115 GESTÃO DO PROCESSO LEGISLATIVO ESTADUAL SOB A RESPONSABILIDADE DO
-- 0119 APOIO AO DESENVOLVIMENTO MUNICIPAL E À COORDENAÇÃO DAS
-- 0120 PRODUÇÃO E VEICULAÇÃO DO DIÁRIO OFICIAL ELETRÔNICO MINAS GERAIS . . . . 374
-- 0122 FORTALECIMENTO DA GESTÃO DAS TRANSFERÊNCIAS ESTADUAIS . . . . . . . . . . . 376
-- 0131 ARTICULAÇÃO INTERFEDERATIVA, ATRAÇÃO DE INVESTIMENTOS, CAPTAÇÃO E
-- 0138 CONCESSÃO DE AUXÍLIO FINANCEIRO, SEGURO E PECÚLIO . . . . . . . . . . . . . . . 382
-- 0139 PROGRAMA CAMINHO NAS CHUVAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 385
-- 0077 CAMINHOS PARA O DESENVOLVIMENTO INTEGRADO METROPOLITANO . . . . . . . . 393
-- 0081 DESENVOLVIMENTO SUSTENTÁVEL DA INFRAESTRUTURA RODOVIÁRIA . . . . . . . . 398
-- 0082 PROMOÇÃO DA SEGURANÇA VIÁRIA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 405
-- 0085 PROMOÇÃO DE CONCESSÕES E PARCERIAS . . . . . . . . . . . . . . . . . . . . . . . . 408
-- 0099 DESENVOLVIMENTO DA INFRAESTRUTURA ESTADUAL, MUNICIPAL E REGIONAL . . . 424
-- 0117 MOBILIDADE, TRANSPORTES E LOGÍSTICA . . . . . . . . . . . . . . . . . . . . . . . . . 427
-- 0123 REGULAÇÃO DOS SERVIÇOS DE INFRAESTRUTURA DE TRANSPORTES . . . . . . . . 430
-- 0010 REGULAÇÃO E FISCALIZAÇÃO DOS SERVIÇOS DE ABASTECIMENTO DE ÁGUA E DE
-- 0021 SANEAMENTO E RESÍDUOS ESPECIAIS . . . . . . . . . . . . . . . . . . . . . . . . . . . . 437
-+ 045 RECEITA ESTADUAL DIGITAL, EFICIENTE, MODERNIZADA E MAIS JUSTA . . . . . . . . . 338
-+ 018 COMUNICAÇÃO INSTITUCIONAL E DE UTILIDADE PÚBLICA . . . . . . . . . . . . . . . . . 343
-+ 034 SUPORTE ÀS AÇÕES DE TRANSPORTE RODOVIÁRIO . . . . . . . . . . . . . . . . . . . . 346
-+ 046 SUPORTE AÉREO AOS SERVIÇOS PÚBLICOS ESTADUAIS . . . . . . . . . . . . . . . . . . 348
-+ 048 PROTEÇÃO E DEFESA CIVIL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 352
-+ 049 ADMINISTRAÇÃO DOS PRÉDIOS GOVERNAMENTAIS . . . . . . . . . . . . . . . . . . . . . 356
-+ 050 SEGURANÇA E INTELIGÊNCIA GOVERNAMENTAL . . . . . . . . . . . . . . . . . . . . . . 358
-+ 101 PROGRAMA ENCONTRO DAS ÁGUAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 360
-+ 109 GESTÃO DE CERIMONIAL E EVENTOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 366
-+ 115 GESTÃO DO PROCESSO LEGISLATIVO ESTADUAL SOB A RESPONSABILIDADE DO
-+ 119 APOIO AO DESENVOLVIMENTO MUNICIPAL E À COORDENAÇÃO DAS
-+ 120 PRODUÇÃO E VEICULAÇÃO DO DIÁRIO OFICIAL ELETRÔNICO MINAS GERAIS . . . . . 374
-+ 122 FORTALECIMENTO DA GESTÃO DAS TRANSFERÊNCIAS ESTADUAIS . . . . . . . . . . . 376
-+ 131 ARTICULAÇÃO INTERFEDERATIVA, ATRAÇÃO DE INVESTIMENTOS, CAPTAÇÃO E
-+ 138 CONCESSÃO DE AUXÍLIO FINANCEIRO, SEGURO E PECÚLIO . . . . . . . . . . . . . . . . 382
-+ 139 PROGRAMA CAMINHO NAS CHUVAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 385
-+ 077 CAMINHOS PARA O DESENVOLVIMENTO INTEGRADO METROPOLITANO . . . . . . . . . 393
-+ 081 DESENVOLVIMENTO SUSTENTÁVEL DA INFRAESTRUTURA RODOVIÁRIA . . . . . . . . . 398
-+ 082 PROMOÇÃO DA SEGURANÇA VIÁRIA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 405
-+ 085 PROMOÇÃO DE CONCESSÕES E PARCERIAS . . . . . . . . . . . . . . . . . . . . . . . . . 408
-+ 099 DESENVOLVIMENTO DA INFRAESTRUTURA ESTADUAL, MUNICIPAL E REGIONAL . . . . 424
-+ 117 MOBILIDADE, TRANSPORTES E LOGÍSTICA . . . . . . . . . . . . . . . . . . . . . . . . . . 427
-+ 123 REGULAÇÃO DOS SERVIÇOS DE INFRAESTRUTURA DE TRANSPORTES . . . . . . . . . 430
-+ 010 REGULAÇÃO E FISCALIZAÇÃO DOS SERVIÇOS DE ABASTECIMENTO DE ÁGUA E DE
-+ 021 SANEAMENTO E RESÍDUOS ESPECIAIS . . . . . . . . . . . . . . . . . . . . . . . . . . . . 437
-@@ página 8 @@
-- 0025 MONITORAMENTO, CONTROLE E FISCALIZAÇÃO AMBIENTAL . . . . . . . . . . . . . . . 442
-- 0027 GESTÃO AMBIENTAL. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 445
-- 0031 PROTEÇÃO DAS ÁREAS AMBIENTALMENTE CONSERVADAS, DA FAUNA E DA
-- 0040 RECUPERAÇÃO AMBIENTAL E GESTÃO DE BARRAGENS . . . . . . . . . . . . . . . . . . 456
-- 0041 REGULARIZAÇÃO AMBIENTAL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 459
-- 0065 FORTALECIMENTO DA POLÍTICA ESTADUAL DE RECURSOS HÍDRICOS . . . . . . . . . 461
-- 0098 MODERNIZAÇÃO INSTITUCIONAL. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 468
-- 0704 MODERNIZAÇÃO INSTITUCIONAL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 470
-- 0706 PRESTAÇÃO JURISDICIONAL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 472
-- 0726 ACESSO À JUSTIÇA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 479
-- 0729 PROCESSO LEGISLATIVO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 485
-- 0734 PRESTAÇÃO JURISDICIONAL MILITAR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 487
-- 0738 PROTEÇÃO E DEFESA DO CONSUMIDOR . . . . . . . . . . . . . . . . . . . . . . . . . . . 491
-- 0746 CONTROLE EXTERNO DA GESTÃO DOS RECURSOS PÚBLICOS . . . . . . . . . . . . . 493
-- 0760 CAPACITAÇÃO E ORIENTAÇÃO PARA MELHORAR A GESTÃO DOS RECURSOS
-- 0764 ASSISTÊNCIA COMPLEMENTAR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 497
-- 0765 APOIO HABITACIONAL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 499
-- 0766 BENEFÍCIOS ASSISTENCIAIS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 501
-- 0767 RESERVA DE BENEFÍCIOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 503
-- 0012 POLÍTICA PÚBLICA DE METROLOGIA E AVALIAÇÃO DA CONFORMIDADE . . . . . . . . 506
-- 0030 SOLUÇÕES EM TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO . . . . . . . . . . . . 509
-- 0057 SOLUÇÕES EM SERVIÇOS DE APOIO TÉCNICO-OPERACIONAL . . . . . . . . . . . . . 511
-- 0093 PROMOÇÃO E PRESERVAÇÃO DA MEMÓRIA TÉCNICO-CIENTÍFICA DO ESTADO DE
-- 0095 ASSESSORIA E PESQUISA EM POLÍTICAS PÚBLICAS . . . . . . . . . . . . . . . . . . . . 515
-- 0096 PRODUÇÃO DE ESTATÍSTICAS E INFORMAÇÕES . . . . . . . . . . . . . . . . . . . . . . 518
-- 0147 GESTÃO DE PESSOAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 521
-- 0149 TRANSFORMAÇÃO DIGITAL E ATENDIMENTO AO CIDADÃO . . . . . . . . . . . . . . . . 525
-+ 025 MONITORAMENTO, CONTROLE E FISCALIZAÇÃO AMBIENTAL . . . . . . . . . . . . . . . 442
-+ 027 GESTÃO AMBIENTAL. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 445
-+ 031 PROTEÇÃO DAS ÁREAS AMBIENTALMENTE CONSERVADAS, DA FAUNA E DA
-+ 040 RECUPERAÇÃO AMBIENTAL E GESTÃO DE BARRAGENS . . . . . . . . . . . . . . . . . . 456
-+ 041 REGULARIZAÇÃO AMBIENTAL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 459
-+ 065 FORTALECIMENTO DA POLÍTICA ESTADUAL DE RECURSOS HÍDRICOS . . . . . . . . . . 461
-+ 098 MODERNIZAÇÃO INSTITUCIONAL. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 468
-+ 704 MODERNIZAÇÃO INSTITUCIONAL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 470
-+ 706 PRESTAÇÃO JURISDICIONAL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 472
-+ 726 ACESSO À JUSTIÇA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 479
-+ 729 PROCESSO LEGISLATIVO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 485
-+ 734 PRESTAÇÃO JURISDICIONAL MILITAR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 487
-+ 738 PROTEÇÃO E DEFESA DO CONSUMIDOR . . . . . . . . . . . . . . . . . . . . . . . . . . . 491
-+ 746 CONTROLE EXTERNO DA GESTÃO DOS RECURSOS PÚBLICOS . . . . . . . . . . . . . . 493
-+ 760 CAPACITAÇÃO E ORIENTAÇÃO PARA MELHORAR A GESTÃO DOS RECURSOS
-+ 764 ASSISTÊNCIA COMPLEMENTAR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 497
-+ 765 APOIO HABITACIONAL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 499
-+ 766 BENEFÍCIOS ASSISTENCIAIS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 501
-+ 767 RESERVA DE BENEFÍCIOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 503
-+ 012 POLÍTICA PÚBLICA DE METROLOGIA E AVALIAÇÃO DA CONFORMIDADE . . . . . . . . . 506
-+ 030 SOLUÇÕES EM TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO . . . . . . . . . . . . 509
-+ 057 SOLUÇÕES EM SERVIÇOS DE APOIO TÉCNICO-OPERACIONAL . . . . . . . . . . . . . . 511
-+ 093 PROMOÇÃO E PRESERVAÇÃO DA MEMÓRIA TÉCNICO-CIENTÍFICA DO ESTADO DE
-+ 095 ASSESSORIA E PESQUISA EM POLÍTICAS PÚBLICAS . . . . . . . . . . . . . . . . . . . . 515
-+ 096 PRODUÇÃO DE ESTATÍSTICAS E INFORMAÇÕES . . . . . . . . . . . . . . . . . . . . . . . 518
-+ 147 GESTÃO DE PESSOAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 521
-+ 149 TRANSFORMAÇÃO DIGITAL E ATENDIMENTO AO CIDADÃO . . . . . . . . . . . . . . . . . 525
-@@ página 9 @@
-- 0151 PROMOÇÃO DA INOVAÇÃO E DA GESTÃO ESTRATÉGICA . . . . . . . . . . . . . . . . . 529
-- 0155 REPARAÇÃO DOS DANOS DOS ROMPIMENTOS EM BRUMADINHO E MARIANA . . . . . 532
-- 0156 GESTÃO DA CIDADE ADMINISTRATIVA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 534
-- 0157 GESTÃO DO PLANEJAMENTO ORÇAMENTÁRIO GOVERNAMENTAL . . . . . . . . . . . . 537
-- 0159 CENTRALIZAÇÃO DO PROCESSAMENTO DE COMPRAS PÚBLICAS . . . . . . . . . . . 539
-- 0160 MELHORIA DA GESTÃO LOGÍSTICA E PATRIMONIAL . . . . . . . . . . . . . . . . . . . . . 541
-- 0161 GESTÃO DE TRÂNSITO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 545
-- 0705 APOIO ÀS POLÍTICAS PÚBLICAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 550
-- 0999 RESERVA DE CONTINGÊNCIA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 716
-- 0006 ASSISTÊNCIA À SAÚDE DOS SEGURADOS E DOS SEUS DEPENDENTES . . . . . . . . 719
-- 0019 ATENÇÃO HOSPITALAR ESPECIALIZADA . . . . . . . . . . . . . . . . . . . . . . . . . . . 722
-- 0028 DESENVOLVIMENTO DE AÇÕES DE EDUCAÇÃO E PESQUISA PARA O SISTEMA ÚNICO
-- 0039 GESTÃO DA ASSISTÊNCIA À SAÚDE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 729
-- 0053 ATENDIMENTO PRÉ-HOSPITALAR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 734
-- 0058 POLÍTICAS DE ATENÇÃO HOSPITALAR . . . . . . . . . . . . . . . . . . . . . . . . . . . . 736
-- 0059 APOIO À GESTÃO DO SUS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 739
-- 0060 ATENÇÃO PRIMÁRIA À SAÚDE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 743
-- 0061 ATENÇÃO ESPECIALIZADA À SAÚDE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 746
-- 0062 ACESSO A SERVIÇOS DE SAÚDE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 751
-- 0063 VIGILÂNCIA EM SAÚDE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 755
-- 0064 ASSISTÊNCIA FARMACÊUTICA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 760
-- 0087 ASSISTÊNCIA EM HEMATOLOGIA, HEMOTERAPIA,CÉLULAS E TECIDOS BIOLÓGICOS 762
-- 0088 SERVIÇOS DE SAÚDE PRESTADOS PELO IPSEMG NA REDE PRÓPRIA . . . . . . . . . 766
-- 0135 PROTEÇÃO SOCIAL DOS MILITARES . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 768
-- 0150 UNIVERSALIZAÇÃO DO ACESSO AO CONHECIMENTO CIENTÍFICO E TECNOLÓGICO . 771
-- 0152 INOVAÇÃO CIENTÍFICA E TECNOLÓGICA . . . . . . . . . . . . . . . . . . . . . . . . . . . 773
-- 0153 VIGILÂNCIA LABORATORIAL EM SAÚDE PÚBLICA . . . . . . . . . . . . . . . . . . . . . . 775
-- 0154 DESENVOLVIMENTO E PRODUÇÃO DE MEDICAMENTOS PARA O SISTEMA ÚNICO DE
-- 0166 EXECUÇÃO DESCENTRALIZADA E AUTÔNOMA DAS AÇÕES E SERVIÇOS DE SAÚDE . 779
-+ 151 PROMOÇÃO DA INOVAÇÃO E DA GESTÃO ESTRATÉGICA . . . . . . . . . . . . . . . . . . 529
-+ 155 REPARAÇÃO DOS DANOS DOS ROMPIMENTOS EM BRUMADINHO E MARIANA . . . . . 532
-+ 156 GESTÃO DA CIDADE ADMINISTRATIVA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 534
-+ 157 GESTÃO DO PLANEJAMENTO ORÇAMENTÁRIO GOVERNAMENTAL . . . . . . . . . . . . 537
-+ 159 CENTRALIZAÇÃO DO PROCESSAMENTO DE COMPRAS PÚBLICAS . . . . . . . . . . . . 539
-+ 160 MELHORIA DA GESTÃO LOGÍSTICA E PATRIMONIAL . . . . . . . . . . . . . . . . . . . . . 541
-+ 161 GESTÃO DE TRÂNSITO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 545
-+ 705 APOIO ÀS POLÍTICAS PÚBLICAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 550
-+ 999 RESERVA DE CONTINGÊNCIA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 716
-+ 006 ASSISTÊNCIA À SAÚDE DOS SEGURADOS E DOS SEUS DEPENDENTES . . . . . . . . . 719
-+ 019 ATENÇÃO HOSPITALAR ESPECIALIZADA . . . . . . . . . . . . . . . . . . . . . . . . . . . . 722
-+ 028 DESENVOLVIMENTO DE AÇÕES DE EDUCAÇÃO E PESQUISA PARA O SISTEMA ÚNICO
-+ 039 GESTÃO DA ASSISTÊNCIA À SAÚDE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 729
-+ 053 ATENDIMENTO PRÉ-HOSPITALAR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 734
-+ 058 POLÍTICAS DE ATENÇÃO HOSPITALAR . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 736
-+ 059 APOIO À GESTÃO DO SUS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 739
-+ 060 ATENÇÃO PRIMÁRIA À SAÚDE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 743
-+ 061 ATENÇÃO ESPECIALIZADA À SAÚDE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 746
-+ 062 ACESSO A SERVIÇOS DE SAÚDE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 751
-+ 063 VIGILÂNCIA EM SAÚDE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 755
-+ 064 ASSISTÊNCIA FARMACÊUTICA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 760
-+ 087 ASSISTÊNCIA EM HEMATOLOGIA, HEMOTERAPIA,CÉLULAS E TECIDOS BIOLÓGICOS . 762
-+ 088 SERVIÇOS DE SAÚDE PRESTADOS PELO IPSEMG NA REDE PRÓPRIA . . . . . . . . . . 766
-+ 135 PROTEÇÃO SOCIAL DOS MILITARES . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 768
-+ 150 UNIVERSALIZAÇÃO DO ACESSO AO CONHECIMENTO CIENTÍFICO E TECNOLÓGICO . 771
-+ 152 INOVAÇÃO CIENTÍFICA E TECNOLÓGICA . . . . . . . . . . . . . . . . . . . . . . . . . . . . 773
-+ 153 VIGILÂNCIA LABORATORIAL EM SAÚDE PÚBLICA . . . . . . . . . . . . . . . . . . . . . . . 775
-+ 154 DESENVOLVIMENTO E PRODUÇÃO DE MEDICAMENTOS PARA O SISTEMA ÚNICO DE
-+ 166 EXECUÇÃO DESCENTRALIZADA E AUTÔNOMA DAS AÇÕES E SERVIÇOS DE SAÚDE . . 779
-@@ página 10 @@
-- 0008 PRESTAÇÃO DE SERVIÇOS PREVIDENCIÁRIOS . . . . . . . . . . . . . . . . . . . . . . . 785
-- 0009 PROGRAMA DE APOIO HABITACIONAL AOS MILITARES DO ESTADO DE MINAS GERAIS 788
-- 0032 INVESTIGAÇÃO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 790
-- 0036 IDENTIFICAÇÃO CIVIL E CRIMINAL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 798
-- 0037 VALORIZAÇÃO E SAÚDE DO SERVIDOR . . . . . . . . . . . . . . . . . . . . . . . . . . . . 801
-- 0052 PROMOÇÃO DE DEFESA CIVIL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 804
-- 0128 PROGRAMA DE APOIO A AMPLIAÇÃO E A MELHORIA DOS SISTEMAS PRISIONAL E
-- 0129 PREVENÇÃO À CRIMINALIDADE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 815
-- 0130 INFRAESTRUTURA DO SISTEMA PRISIONAL . . . . . . . . . . . . . . . . . . . . . . . . . 817
-- 0134 GESTÃO INTEGRADA DE SEGURANÇA PÚBLICA . . . . . . . . . . . . . . . . . . . . . . . 822
-- 0137 POLÍCIA OSTENSIVA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 827
-- 0141 POLÍTICAS SOBRE DROGAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 834
-- 0146 PROMOÇÃO DA POLÍTICA SOCIOEDUCATIVA PARA ATENDIMENTO AOS
-- 0001 MINAS ÍNTEGRA E TRANSPARENTE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 842
-- 0002 AUDITORIA INTERNA PARA O FUTURO . . . . . . . . . . . . . . . . . . . . . . . . . . . . 844
-- 0003 ENFRENTAMENTO DA CORRUPÇÃO E RECUPERAÇÃO DE ATIVOS . . . . . . . . . . . . 846
-- 0004 CGE INTEGRADA E EFICIENTE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 849
-- 0054 GOVERNANÇA PARA INTEGRIDADE E MELHORES RESULTADOS EM SERVIÇOS
-- 0055 CONTROLE SOCIAL ATRAVÉS DA DEFESA DOS USUÁRIOS DE SERVIÇOS PÚBLICOS 854
-- 0703 PROCESSO JUDICIÁRIO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 858
-- 0714 AQUISIÇÃO, CONSTRUÇÃO, REPAROS DE BENS IMÓVEIS . . . . . . . . . . . . . . . . . 862
-- 0737 MODERNIZAÇÃO INSTITUCIONAL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 864
-+ 008 PRESTAÇÃO DE SERVIÇOS PREVIDENCIÁRIOS . . . . . . . . . . . . . . . . . . . . . . . . 785
-+ 009 PROGRAMA DE APOIO HABITACIONAL AOS MILITARES DO ESTADO DE MINAS GERAIS 788
-+ 032 INVESTIGAÇÃO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 790
-+ 036 IDENTIFICAÇÃO CIVIL E CRIMINAL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 798
-+ 037 VALORIZAÇÃO E SAÚDE DO SERVIDOR . . . . . . . . . . . . . . . . . . . . . . . . . . . . 801
-+ 052 PROMOÇÃO DE DEFESA CIVIL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 804
-+ 128 PROGRAMA DE APOIO A AMPLIAÇÃO E A MELHORIA DOS SISTEMAS PRISIONAL E
-+ 129 PREVENÇÃO À CRIMINALIDADE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 815
-+ 130 INFRAESTRUTURA DO SISTEMA PRISIONAL . . . . . . . . . . . . . . . . . . . . . . . . . . 817
-+ 134 GESTÃO INTEGRADA DE SEGURANÇA PÚBLICA . . . . . . . . . . . . . . . . . . . . . . . 822
-+ 137 POLÍCIA OSTENSIVA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 827
-+ 141 POLÍTICAS SOBRE DROGAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 834
-+ 146 PROMOÇÃO DA POLÍTICA SOCIOEDUCATIVA PARA ATENDIMENTO AOS
-+ 001 MINAS ÍNTEGRA E TRANSPARENTE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 842
-+ 002 AUDITORIA INTERNA PARA O FUTURO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 844
-+ 003 ENFRENTAMENTO DA CORRUPÇÃO E RECUPERAÇÃO DE ATIVOS . . . . . . . . . . . . 846
-+ 004 CGE INTEGRADA E EFICIENTE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 849
-+ 054 GOVERNANÇA PARA INTEGRIDADE E MELHORES RESULTADOS EM SERVIÇOS
-+ 055 CONTROLE SOCIAL ATRAVÉS DA DEFESA DOS USUÁRIOS DE SERVIÇOS PÚBLICOS . 854
-+ 703 PROCESSO JUDICIÁRIO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 858
-+ 714 AQUISIÇÃO, CONSTRUÇÃO, REPAROS DE BENS IMÓVEIS . . . . . . . . . . . . . . . . . . 862
-+ 737 MODERNIZAÇÃO INSTITUCIONAL . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 864
-@@ página 110 @@
-- 31/12/2025 1 101 101 101 101
-+ 31/12/2025 1 1,01 1,01 1,01 1,01
-@@ página 111 @@
-@@ página 116 @@
-- 31/01/2023 152 137 134 131 128
-- 31/07/2024 24 7 64 62 6
-+ 31/01/2023 15,2 13,7 13,4 13,1 12,8
-+ 31/07/2024 24 7 6,4 6,2 6
-@@ página 121 @@
-- TAXA DE EXPANSÃO DO SISTEMA DE DISTRIBUIÇÃO (%) 12/01/2026 596 309 278 244 219
-+ TAXA DE EXPANSÃO DO SISTEMA DE DISTRIBUIÇÃO (%) 12/01/2026 5,96 3,09 2,78 2,44 2,19
-@@ página 124 @@
-- TAXA DE EXPANSÃO DO SISTEMA DE TRANSMISSÃO (%) 28/01/2026 1 328 1 1 -125
-+ TAXA DE EXPANSÃO DO SISTEMA DE TRANSMISSÃO (%) 28/01/2026 0,01 3,28 0,1 0,01 -1,25
-@@ página 128 @@
-- INSTALADA DE GERAÇÃO DE ENERGIA ELÉTRICA (%) 22/01/2026 -28 -3.713 1 1 1
-+ INSTALADA DE GERAÇÃO DE ENERGIA ELÉTRICA (%) 22/01/2026 -0,28 -37,13 0,01 0,01 0,01
-@@ página 140 @@
-- JOGOS LOTÉRICOS E SIMILARES (NÚMERO ÍNDICE) 21/08/2026 299 147 147 147 147
-+ JOGOS LOTÉRICOS E SIMILARES (NÚMERO ÍNDICE) 21/08/2026 2,99 1,47 1,47 1,47 1,47
-@@ página 142 @@
-- NÍVEL DE MATURIDADE DOS APLS (NÚMERO) 31/07/2024 223 24 25 245 255
-- 31/12/2024 9 91 92 915 925
-- TAXA DE OCUPAÇÃO (%) 31/12/2024 948 954 956 955 957
-+ NÍVEL DE MATURIDADE DOS APLS (NÚMERO) 31/07/2024 2,23 2,4 2,5 2,45 2,55
-+ 31/12/2024 9 9,1 9,2 9,15 9,25
-+ TAXA DE OCUPAÇÃO (%) 31/12/2024 94,8 95,4 95,6 95,5 95,7
-@@ página 147 @@
-- 31/12/2024 472 2 3 25 35
-- 31/12/2024 9 91 92 915 925
-- TAXA DE CONVERSÃO DE INVESTIMENTOS ATRAÍDOS (%) 31/12/2024 6.058 60 60 60 60
-- TAXA DE CRESCIMENTO DO PIB DE MINAS GERAIS (%) 31/12/2024 31 28 31 3 31
-- TAXA DE OCUPAÇÃO (%) 31/12/2024 944 954 956 955 957
-+ 31/12/2024 4,72 2 3 2,5 3,5
-+ 31/12/2024 9 9,1 9,2 9,15 9,25
-+ TAXA DE CONVERSÃO DE INVESTIMENTOS ATRAÍDOS (%) 31/12/2024 60,58 60 60 60 60
-+ TAXA DE CRESCIMENTO DO PIB DE MINAS GERAIS (%) 31/12/2024 3,1 2,8 3,1 3 3,1
-+ TAXA DE OCUPAÇÃO (%) 31/12/2024 94,4 95,4 95,6 95,5 95,7
-@@ página 156 @@
-- OBJETIVO DO PROGRAMA: "ATENDER AS NECESSIDADES OPERACIONAIS DA INVEST MINAS, PROMOVENDO INVESTIMENTOS, NEGÓCIOS E EMPREGOS PARA A
-- PROSPERIDADE E SUSTENTABILIDADE DE MINAS GERAIS""."
-+ OBJETIVO DO PROGRAMA: ATENDER AS NECESSIDADES OPERACIONAIS DA INVEST MINAS, PROMOVENDO INVESTIMENTOS, NEGÓCIOS E EMPREGOS PARA A
-+ PROSPERIDADE E SUSTENTABILIDADE DE MINAS GERAIS".
-@@ página 158 @@
-- 12/07/2023 95 91 92 915 925
-+ 12/07/2023 9,5 9,1 9,2 9,15 9,25
-@@ página 188 @@
-- 31/12/2025 9.191 93 85 94 86
-- 28/07/2025 9.041 93 95 97 98
-- 31/12/2025 7.057 72 74 76 78
-- 31/12/2025 8.306 90 90 90 89
-+ 31/12/2025 91,91 93 85 94 86
-+ 28/07/2025 90,41 93 95 97 98
-+ 31/12/2025 70,57 72 74 76 78
-+ 31/12/2025 83,06 90 90 90 89
-@@ página 198 @@
-@@ página 231 @@
-- DOUTORES (PRODUÇÃO POR DOUTOR) 31/12/2025 5 47 48 49 5
-- INICIAÇÃO CIENTÍFICA. (PORCENTAGEM) 31/12/2025 69 73 74 75 76
-- DE EXTENSÃO UNIVERSITÁRIA (%) 31/12/2022 2.445 32 35 38 40
-- 31/12/2025 5 7 8 9 1
-- 31/07/2024 6 83 125 125 125
-- TAXA DE OCUPAÇÃO HOSPITALAR (TOH) (PERCENTUAL) 31/12/2023 9.398 96 96 96 96
-- TAXA DE PERMANÊNCIA HOSPITALAR (TPH) (DIA) 31/12/2024 643 65 65 65 65
-+ DOUTORES (PRODUÇÃO POR DOUTOR) 31/12/2025 0,5 0,47 0,48 0,49 0,5
-+ INICIAÇÃO CIENTÍFICA. (PORCENTAGEM) 31/12/2025 6,9 7,3 7,4 7,5 7,6
-+ DE EXTENSÃO UNIVERSITÁRIA (%) 31/12/2022 24,45 32 35 38 40
-+ 31/12/2025 0,5 0,07 0,08 0,09 1
-+ 31/07/2024 6 8,3 12,5 12,5 12,5
-+ TAXA DE OCUPAÇÃO HOSPITALAR (TOH) (PERCENTUAL) 31/12/2023 93,98 96 96 96 96
-+ TAXA DE PERMANÊNCIA HOSPITALAR (TPH) (DIA) 31/12/2024 6,43 6,5 6,5 6,5 6,5
-@@ página 245 @@
-+ NUMERO DE ESTUDANTES SELECIONADOS NO PROJETO
-+ PASSAPORTE MINEIRO DO CONHECIMENTO PARA
-+ INTERCAMBIO (Em Apuração)
-+ 17/08/2026 40 40 40 40 40
-@@ página 269 @@
-- FUNDAMENTAL I E II E DO ENSINO MÉDIO. (MÉDIA) 27/06/2025 7.592 7.897 7.897 7.977 7.977
-+ FUNDAMENTAL I E II E DO ENSINO MÉDIO. (MÉDIA) 27/06/2025 75,92 78,97 78,97 79,77 79,77
-@@ página 294 @@
-- 07/08/2026 46 556 1 578 Em Apuração
-- 07/08/2026 63 688 1 706 Em Apuração
-- IDEB ENSINO MÉDIO (NÚMERO ABSOLUTO) 07/08/2026 4 469 1 486 Em Apuração
-- 08/06/2026 2.732 25.723 25.772 25.821 2.587
-- 06/08/2026 2.694 26.059 26.158 26.257 26.356
-- 06/08/2026 2.493 25.441 25.653 25.866 26.078
-- 06/08/2026 2.178 23.447 23.779 24.111 24.443
-- 06/08/2026 2.527 25.856 26.242 26.627 27.013
-- 06/08/2026 2.272 23.541 23.818 24.095 24.372
-+ 07/08/2026 4,6 5,56 0,01 5,78 Em Apuração
-+ 07/08/2026 6,3 6,88 0,01 7,06 Em Apuração
-+ IDEB ENSINO MÉDIO (NÚMERO ABSOLUTO) 07/08/2026 4 4,69 0,01 4,86 Em Apuração
-+ 08/06/2026 273,2 257,23 257,72 258,21 258,7
-+ 06/08/2026 269,4 260,59 261,58 262,57 263,56
-+ 06/08/2026 249,3 254,41 256,53 258,66 260,78
-+ 06/08/2026 217,8 234,47 237,79 241,11 244,43
-+ 06/08/2026 252,7 258,56 262,42 266,27 270,13
-+ 06/08/2026 227,2 235,41 238,18 240,95 243,72
-@@ página 299 @@
-- 07/08/2026 46 556 1 578 Em Apuração
-- 07/08/2026 63 688 1 706 Em Apuração
-- IDEB ENSINO MÉDIO (NÚMERO ABSOLUTO) 07/08/2026 4 469 1 486 Em Apuração
-- 06/08/2026 2.732 25.723 25.772 25.821 2.587
-- 08/06/2026 2.694 26.059 26.158 26.257 26.356
-- 08/06/2026 2.493 25.441 25.653 25.866 26.078
-- 08/06/2026 2.178 23.447 23.779 24.111 24.443
-- 08/06/2026 2.527 25.856 26.242 26.627 27.013
-- 06/08/2026 2.272 23.541 23.818 24.095 24.372
-+ 07/08/2026 4,6 5,56 0,01 5,78 Em Apuração
-+ 07/08/2026 6,3 6,88 0,01 7,06 Em Apuração
-+ IDEB ENSINO MÉDIO (NÚMERO ABSOLUTO) 07/08/2026 4 4,69 0,01 4,86 Em Apuração
-+ 06/08/2026 273,2 257,23 257,72 258,21 258,7
-+ 08/06/2026 269,4 260,59 261,58 262,57 263,56
-+ 08/06/2026 249,3 254,41 256,53 258,66 260,78
-+ 08/06/2026 217,8 234,47 237,79 241,11 244,43
-+ 08/06/2026 252,7 258,56 262,42 266,27 270,13
-+ 06/08/2026 227,2 235,41 238,18 240,95 243,72
-@@ página 314 @@
-- 13/08/2025 999 999 999 999 999
-- 31/01/2025 5.415 75 80 81 82
-+ 13/08/2025 99,9 99,9 99,9 99,9 99,9
-+ 31/01/2025 54,15 75 80 81 82
-@@ página 357 @@
-- MANUTENÇÃO (PERCENTUAL) 31/03/2023 857 90 90 90 90
-+ MANUTENÇÃO (PERCENTUAL) 31/03/2023 85,7 90 90 90 90
-@@ página 377 @@
-- 31/12/2025 9.999 9.689 9.689 9.689 9.689
-+ 31/12/2025 99,99 96,89 96,89 96,89 96,89
-@@ página 383 @@
-- 30/06/2026 9.809 95 95 95 95
-+ 30/06/2026 98,09 95 95 95 95
-@@ página 384 @@
-@@ página 438 @@
-- 31/12/2025 537 54 57 58 60
-+ 31/12/2025 53,7 54 57 58 60
-@@ página 446 @@
-- CAPACITAÇÃO EM GEOTECNOLOGIAS (PERCENTUAL) 31/12/2025 13.333 15 16 17 18
-- (PERCENTUAL DE MUNICÍPIOS) 31/12/2025 1.594 15 17 19 21
-- 31/12/2025 4.823 5 6 7 8
-+ CAPACITAÇÃO EM GEOTECNOLOGIAS (PERCENTUAL) 31/12/2025 133,33 15 16 17 18
-+ (PERCENTUAL DE MUNICÍPIOS) 31/12/2025 15,94 15 17 19 21
-+ 31/12/2025 48,23 5 6 7 8
-@@ página 453 @@
-@@ página 460 @@
-- 31/12/2022 854 100 100 100 100
-+ 31/12/2022 85,4 100 100 100 100
-@@ página 462 @@
-- DE RECURSOS HÍDRICOS (%) 27/08/2025 762 9 16 26 35
-+ DE RECURSOS HÍDRICOS (%) 27/08/2025 7,62 9 16 26 35
-@@ página 463 @@
-@@ página 466 @@
-@@ página 473 @@
-- TAXA DE CONGESTIONAMENTO (%) 31/12/2018 6.748 6.531 6.572 6.611 6.649
-+ TAXA DE CONGESTIONAMENTO (%) 31/12/2018 67,48 65,31 65,72 66,11 66,49
-@@ página 475 @@
-- 341 188.226.802 341 195.379.420 341 202.217.701 341 209.295.319
-- 6.537 3.668.380.011 6.537 3.807.778.457 6.537 3.941.050.708 6.537 4.078.987.474
-- Divinópolis 691 385.299.834 691 399.941.229 691 413.939.172 691 428.427.044
-- 362 237.035.013 362 246.042.340 362 254.653.826 362 263.566.711
-- 426 231.012.219 426 239.790.681 426 248.183.355 426 256.869.773
-- Juíz de Fora 1.159 681.523.212 1.159 707.421.098 1.159 732.180.837 1.159 757.807.166
-- 555 322.493.735 555 334.748.493 555 346.464.691 555 358.590.953
-- 367 196.880.493 367 204.361.951 367 211.514.618 367 218.917.632
-- 726 384.109.062 726 398.705.206 726 412.659.884 726 427.102.982
-- Teófilo Otoni 407 229.983.324 407 238.722.689 407 247.077.983 407 255.725.712
-- 443 246.376.009 443 255.738.297 443 264.689.137 443 273.953.258
-- Uberlândia 596 313.369.257 596 325.277.290 596 336.661.993 596 348.445.166
-- 939 503.366.112 939 522.494.025 939 540.781.312 939 559.708.660
-+ 304 173.536.703 304 180.131.097 304 186.435.686 304 192.960.933
-+ 1.048 574.195.897 1.048 596.015.344 1.048 616.875.879 1.048 638.466.535
-+ Divinópolis 631 335.820.429 631 348.581.605 631 360.781.962 631 373.409.331
-+ 301 163.994.538 301 170.226.328 301 176.184.248 301 182.350.700
-+ 528 272.628.946 528 282.988.846 528 292.893.455 528 303.144.726
-+ Juíz de Fora 1.105 647.820.783 1.105 672.437.966 1.105 695.973.299 1.105 720.332.365
-+ 949 470.983.623 949 488.881.003 949 505.991.833 949 523.701.550
-+ 5.567 3.199.892.317 5.567 3.321.488.227 5.567 3.437.740.325 5.567 3.558.061.226
-+ 1.078 615.613.620 1.078 639.006.937 1.078 661.372.179 1.078 684.520.205
-+ Teófilo Otoni 616 348.006.743 616 361.231.000 616 373.874.084 616 386.959.679
-+ 153 80.897.556 153 83.971.663 153 86.910.668 153 89.952.543
-+ Uberlândia 325 173.502.855 325 180.095.965 325 186.399.323 325 192.923.299
-+ 944 531.161.073 944 551.345.195 944 570.642.276 944 590.614.758
-@@ página 480 @@
-- 31/07/2026 354 353 352 351 35
-- 31/07/2026 1.585.909 3.758.435 3.748.073 3.738.363 3.729.285
-- PRESENÇA DA DEFENSORIA PÚBLICA (%) 31/07/2026 396 396 396 396 396
-- TOTALMENTE PROVIDAS DE DEFENSORES PÚBLICOS (%) 31/07/2026 1.242 1.242 1.242 1.242 1.242
-+ 31/07/2026 3,54 3,53 3,52 3,51 3,5
-+ 31/07/2026 15.859,09 37.584,35 37.480,73 37.383,63 37.292,85
-+ PRESENÇA DA DEFENSORIA PÚBLICA (%) 31/07/2026 39,6 39,6 39,6 39,6 39,6
-+ TOTALMENTE PROVIDAS DE DEFENSORES PÚBLICOS (%) 31/07/2026 12,42 12,42 12,42 12,42 12,42
-@@ página 482 @@
-@@ página 494 @@
-- FISCALIZAÇÃO. (%) 31/12/2024 9.371 80 80 80 80
-- 31/12/2024 8.042 70 70 70 70
-- PESSOAL COM ANO REFERÊNCIA A PARTIR DE 2022 (%) 31/12/2024 9.659 80 80 80 80
-- 31/12/2024 4.231 40 40 40 40
-- 31/12/2024 144 15 15 15 15
-+ FISCALIZAÇÃO. (%) 31/12/2024 93,71 80 80 80 80
-+ 31/12/2024 80,42 70 70 70 70
-+ PESSOAL COM ANO REFERÊNCIA A PARTIR DE 2022 (%) 31/12/2024 96,59 80 80 80 80
-+ 31/12/2024 42,31 40 40 40 40
-+ 31/12/2024 14,4 15 15 15 15
-@@ página 496 @@
-- 31/12/2024 5.814 55 55 55 55
-- 31/12/2024 7.833 68 68 68 68
-- 31/12/2024 9.727 80 80 80 80
-+ 31/12/2024 58,14 55 55 55 55
-+ 31/12/2024 78,33 68 68 68 68
-+ 31/12/2024 97,27 80 80 80 80
-@@ página 512 @@
-- 31/12/2025 2.301 95 95 95 95
-+ 31/12/2025 23,01 95 95 95 95
-@@ página 522 @@
-- PERÍCIAS MÉDICAS AGENDADAS TEMPESTIVAMENTE (%) 31/12/2024 1.072 35 40 45 55
-+ PERÍCIAS MÉDICAS AGENDADAS TEMPESTIVAMENTE (%) 31/12/2024 10,72 35 40 45 55
-@@ página 526 @@
-- COEFICIENTE DE EFICIÊNCIA DAS UAIS (PERCENTUAL) 01/01/2023 979 98 98 98 98
-- PÚBLICOS - ITD (PERCENTUAL) 31/05/2023 7.971 87 87 87 87
-+ COEFICIENTE DE EFICIÊNCIA DAS UAIS (PERCENTUAL) 01/01/2023 97,9 98 98 98 98
-+ PÚBLICOS - ITD (PERCENTUAL) 31/05/2023 79,71 87 87 87 87
-@@ página 530 @@
-- ATUAÇÃO DO ECIA (NOTA) 30/06/2023 96 96 96 96 96
-+ ATUAÇÃO DO ECIA (NOTA) 30/06/2023 9,6 9,6 9,6 9,6 9,6
-@@ página 535 @@
-- "PLANEJAR, GERIR, NORMATIZAR E EXECUTAR AS ATIVIDADES NECESSÁRIAS À OPERAÇÃO DA CIDADE ADMINISTRATIVA ""PRESIDENTE
-- TANCREDO DE ALMEIDA NEVES"", BEM COMO A GESTÃO DE SEUS BENS E SERVIÇOS, COM VISTAS À OTIMIZAÇÃO LOGÍSTICO￾OPERACIONAL E À MELHORIA DA QUALIDADE DO GASTO PÚBLICO."
-- 30/04/2025 9.663 90 91 92 93
-- 31/12/2024 100 965 97 975 98
-- 31/12/2024 999 97 975 98 98
-- 31/12/2024 9.301 93 94 95 96
-+ PLANEJAR, GERIR, NORMATIZAR E EXECUTAR AS ATIVIDADES NECESSÁRIAS À OPERAÇÃO DA CIDADE ADMINISTRATIVA "PRESIDENTE
-+ TANCREDO DE ALMEIDA NEVES", BEM COMO A GESTÃO DE SEUS BENS E SERVIÇOS, COM VISTAS À OTIMIZAÇÃO LOGÍSTICO-OPERACIONAL
-+ E À MELHORIA DA QUALIDADE DO GASTO PÚBLICO.
-+ 30/04/2025 96,63 90 91 92 93
-+ 31/12/2024 100 96,5 97 97,5 98
-+ 31/12/2024 9,99 9,7 9,75 9,8 9,8
-+ 31/12/2024 93,01 93 94 95 96
-@@ página 538 @@
-- 20/02/2025 503 509 512 515 518
-- 07/07/2025 517 523 526 529 532
-- SUCESSO DO PLANEJAMENTO ORÇAMENTÁRIO (%) 07/09/2025 8.792 89 90 91 92
-+ 20/02/2025 50,3 50,9 51,2 51,5 51,8
-+ 07/07/2025 51,7 52,3 52,6 52,9 53,2
-+ SUCESSO DO PLANEJAMENTO ORÇAMENTÁRIO (%) 07/09/2025 87,92 89 90 91 92
-@@ página 594 @@
-@@ página 715 @@
-@@ página 720 @@
-- IPSM (R$ MIL POR ANO) 16/08/2023 384.524 542.544 594.657 651.616 714.118
-+ IPSM (R$ MIL POR ANO) 16/08/2023 3.845,24 5.425,44 5.946,57 6.516,16 7.141,18
-@@ página 728 @@
-- ÍNDICE DE SATISFAÇÃO DOS ALUNOS (%) 31/12/2025 9.841 98 98 98 98
-+ ÍNDICE DE SATISFAÇÃO DOS ALUNOS (%) 31/12/2025 98,41 98 98 98 98
-@@ página 730 @@
-- (CONSULTA REALIZADA/BENEFICIÁRIO) 31/12/2025 19 25 25 25 25
-- 30/06/2026 7.624 90 90 90 90
-- 30/06/2026 3.068 20 20 20 20
-+ (CONSULTA REALIZADA/BENEFICIÁRIO) 31/12/2025 1,9 2,5 2,5 2,5 2,5
-+ 30/06/2026 76,24 90 90 90 90
-+ 30/06/2026 30,68 20 20 20 20
-@@ página 737 @@
-- RAZÃO DE MORTALIDADE MATERNA (1/100.000) 31/12/2025 3.296 30 30 30 30
-- 31/12/2025 879 88 88 88 88
-- 31/12/2025 4.943 69 69 69 69
-+ RAZÃO DE MORTALIDADE MATERNA (1/100.000) 31/12/2025 32,96 30 30 30 30
-+ 31/12/2025 87,9 88 88 88 88
-+ 31/12/2025 49,43 69 69 69 69
-@@ página 739 @@
-@@ página 744 @@
-- SENSÍVEIS À ATENÇÃO PRIMÁRIA (%) 31/12/2025 3.574 3.656 3.656 3.656 3.656
-+ SENSÍVEIS À ATENÇÃO PRIMÁRIA (%) 31/12/2025 35,74 36,56 36,56 36,56 36,56
-@@ página 747 @@
-- 31/12/2025 8.213 85 85 85 85
-+ 31/12/2025 82,13 85 85 85 85
-@@ página 756 @@
-- 28/07/2023 8.453 89 90 90 90
-+ 28/07/2023 84,53 89 90 90 90
-@@ página 767 @@
-- 30/06/2026 3.518 43 44 45 46
-- MÉDIA DE PERMANÊNCIA - HGIP (DIAS) 30/06/2026 58 58 575 57 565
-- 30/06/2026 318 36 355 35 345
-- TAXA DE OCUPAÇÃO HOSPITALAR - HGIP (PERCENTUAL) 30/06/2026 7.337 80 80 80 80
-- TAXA DE REINTERNAÇÃO - HGIP (PERCENTUAL) 30/06/2026 365 39 38 37 36
-+ 30/06/2026 35,18 43 44 45 46
-+ MÉDIA DE PERMANÊNCIA - HGIP (DIAS) 30/06/2026 5,8 5,8 5,75 5,7 5,65
-+ 30/06/2026 3,18 3,6 3,55 3,5 3,45
-+ TAXA DE OCUPAÇÃO HOSPITALAR - HGIP (PERCENTUAL) 30/06/2026 73,37 80 80 80 80
-+ TAXA DE REINTERNAÇÃO - HGIP (PERCENTUAL) 30/06/2026 3,65 3,9 3,8 3,7 3,6
-@@ página 816 @@
-- 30/06/2025 864 8.575 86 8.625 865
-- PERCENTUAL DE ALTERNATIVAS PENAIS CUMPRIDAS (%) 30/06/2025 73 745 75 755 7.575
-+ 30/06/2025 86,4 85,75 86 86,25 86,5
-+ PERCENTUAL DE ALTERNATIVAS PENAIS CUMPRIDAS (%) 30/06/2025 73 74,5 75 75,5 75,75
-@@ página 818 @@
-- 17/07/2026 88 88 88 88 88
-+ 17/07/2026 0,88 0,88 0,88 0,88 0,88
-@@ página 823 @@
-- 16/07/2026 8.935 90 90 90 90
-- 18/07/2025 9.665 90 90 90 90
-+ 16/07/2026 89,35 90 90 90 90
-+ 18/07/2025 96,65 90 90 90 90
-@@ página 838 @@
-- ÍNDICE DE ATENDIMENTO TÉCNICO (%) 16/07/2026 8.982 92 94 95 95
-- ÍNDICE ENSINO (%) 16/07/2026 9.545 96 96 96 96
-- ÍNDICE ESPORTE E CULTURA (%) 16/07/2026 9.252 95 95 95 95
-- ÍNDICE FAMÍLIA (%) 16/07/2026 8.737 90 92 93 95
-- ÍNDICE GERAL DE ATENDIMENTO (%) 16/07/2026 8.961 92 94 95 95
-- ÍNDICE GERENCIAMENTO TÉCNICO (%) 16/07/2026 15.157 100 100 100 100
-- ÍNDICE PIA PACTUADO (%) 16/07/2026 8.396 88 92 95 95
-- ÍNDICE PROFISSIONALIZAÇÃO (%) 16/07/2026 8.223 85 88 90 92
-- ÍNDICE SAÚDE (%) 16/07/2026 9.453 95 95 95 95
-+ ÍNDICE DE ATENDIMENTO TÉCNICO (%) 16/07/2026 89,82 92 94 95 95
-+ ÍNDICE ENSINO (%) 16/07/2026 95,45 96 96 96 96
-+ ÍNDICE ESPORTE E CULTURA (%) 16/07/2026 92,52 95 95 95 95
-+ ÍNDICE FAMÍLIA (%) 16/07/2026 87,37 90 92 93 95
-+ ÍNDICE GERAL DE ATENDIMENTO (%) 16/07/2026 89,61 92 94 95 95
-+ ÍNDICE GERENCIAMENTO TÉCNICO (%) 16/07/2026 151,57 100 100 100 100
-+ ÍNDICE PIA PACTUADO (%) 16/07/2026 83,96 88 92 95 95
-+ ÍNDICE PROFISSIONALIZAÇÃO (%) 16/07/2026 82,23 85 88 90 92
-+ ÍNDICE SAÚDE (%) 16/07/2026 94,53 95 95 95 95
-@@ página 839 @@
-@@ página 850 @@
-- 31/05/2023 7.495 85 85 90 90
-+ 31/05/2023 74,95 85 85 90 90
