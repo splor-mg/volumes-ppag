@@ -1,10 +1,14 @@
 # PPAG
 
-Este projeto gera os volumes em pdf do [Plano Plurianual de Ação Governamental - PPAG](https://www.mg.gov.br/planejamento/pagina/planejamento-e-orcamento/plano-plurianual-de-acao-governamental-ppag/plano-plurianual-de-acao):
+Este projeto gera os volumes do [Plano Plurianual de Ação Governamental - PPAG](https://www.mg.gov.br/planejamento/pagina/planejamento-e-orcamento/plano-plurianual-de-acao-governamental-ppag/plano-plurianual-de-acao):
 
-- Volume I: Anexo I - Programas e Ações por Área Temática
+- Anexo I - Programas e Ações por Área Temática (Volume I)
 
-- Volume II: Anexo II - Programas e Ações por Setor de Governo e Anexo III - Programas e Ações Incluídos e Excluídos
+- Anexo II - Programas e Ações por Setor de Governo (Volume II)
+
+- Anexo III - Programas e Ações Incluídos e Excluídos (Volume II)
+
+> Caso queira ler a documentação completa, acesse: <https://splor-mg.github.io/volumes-ppag/>.
 
 
 ## Estrutura
@@ -71,9 +75,7 @@ As tarefas ficam em `pyproject.toml` e rodam com `poetry run task <tarefa>`. Par
     poetry run task data
     ```
 
-    - Testa: indicadores com data de apuração e sem índice de referência, programas sem ações e se os valores batem entre si (orçamento x programa, programa x ação e ação x localizador).
-
-        - Os avisos ficam em `logs/tests.log` e as divergências ficam em `logs/divergencias_planejamento.csv`.
+    > Os avisos ficam em `logs/tests.log`, e as divergências em `logs/divergencias_planejamento.csv`.
 
 4. Gerar os volumes em `pdf/`:
 
@@ -82,21 +84,22 @@ As tarefas ficam em `pyproject.toml` e rodam com `poetry run task <tarefa>`. Par
     poetry run task v2
     ```
 
-> **Dica**: para executar tudo de uma vez (reset, extract, tests, data, v1 e v2):
->
->    ```bash
->    poetry run task vols
->    ```
+**Dica**: para executar tudo de uma vez (reset, extract, tests, data, v1 e v2):
+
+```bash
+poetry run task vols
+```
 
 
 ## Golden Tests
 
-Esses testes conferem se não houve alterações indesejadas nos arquivos `.tex` e `.pdf` após a geração de novos volumes ou durante refatorações do projeto.
-
-Para ver as diferenças de todos os volumes ou de um volume específico:
+Esses testes conferem se houve alterações nos arquivos `.tex` e `.pdf` após a geração de novos volumes ou durante refatorações do projeto.
 
 ```bash
+# todos os volumes
 poetry run task diff
+
+# volume específico
 poetry run task diff volume1
 ```
 
@@ -112,4 +115,4 @@ Para atualizar os arquivos que serão comparados, localizados em `checks/assets/
 poetry run task snapshot
 ```
 
-> **Dica**: sempre após o envio do PPAG para a Assembleia, salve o `snapshot` gerado, para que ele possa servir de `checkpoint` para a próxima atualização.
+**Dica**: sempre após o envio do PPAG para a Assembleia, salve o `snapshot` gerado, para que ele possa servir de _checkpoint_ para a próxima atualização.
