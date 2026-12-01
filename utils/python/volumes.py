@@ -1,6 +1,6 @@
 """
-Programas e ações de cada volume: por área temática (volume 1), por UO (volume 2)
-e incluídos ou excluídos (Anexo III do volume 2).
+Programas e ações de cada volume: por área temática (anexo 1), por UO (anexo 2)
+e incluídos ou excluídos (anexo III).
 """
 from pathlib import Path
 
@@ -19,7 +19,8 @@ PLANEJAMENTO = PROGRAMAS[PROGRAMAS['programa_exclusao'] == 'N']
 VIGENTES = ACOES[(ACOES['programa_exclusao'] == 'N') & (ACOES['acao_exclusao'] == 'N')]
 
 
-def prepara_volume1():
+def prepara_anexo1():
+    """Programas do Anexo I, por área temática, com as suas UOs e ações."""
     areas = set()
     programas = []
     sumario = PLANEJAMENTO[['area_tematica_cod', 'programa_cod', 'area_sumario']]
@@ -50,7 +51,8 @@ def prepara_volume1():
     return programas
 
 
-def prepara_volume2():
+def prepara_anexo2():
+    """UOs do Anexo II, por setor de governo, com os seus programas e ações."""
     setores = set()
     uos = []
     for _, linha in SUMARIO.iterrows():
@@ -82,6 +84,7 @@ def prepara_volume2():
 
 
 def prepara_anexo3():
+    """Programas incluídos, programas excluídos e ações incluídas ou excluídas do Anexo III."""
     programas = PROGRAMAS.drop_duplicates('programa_cod')
     alterados = ACOES.loc[ACOES['tipo'] != '', 'programa_cod']
     partes = [

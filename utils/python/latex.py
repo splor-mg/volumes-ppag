@@ -12,6 +12,7 @@ TINYTEX = Path('.venv/tinytex').resolve()
 
 
 def renderiza(pasta, nome, **contexto):
+    """Texto do .tex do volume, com o template preenchido pelos dados."""
     ambiente = jinja2.Environment(
         loader=jinja2.FileSystemLoader([pasta, 'utils/jinja2']),
         block_start_string=r'\BLOCK{',
@@ -29,6 +30,7 @@ def renderiza(pasta, nome, **contexto):
 
 
 def compila(pasta, aux_files, nome):
+    """Compila o .tex com o pdflatex do TinyTeX e move o pdf para `pdf/`."""
     for extensao in ('aux', 'toc', 'out'):
         (aux_files / f'{nome}.{extensao}').unlink(missing_ok=True)
 

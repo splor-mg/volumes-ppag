@@ -30,10 +30,12 @@ CARACTERES_ESPECIAIS = str.maketrans({
 
 
 def corrige_caracteres_especiais(textos):
+    """Passa os textos para maiúsculas e escapa os caracteres especiais do LaTeX."""
     return textos.str.upper().str.translate(CARACTERES_ESPECIAIS)
 
 
 def remove_acentos(texto):
+    """Remove os acentos e passa o texto para minúsculas."""
     texto = unicodedata.normalize('NFKD', texto)
     return texto.encode('ascii', 'ignore').decode().lower()
 
@@ -49,8 +51,8 @@ def casas_decimais(valor):
 
 def formatar_num(serie):
     """
-    Por exemplo, 1234567 vira '1.234.567', com as mesmas casas decimais
-    para todos os valores. Vazios continuam vazios.
+    Por exemplo, 1234567 vira '1.234.567', com as mesmas casas decimais.
+    Vazios continuam vazios.
     """
     casas = max((casas_decimais(valor) for valor in serie.dropna()), default=0)
     textos = serie.map(lambda valor: f'{valor:,.{casas}f}'.translate(str.maketrans(',.', '.,')))
@@ -67,8 +69,10 @@ def unico(serie):
 
 
 def negrito(texto):
+    """Coloca o texto em negrito no LaTeX."""
     return f'\\textbf{{ {texto} }}'
 
 
 def le_tabela(caminho):
+    """Lê uma tabela de `data/`, separada por tabulação."""
     return pd.read_csv(caminho, sep='\t', dtype=str, keep_default_na=False)

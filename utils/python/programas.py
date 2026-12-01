@@ -6,6 +6,7 @@ from utils.python.trata_bancos import DESPESAS
 
 
 def prepara_programa(planejamento, indicadores, despesas, programa_cod, area_cod):
+    """Dados do programa: quadro do programa, tabela de indicadores e tabela de valores."""
     programa = planejamento[(planejamento['programa_cod'] == programa_cod)
                             & (planejamento['area_tematica_cod'] == area_cod)]
 
@@ -47,6 +48,7 @@ def prepara_programa(planejamento, indicadores, despesas, programa_cod, area_cod
 
 
 def prepara_acao(acoes, territorios, area_cod, programa_cod, uo_cod, acao_cod):
+    """Dados da ação: quadro da ação e tabela de metas."""
     territorio = territorios[(territorios['area_tematica_cod'] == area_cod)
                              & (territorios['programa_cod'] == programa_cod)
                              & (territorios['acao_cod'] == acao_cod)

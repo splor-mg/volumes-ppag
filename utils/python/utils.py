@@ -27,15 +27,13 @@ app = typer.Typer()
 @app.callback()
 def callback():
     """
-    Utilitários do projeto
+    Utilitários do projeto.
     """
 
 
 @app.command()
 def reset():
-    """
-    Apaga data, datapackages, pdfs e logs gerados
-    """
+    """Apaga data, datapackages, pdfs e logs gerados."""
     limpas = []
     for pasta in PASTAS:
         itens = [item for item in Path(pasta).glob('*')]
@@ -52,7 +50,7 @@ def reset():
 @app.command()
 def latex():
     """
-    Instala o LaTeX (TinyTeX) e os pacotes usados pelos volumes em .venv/tinytex
+    Instala o LaTeX (TinyTeX) e os pacotes usados pelos volumes em `.venv/tinytex`.
     """
     shutil.rmtree(TINYTEX, ignore_errors=True)
     with tempfile.TemporaryDirectory() as download:

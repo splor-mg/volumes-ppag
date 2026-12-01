@@ -17,10 +17,12 @@ DESPESAS = {
 
 
 def le_ppo(nome):
+    """Lê uma base do PPO, com todas as colunas como texto."""
     return pd.read_csv(Path('datapackages/ppo/data') / f'{nome}.csv', dtype=str, keep_default_na=False)
 
 
 def trata_programas():
+    """Programas, sem os criados e excluídos na mesma revisão, com os títulos montados."""
     programas = le_ppo('planejamento_programa')
     programas = programas[~((programas['programa_exclusao'] == 'S') & (programas['programa_novo'] == 'S'))]
     textos = ['programa_desc', 'area_tematica_desc', 'objetivo_estrategico', 'diretriz_estrategica',
@@ -43,8 +45,9 @@ def trata_programas():
 
 
 def trata_acoes():
+    """Ações, com os títulos montados e a coluna `tipo` de incluídas ou excluídas."""
     acoes = le_ppo('planejamento_acao')
-    acoes = acoes[~((acoes['acao_exclusao'] == 'S') & (acoes['programa_novo'] == 'S') & (acoes['programa_exclusao'] != 'S'))]
+    acoes = acoes[~((acoes['acao_exclusao'] == 'S') & (acoes['programa_novo'] == 'S') & (acoes['programa_exclusao'] == 'N'))]
     textos = ['uo_acao_nome', 'acao_desc', 'iag_desc', 'acao_finalidade', 'produto',
               'unidade_medida', 'publico_alvo', 'acao_justificativa_inclusao_exclusao']
     tabela = acoes[['programa_cod', 'area_tematica_cod', 'uo_acao_cod', 'acao_cod', 'iag_cod', 'projeto_estrategico',
@@ -55,9 +58,9 @@ def trata_acoes():
     tabela['acao'] = tabela['acao_cod'] + ' - ' + tabela['acao_desc']
     tabela['uo'] = tabela['uo_acao_cod'] + ' - ' + tabela['uo_acao_nome']
 
-    existente = (tabela['programa_exclusao'] != 'S') & (tabela['programa_novo'] != 'S')
-    incluida = existente & (tabela['acao_novo'] == 'S') & (tabela['acao_exclusao'] != 'S')
-    excluida = existente & (tabela['acao_exclusao'] == 'S') & (tabela['acao_novo'] != 'S')
+    existente = (tabela['programa_exclusao'] == 'N') & (tabela['programa_novo'] == 'N')
+    incluida = existente & (tabela['acao_novo'] == 'S') & (tabela['acao_exclusao'] == 'N')
+    excluida = existente & (tabela['acao_exclusao'] == 'S') & (tabela['acao_novo'] == 'N')
     tabela['tipo'] = ''
     tabela.loc[incluida, 'tipo'] = 'INCLUÍDAS'
     tabela.loc[excluida, 'tipo'] = 'EXCLUÍDAS'
@@ -65,6 +68,7 @@ def trata_acoes():
 
 
 def trata_indicadores():
+    """Indicadores formatados e ordenados pela descrição."""
     indicadores = le_ppo('planejamento_indicador')
     textos = ['indicador_desc', 'unidade_medida']
     tabela = indicadores[['programa_cod'] + textos].copy()
@@ -84,6 +88,7 @@ def trata_indicadores():
 
 
 def trata_territorios():
+    """Metas física e financeira de cada ação por região, com uma linha de total."""
     localizadores = le_ppo('planejamento_localizador')
 
     valores = []
@@ -108,6 +113,7 @@ def trata_territorios():
 
 
 def trata_despesas():
+    """Despesas de cada programa nas cinco linhas da tabela de valores."""
     despesa = le_ppo('orcamento_despesa')
     despesa['despesa'] = despesa['categoria_cod'].map({'4': 3, '9': 1}).fillna(2).astype(int)
     investimento = le_ppo('orcamento_despesa_investimento')
@@ -140,6 +146,7 @@ def trata_despesas():
 
 
 def trata_sumario():
+    """UOs vigentes, ordenadas por poder, setor de governo e código."""
     acoes = le_ppo('planejamento_acao')
     acoes = acoes[(acoes['programa_exclusao'] == 'N') & (acoes['acao_exclusao'] == 'N')]
     sumario = acoes[['poder_desc', 'governo_setor', 'uo_acao_cod', 'uo_acao_nome']].drop_duplicates()
@@ -151,6 +158,7 @@ def trata_sumario():
 
 
 def trata_ficha_tecnica():
+    """Nome e cargo dos servidores da ficha técnica, na ordem da planilha."""
     ficha = pd.read_excel(Path('datapackages/apoio/data-raw') / 'ficha_tecnica.xlsx').sort_values('ordem')
     ficha = ficha[['servidor', 'cargo']]
     for coluna in ficha.columns:

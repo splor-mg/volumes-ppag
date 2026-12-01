@@ -1,11 +1,13 @@
 """
 Confere as bases do PPO:
+
 - indicadores com data de apuração e sem índice de referência
 - programas sem ações
 - orçamento (fiscal e investimento) x programa, no exercício
 - programa x ação, financeiro
 - ação x localizador, financeiro e físico
-As divergências de valores ficam em logs/divergencias_planejamento.csv
+
+As divergências de valores ficam em `logs/divergencias_planejamento.csv`.
 """
 import sys
 import pandas as pd
@@ -18,12 +20,14 @@ FISICO = [f'vlr_meta_fisica_ano{i}' for i in range(len(ANOS))]
 
 
 def soma(banco, chave, colunas):
+    """Soma os valores das colunas para cada código da chave."""
     valores = banco[colunas].apply(pd.to_numeric, errors='coerce')
     valores.columns = ANOS[:len(colunas)]
     return valores.groupby(banco[chave]).sum()
 
 
 def compara(teste, x, y):
+    """Compara duas tabelas somadas por `soma` e lista as divergências."""
     x, y = x.align(y, fill_value=0)
     diferenca = x.round(2) - y.round(2)
     divergencias = pd.DataFrame({
