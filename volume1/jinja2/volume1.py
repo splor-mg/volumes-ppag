@@ -1,9 +1,10 @@
 """
 Gera pdf/volume1.pdf a partir dos templates Jinja em volume1/jinja2.
 """
+import logging
 from pathlib import Path
 
-from utils.python.funcoes import le_tabela
+from utils.python.funcoes import le_tabela, log
 from utils.python.latex import compila, renderiza
 from utils.python.volumes import prepara_anexo1
 
@@ -12,8 +13,10 @@ DADOS = Path('data')
 JINJA2 = Path('volume1/jinja2')
 AUX_FILES = Path('volume1/pdf/aux_files')
 
-print('-- Iniciando pdf/volume1.pdf ...')
-try:
+logger = logging.getLogger(__spec__.name)
+
+with log(NOME):
+    logger.info('Iniciando pdf/volume1.pdf')
     tex = renderiza(
         JINJA2,
         NOME,
@@ -23,6 +26,3 @@ try:
     AUX_FILES.mkdir(parents=True, exist_ok=True)
     (AUX_FILES / f'{NOME}.tex').write_text(tex, encoding='utf-8')
     compila(JINJA2, AUX_FILES, NOME)
-except Exception:
-    print('!- Verificar logs/volume1.log ...')
-    raise

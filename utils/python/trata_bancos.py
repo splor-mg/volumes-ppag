@@ -1,11 +1,12 @@
 """
 Tratamento das bases do PPO usadas nos volumes 1 e 2.
 """
+import logging
 import pandas as pd
 from pathlib import Path
 
 from utils.python.funcoes import (ANOS, CARACTERES_ESPECIAIS, corrige_caracteres_especiais,
-                                   formatar_num, negrito, remove_acentos)
+                                   formatar_num, negrito, log, remove_acentos)
 
 DESPESAS = {
     1: 'ORÇAMENTO FISCAL',
@@ -14,6 +15,8 @@ DESPESAS = {
     4: 'ORÇAMENTO DE INVESTIMENTO DAS EMPRESAS CONTROLADAS PELO ESTADO',
     5: r'\textbf{TOTAL}',
 }
+
+logger = logging.getLogger(__spec__.name)
 
 
 def le_ppo(nome):
@@ -176,11 +179,8 @@ if __name__ == '__main__':
         'sumario': trata_sumario,
         'ficha_tecnica': trata_ficha_tecnica,
     }
-    print('-- Gerando dados em data/ ...')
-    Path('data').mkdir(exist_ok=True)
-    try:
+    with log('data'):
+        logger.info('Gerando dados em data/')
+        Path('data').mkdir(exist_ok=True)
         for nome, trata in TABELAS.items():
             trata().to_csv(f'data/{nome}.txt', sep='\t', index=False)
-    except Exception:
-        print('!- Verificar logs/data.log ...')
-        raise

@@ -1,4 +1,5 @@
 import os
+import logging
 import shutil
 import subprocess
 import tempfile
@@ -6,6 +7,7 @@ import pytinytex
 import typer
 from pathlib import Path
 
+from utils.python.funcoes import log
 from utils.python.latex import TINYTEX
 
 PASTAS = ['data', 'volume1/pdf', 'volume2/pdf', 'pdf', 'logs', 'datapackages']
@@ -23,6 +25,8 @@ PACOTES = [
 
 app = typer.Typer()
 
+logger = logging.getLogger(__spec__.name)
+
 
 @app.callback()
 def callback():
@@ -34,17 +38,18 @@ def callback():
 @app.command()
 def reset():
     """Apaga data, datapackages, pdfs e logs gerados."""
-    limpas = []
-    for pasta in PASTAS:
-        itens = [item for item in Path(pasta).glob('*')]
-        for item in itens:
-            if item.is_dir():
-                shutil.rmtree(item)
-            else:
-                item.unlink()
-        if itens:
-            limpas.append(pasta)
-    print(f'-- Pastas limpas: {", ".join(limpas)}' if limpas else '-- Nada para limpar')
+    with log('reset'):
+        limpas = []
+        for pasta in PASTAS:
+            itens = [item for item in Path(pasta).glob('*')]
+            for item in itens:
+                if item.is_dir():
+                    shutil.rmtree(item)
+                else:
+                    item.unlink()
+            if itens:
+                limpas.append(pasta)
+        logger.info(f'Pastas limpas: {", ".join(limpas)}' if limpas else 'Nada para limpar')
 
 
 @app.command()

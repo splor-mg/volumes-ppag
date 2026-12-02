@@ -1,4 +1,5 @@
 import difflib
+import logging
 import shutil
 import numpy as np
 import pypdfium2 as pdfium
@@ -7,12 +8,16 @@ from itertools import zip_longest
 from pathlib import Path
 from typing import List, Optional
 from typing_extensions import Annotated
-from report import Report
+
+from checks.report import Report
+from utils.python.funcoes import log
 
 VOLUMES = ['volume1', 'volume2']
 ESCALA = 200 / 72
 
 app = typer.Typer()
+
+logger = logging.getLogger(__spec__.name)
 
 
 def compara_tex(report):
@@ -60,7 +65,7 @@ def compara_pdf(report):
     agora = pdfium.PdfDocument(report.pdf)
     documento = pdfium.PdfDocument.new()
     if len(antes) != len(agora):
-        print(f'!- {report.name}: {len(antes)} páginas antes, {len(agora)} agora')
+        logger.info(f'{report.name}: {len(antes)} páginas antes, {len(agora)} agora.')
     comparacao = difflib.SequenceMatcher(
         None,
         textos(antes),
@@ -116,20 +121,21 @@ def diff(volumes: Annotated[Optional[List[str]], typer.Argument()] = None):
     shutil.rmtree('checks/diff', ignore_errors=True)
     Path('checks/diff').mkdir()
     diferente = False
-    for report in [Report(nome) for nome in volumes or VOLUMES]:
-        print(f'-- Comparando {report.name} com checks/assets/ ...')
-        tex = compara_tex(report)
-        pdf = compara_pdf(report)
-        if not tex and not pdf:
-            print(f'-- {report.name}: sem diferenças')
-            continue
-        diferente = True
-        if tex:
-            linhas = [f'--- {report.tex_snapshot}', f'+++ {report.tex}', *tex]
-            Path(report.diff).write_text('\n'.join(linhas) + '\n', encoding='utf-8')
-            print(f'!- Verificar {report.diff} ...')
-        if pdf:
-            print(f'!- Verificar {report.diff_pdf} ...')
+    with log('checks'):
+        for report in [Report(nome) for nome in volumes or VOLUMES]:
+            logger.info(f'Comparando {report.name} com checks/assets/')
+            tex = compara_tex(report)
+            pdf = compara_pdf(report)
+            if not tex and not pdf:
+                logger.info(f'{report.name}: sem diferenças')
+                continue
+            diferente = True
+            if tex:
+                linhas = [f'--- {report.tex_snapshot}', f'+++ {report.tex}', *tex]
+                Path(report.diff).write_text('\n'.join(linhas) + '\n', encoding='utf-8')
+                logger.info(f'Verificar {report.diff}')
+            if pdf:
+                logger.info(f'Verificar {report.diff_pdf}')
     raise typer.Exit(code=int(diferente))
 
 

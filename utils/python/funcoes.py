@@ -2,12 +2,16 @@
 Funções auxiliares comuns aos volumes.
 """
 import sys
+import logging
 import unicodedata
 import pandas as pd
+from contextlib import contextmanager
 from pathlib import Path
 
 ANOS = Path('utils/anos.txt').read_text().split()
 PPAG = Path('utils/ppag.txt').read_text().strip()
+
+logger = logging.getLogger(__name__)
 
 CARACTERES_ESPECIAIS = str.maketrans({
     '\\': r'\textbackslash ',
@@ -63,8 +67,8 @@ def unico(serie):
     """Valor único da coluna. Avisa quando há mais de um."""
     valores = list(serie.unique())
     if len(valores) > 1:
-        print('Warning: Expectativa era que unique(...) retornasse apenas um valor, '
-              'mas retornou:\n' + '\n'.join(valores), file=sys.stderr)
+        logger.warning('Expectativa era que unique(...) retornasse apenas um valor, '
+                       'mas retornou:\n' + '\n'.join(valores))
     return ' '.join(valores)
 
 
@@ -76,3 +80,30 @@ def negrito(texto):
 def le_tabela(caminho):
     """Lê uma tabela de `data/`, separada por tabulação."""
     return pd.read_csv(caminho, sep='\t', dtype=str, keep_default_na=False)
+
+
+@contextmanager
+def log(nome):
+    """Mostra as mensagens de info no terminal e grava os avisos e erros em `logs/{nome}.log`."""
+    log = Path('logs') / f'{nome}.log'
+    log.parent.mkdir(exist_ok=True)
+    log.write_text('')
+    terminal = logging.StreamHandler(sys.stdout)
+    terminal.addFilter(lambda registro: registro.levelno < logging.WARNING)
+    arquivo = logging.FileHandler(log, encoding='utf-8', delay=True)
+    arquivo.setLevel(logging.WARNING)
+    logging.basicConfig(
+        level=logging.INFO,
+        format='%(asctime)s %(levelname)-5.5s [%(name)s] %(message)s',
+        datefmt='%Y-%m-%dT%H:%M:%S%z',
+        handlers=[terminal, arquivo],
+    )
+    logging.captureWarnings(True)
+    try:
+        yield
+    except Exception:
+        logger.exception('Erro na execução.')
+        raise SystemExit(1)
+    finally:
+        if log.exists() and log.stat().st_size:
+            logger.info(f'Verificar {log}.')
