@@ -1,0 +1,84 @@
+name: Volumes
+
+on:
+  schedule:
+    - cron: '0 8 * 9 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  actions: read
+
+concurrency:
+  group: vols-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  vols:
+    name: Gera os volumes
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get job ID
+        id: job_id
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          JOB_ID=$(gh api \
+            /repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/jobs \
+            --jq '[.jobs[] | select(.status=="in_progress")][0].id')
+          echo "job_id=$JOB_ID" >> "$GITHUB_OUTPUT"
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up python
+        id: setup-python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Install Poetry
+        uses: snok/install-poetry@v1
+        with:
+          virtualenvs-create: true
+          virtualenvs-in-project: true
+          installer-parallel: true
+
+      - name: Load cached venv
+        id: cached-poetry-dependencies
+        uses: actions/cache@v4
+        with:
+          path: .venv
+          key: venv-${{ runner.os }}-${{ steps.setup-python.outputs.python-version }}-${{ hashFiles('**/poetry.lock', 'utils/python/utils.py') }}-vols
+
+      - name: Install dependencies and LaTeX
+        if: steps.cached-poetry-dependencies.outputs.cache-hit != 'true'
+        run: |
+          poetry install --no-interaction --without docs
+          poetry run task latex
+
+      - name: Generate volumes
+        run: poetry run task vols
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (
+            git commit -m "Atualizado em: $(date -u +'%Y-%m-%dT%H:%M:%SZ')"
+            git push origin HEAD:${{ github.ref_name }}
+          )
+
+      - name: Workflow failure notification
+        if: failure()
+        uses: JasonEtco/create-an-issue@v2
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          RUN_ID: ${{ github.run_id }}
+          JOB_ID: ${{ steps.job_id.outputs.job_id }}
+          WORKFLOW_NAME: ${{ github.workflow }}
+        with:
+          filename: .github/failure.md
