@@ -2,6 +2,12 @@ name: Documentation
 
 on:
   push:
+    paths-ignore:
+      - 'data/**'
+      - 'datapackages/**'
+      - 'logs/**'
+      - 'pdf/**'
+      - 'volume*/pdf/**'
   workflow_dispatch:
 
 permissions:
