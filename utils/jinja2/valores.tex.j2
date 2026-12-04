@@ -1,0 +1,28 @@
+\BLOCK{if programa.valores}
+\renewcommand*{\arraystretch}{1.3}
+\setlength{\arrayrulewidth}{1.2 pt}
+\noindent\begin{longtable}[c]{m{7cm}|m{3cm}|m{3cm}|m{3cm}|m{3cm}}
+\arrayrulecolor{white}
+\rowcolor{gray!40}
+\BLOCK{set cabecalho}
+\multicolumn{1}{L{5cm}}{\textbf{\scriptsize VALOR DO PROGRAMA NO ANO}} &
+\BLOCK{for ano in anos}
+\multicolumn{1}{|R{3cm}}{\textbf{\scriptsize \VAR{ano}}} \VAR{" \\\\" if loop.last else "& "}
+\BLOCK{endfor}
+\BLOCK{endset}
+\VAR{cabecalho}\endfirsthead
+\rowcolor{gray!40}
+\VAR{cabecalho}\endhead
+\endfoot
+\endlastfoot
+\BLOCK{for linha in programa.valores}
+\BLOCK{if linha.total}
+\rowcolor{gray!40}
+\BLOCK{endif}
+\multicolumn{1}{L{5cm}}{\VAR{linha.rotulo}} &
+\BLOCK{for valor in linha.valores}
+\multicolumn{1}{|R{3cm}}{\VAR{valor}} \VAR{"\\\\" if loop.last else "&"}
+\BLOCK{endfor}
+\BLOCK{endfor}
+\end{longtable}
+\BLOCK{endif}

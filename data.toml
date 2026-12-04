@@ -1,16 +1,16 @@
 [packages]
 
 [packages.ppo]
-"path" = "https://raw.githubusercontent.com/splor-mg/dados-ppo-2027/main/datapackage.json"
+"path" = "https://raw.githubusercontent.com/splor-mg/dados-ppo-2027/f78eed41225cdfff2bd278c4329c29366915f72c/datapackage.json"
 "resources" = [
-  "base_qdd_fiscal",
-  "base_qdd_investimento",
-  "acoes_planejamento",
-  "indicadores_planejamento",
-  "localizadores_todos_planejamento",
-  "programas_planejamento"
+  "orcamento_despesa",
+  "orcamento_despesa_investimento",
+  "planejamento_acao",
+  "planejamento_indicador",
+  "planejamento_localizador",
+  "planejamento_programa"
 ]
 
 [packages.apoio]
-"path" = "https://raw.githubusercontent.com/splor-mg/dados-volumes-loa/main/datapackage.yaml"
+"path" = "https://raw.githubusercontent.com/splor-mg/dados-volumes-loa/60350bfb237c0f0436abbede9bbecfa89447bd0b/datapackage.yaml"
 "resources" = ["ficha_tecnica"]

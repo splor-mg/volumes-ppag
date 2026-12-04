@@ -1,0 +1,12 @@
+\restoregeometry
+\phantomsection
+\addcontentsline{toc}{section}{FICHA TÉCNICA}
+\newgeometry{top=3cm, left=5cm,right=5cm,}
+\begin{center}
+\thispagestyle{plain}
+\BLOCK{for pessoa in ficha_tecnica}
+\fontsize{13pt}{18pt}\selectfont {\textbf{ \VAR{pessoa.servidor} }} \\
+\fontsize{13pt}{18pt}\selectfont { \VAR{pessoa.cargo} } \\
+\vspace*{1.25em}
+\BLOCK{endfor}
+\end{center}

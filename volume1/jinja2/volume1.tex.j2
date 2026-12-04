@@ -1,0 +1,97 @@
+\documentclass{article}
+
+\input{load_bibliotecas}
+\renewcommand{\contentsname}{Sumário}
+
+\begin{document}
+
+
+% Capa
+\begin{titlepage}
+\newgeometry{top=0cm, right=0cm, left=-6cm, bottom=0cm}
+\includepdf[pages={2},scale=1.0]{capaPPAG.pdf}
+\end{titlepage}
+
+% Pagina título
+\restoregeometry
+\newgeometry{top=1cm}
+\thispagestyle{empty}
+\begin{center}
+\vspace*{20em}
+
+\fontsize{25pt}{30pt}\selectfont {\textbf{PLANO PLURIANUAL DE AÇÃO GOVERNAMENTAL}} \\
+\fontsize{25pt}{30pt}\selectfont {\textbf{\VAR{ppag|replace('-', ' - ')}}} \\
+\vspace*{2em}
+\fontsize{25pt}{30pt}\selectfont {\textbf{EXERCÍCIO \VAR{anos[0]}}} \\
+\vspace*{5em}
+
+\fontsize{18pt}{25pt}\selectfont {\textbf{VOLUME I}} \\
+\fontsize{18pt}{25pt}\selectfont {ANEXO I ‐ PROGRAMAS E AÇÕES POR ÁREA TEMÁTICA} \\
+\end{center}
+% \Pagina título
+
+% Preciso que o sumário comece em uma página ímpar
+\afterpage{\null\thispagestyle{empty}\newpage}
+\newpage
+
+% Sumario
+\restoregeometry
+\small
+\tableofcontents
+\newpage
+% \Sumario
+
+\addtocontents{toc}{\protect\renewcommand{\protect\numberline}[1]{}}
+%\includepdf[pages=-, addtotoc={1,section,1,INTRODUÇÃO,p1},pagecommand={\thispagestyle{plain}}]{introducao.pdf}
+
+% PROGRAMA_COMPLETO
+\restoregeometry
+\thispagestyle{plain}
+\vspace*{8cm}
+\phantomsection
+ \addcontentsline{toc}{section}{ANEXO I - PROGRAMAS E AÇÕES POR ÁREA TEMÁTICA}
+\centering{\huge{{\textbf{ANEXO I - PROGRAMAS E AÇÕES POR ÁREA TEMÁTICA}}}}
+\newpage\BLOCK{for programa in programas}
+\BLOCK{if programa.nova_area}
+\restoregeometry
+\vspace*{8cm}
+\phantomsection
+\addcontentsline{toc}{section}{ \VAR{programa.area_sumario} }
+\centering \huge {\textbf{ \VAR{programa.area_sumario} }}
+\newpage
+\BLOCK{endif}
+\newgeometry{left=3pt,right=3pt, top=1cm}
+\setlength{\tabcolsep}{2.5pt}
+\color{myblack}
+\centering
+\fonteOito
+\vspace*{-0.5cm}
+\begin{center}
+\textbf{\footnotesize Programas e Ações por Área Temática} \\
+ \VAR{programa.area}\end{center}
+\vspace*{-0.5cm}
+\BLOCK{include "programa.tex.j2"}
+\addcontentsline{toc}{subsection}{ \VAR{programa.sumario} }
+\vspace*{-0.3cm}
+\BLOCK{include "indicadores.tex.j2"}
+\vspace*{-0.5cm}
+\BLOCK{include "valores.tex.j2"}
+\newpage
+\BLOCK{for uo in programa.uos}
+\clearpage
+\begin{center}
+\textbf{\footnotesize Programas e Ações por Área Temática} \\
+ \VAR{programa.area}\end{center}
+\centering \colorbox{vermelhoTitulo}{\begin{minipage}[c]{18cm} \centering  \textcolor{white}{ \footnotesize{\textbf{\VAR{uo.titulo}}}} \end{minipage}}
+\vspace*{-0.5cm}
+\BLOCK{for acao in uo.acoes}
+\BLOCK{include "acao.tex.j2"}
+\BLOCK{endfor}
+\BLOCK{endfor}
+\afterpage{\clearpage}
+\newpage
+\BLOCK{endfor}
+
+\BLOCK{include "ficha_tecnica.tex.j2"}
+
+\end{document}

@@ -1,0 +1,35 @@
+\renewcommand*{\arraystretch}{1.4}
+\noindent\begin{longtable}[c]{m{0.2cm}m{0.2cm}m{3cm}m{15cm}}
+\rowcolor{vermelhoTitulo}
+\multicolumn{4}{L{18.5cm}}{ \textcolor{white} {\footnotesize \textbf{PROGRAMA \VAR{programa.titulo} }}} \\
+\rowcolor{vermelhoTitulo}
+\multicolumn{3}{L{3.5cm}}{\textcolor{white} {\textbf{PROGRAMA \VAR{programa.setor} }}} &  
+\multicolumn{1}{R{14.825cm}}{\textcolor{white} {\textbf{ÁREA TEMÁTICA:  \VAR{programa.area} }}} \\
+\multicolumn{3}{l}{\textbf{UNIDADE RESPONSÁVEL: }} & 
+\multicolumn{1}{L{15cm}}{ \VAR{programa.uo} } \Tstrut \\
+\multicolumn{3}{l}{\textbf{OBJETIVO DO PROGRAMA: }} & 
+\multicolumn{1}{J{14.3cm}}{ \VAR{programa.objetivo} } \\
+\multicolumn{4}{l}{\textbf{OBJETIVOS DE DESENVOLVIMENTO SUSTENTÁVEL}} \\
+\BLOCK{for ods in programa.ods}
+& \multicolumn{3}{l}{\VAR{ods}} \\\BLOCK{if not loop.last}
+
+\BLOCK{endif}
+\BLOCK{endfor}
+\multicolumn{4}{l}{\textbf{OBJETIVOS ESTRATÉGICOS}} \\
+\BLOCK{for area in programa.areas}
+& \multicolumn{3}{l}{\textbf{- \VAR{area.nome}}} \\
+\BLOCK{for objetivo in area.objetivos}
+&  & \multicolumn{2}{J{17cm}}{- \VAR{objetivo}} \\\BLOCK{if not loop.last}
+
+\BLOCK{endif}
+\BLOCK{endfor}
+\BLOCK{if not loop.last}
+
+\BLOCK{endif}
+\BLOCK{endfor}
+\multicolumn{4}{l}{\textbf{DIRETRIZES ESTRATÉGICAS}} \\
+\BLOCK{for diretriz in programa.diretrizes}
+&  & \multicolumn{2}{J{17cm}}{- \VAR{diretriz}} \\\BLOCK{if not loop.last} \BLOCK{endif}
+\BLOCK{endfor}
+
+\end{longtable}

@@ -1,0 +1,38 @@
+[project]
+name = 'volumes-ppag'
+version = '0.1.0'
+description = 'Gera os volumes em pdf do Plano Plurianual de Ação Governamental (PPAG)'
+requires-python = '>=3.11,<4.0'
+dependencies = [
+    'pandas (>=2.1)',
+    'jinja2 (>=3.1)',
+    'openpyxl (>=3.1)',
+    'pytinytex (>=0.5)',
+    'dpm @ git+https://github.com/splor-mg/dpm.git@main',
+    'typer (>=0.29.2,<0.30.0)',
+]
+
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.group.dev.dependencies]
+taskipy = '>=1.12'
+pypdfium2 = '^5.15.2'
+
+[tool.poetry.group.docs.dependencies]
+zensical = '>=0.0.67,<0.0.68'
+mkdocstrings-python = '>=2.0.9,<3.0.0'
+
+[tool.taskipy.tasks]
+latex = { cmd = 'python -m utils.python.utils latex', help = 'Instala o LaTeX em .venv/tinytex' }
+reset = { cmd = 'python -m utils.python.utils reset', help = 'Apaga data, pdfs e logs' }
+extract = { cmd = 'dpm install', help = 'Baixa as bases definidas em data.toml' }
+tests = { cmd = 'python -m utils.tests.planejamento', help = 'Confere as bases do PPO' }
+data = { cmd = 'python -m utils.python.trata_bancos', help = 'Gera os dados dos volumes em data/' }
+v1 = { cmd = 'python -m volume1.jinja2.volume1', help = 'Gera o volume 1' }
+v2 = { cmd = 'python -m volume2.jinja2.volume2', help = 'Gera o volume 2' }
+vols = { cmd = 'task reset && task extract && task tests && task data && task v1 && task v2', help = 'Gera os volumes 1 e 2' }
+diff = { cmd = 'python -m checks.utils diff', help = 'Mostra as diferenças de tex e pdf' }
+snapshot = { cmd = 'python -m checks.utils snapshot', help = 'Atualiza checks/assets/ com os volumes gerados' }
+serve = { cmd = 'zensical serve', help = 'Visualiza a documentação localmente' }
+build = { cmd = 'zensical build --clean', help = 'Gera a documentação em site/' }
